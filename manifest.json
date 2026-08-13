@@ -1,0 +1,442 @@
+{
+  "Constitucion-2019": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2019-ex5_0.pdf",
+    "title": "Constitución de la República de Cuba",
+    "rank": "constitucion",
+    "publication_date": "2019-04-10",
+    "journal_issue": "No. 5 Extraordinaria de 2019",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-59-1987-Codigo-Civil": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/codigo_civil_actualizado_0.pdf",
+    "title": "Ley No. 59 de 1987, Código Civil",
+    "rank": "codigo",
+    "publication_date": "1987-10-15",
+    "journal_issue": "Extraordinaria de 15 de octubre de 1987",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "notes": "Consolidated edition actualizado 8 de noviembre de 2022; repealed articles omitted from the source: 52, 448-465, 542-544 (marked Derogado/DEROGADOS in the PDF)."
+  },
+  "Ley-109-2010-Codigo-Seguridad-Vial": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2010-o40.pdf",
+    "title": "Ley 109/2010, Código de Seguridad Vial",
+    "rank": "codigo",
+    "publication_date": "2010-09-17",
+    "journal_issue": "No. 40 Ordinaria de 2010",
+    "source": "https://www.minjus.gob.cu/sites/default/files/archivos/publicacion/2019-11/ley_109_codigo_seg_vial.pdf",
+    "start_regex": "^LEY NÚMERO 109",
+    "end_regex": "^CONSEJO DE MINISTROS$"
+  },
+  "Ley-118-2014-Inversion-Extranjera": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/ley_de_inversion_extranjera.pdf",
+    "title": "Ley No. 118 de 2014, Ley de la Inversión Extranjera",
+    "rank": "ley",
+    "publication_date": "2014-04-16",
+    "journal_issue": "No. 20 Extraordinaria de 2014",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-127-2019-Electoral": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2019-o60_0.pdf",
+    "title": "Ley No. 127 de 2019, Ley Electoral",
+    "rank": "ley",
+    "publication_date": "2019-08-19",
+    "journal_issue": "No. 60 Ordinaria de 2019",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-128-2019-Simbolos-Nacionales": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2019-o71_0.pdf",
+    "title": "Ley No. 128 de 2019, Ley de los Símbolos Nacionales",
+    "rank": "ley",
+    "publication_date": "2019-09-19",
+    "journal_issue": "No. 71 Ordinaria de 2019",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-129-2019-Pesca": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-o11_0.pdf",
+    "title": "Ley No. 129/2019, Ley de Pesca",
+    "rank": "ley",
+    "publication_date": "2020-02-07",
+    "journal_issue": "No. 11 Ordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-131-2019-ANPP": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-ex6.pdf",
+    "title": "Ley No. 131 de 2019, Ley de Organización y Funcionamiento de la Asamblea Nacional del Poder Popular y del Consejo de Estado",
+    "rank": "ley",
+    "publication_date": "2020-01-16",
+    "journal_issue": "No. 6 Extraordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-132-2019-AMPP": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-ex5.pdf",
+    "title": "Ley No. 132 de 2019, Ley de Organización y Funcionamiento de las Asambleas Municipales del Poder Popular",
+    "rank": "ley",
+    "publication_date": "2020-01-16",
+    "journal_issue": "No. 5 Extraordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-133-2020-Servicio-Exterior": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-o87_0.pdf",
+    "title": "Ley No. 133 de 2020, Ley del Servicio Exterior de la República de Cuba",
+    "rank": "ley",
+    "publication_date": "2020-12-22",
+    "journal_issue": "No. 87 Ordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-134-2020-Consejo-de-Ministros": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-o88_0.pdf",
+    "title": "Ley No. 134 de 2020, Ley de Organización y Funcionamiento del Consejo de Ministros",
+    "rank": "ley",
+    "publication_date": "2020-12-23",
+    "journal_issue": "No. 88 Ordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2020-931-O88"
+  },
+  "Ley-135-2020-Revocacion": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2020-o88_1.pdf",
+    "title": "Ley No. 135 de 2020, Ley de Revocación de los elegidos a los Órganos del Poder Popular",
+    "rank": "ley",
+    "publication_date": "2020-12-23",
+    "journal_issue": "No. 88 Ordinaria de 2020",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2020-932-O88"
+  },
+  "Ley-140-2021-Tribunales": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-o137_1.pdf",
+    "title": "Ley No. 140 de 2021, Ley de los Tribunales de Justicia",
+    "rank": "ley",
+    "publication_date": "2021-12-07",
+    "journal_issue": "No. 137 Ordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-141-2021-Codigo-de-Procesos": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-o138_0.pdf",
+    "title": "Ley No. 141 de 2021, Código de Procesos",
+    "rank": "codigo",
+    "publication_date": "2021-12-07",
+    "journal_issue": "No. 138 Ordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-142-2021-Proceso-Administrativo": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-0139_0.pdf",
+    "title": "Ley No. 142 de 2021, Del Proceso Administrativo",
+    "rank": "ley",
+    "publication_date": "2021-12-07",
+    "journal_issue": "No. 139 Ordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-143-2021-Proceso-Penal": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-o140_0.pdf",
+    "title": "Ley No. 143 de 2021, Del Proceso Penal",
+    "rank": "ley",
+    "publication_date": "2021-12-07",
+    "journal_issue": "No. 140 Ordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-145-2021-Ordenamiento-Territorial": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o116.pdf",
+    "title": "Ley 145/2021, Del Ordenamiento Territorial y Urbano y la Gestión del Suelo",
+    "rank": "ley",
+    "publication_date": "2022-11-24",
+    "journal_issue": "No. 116 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-148-2022-Soberania-Alimentaria": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o77__0.pdf",
+    "title": "Ley No. 148 de 2022, Ley de Soberanía Alimentaria y Seguridad Alimentaria y Nutricional",
+    "rank": "ley",
+    "publication_date": "2022-07-28",
+    "journal_issue": "No. 77 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-149-2022-Datos-Personales": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o90_0_0.pdf",
+    "title": "Ley No. 149 de 2022, De Protección de Datos Personales",
+    "rank": "ley",
+    "publication_date": "2022-08-25",
+    "journal_issue": "No. 90 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-150-2022-Recursos-Naturales": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/ley_150_del_sistema_de_los_recursos_naturales_y_el_medio_ambiente.pdf",
+    "title": "Ley 150/2022, Del Sistema de los Recursos Naturales y el Medio Ambiente",
+    "rank": "ley",
+    "publication_date": "2023-09-13",
+    "journal_issue": "No. 87 Ordinaria de 2023",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-151-2022-Codigo-Penal": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o93_0_0.pdf",
+    "title": "Ley No. 151 de 2022, Código Penal",
+    "rank": "codigo",
+    "publication_date": "2022-09-01",
+    "journal_issue": "No. 93 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-152-2022-Ejecucion-Penal": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o94_0.pdf",
+    "title": "Ley No. 152 de 2022, Ley de Ejecución Penal",
+    "rank": "ley",
+    "publication_date": "2022-09-01",
+    "journal_issue": "No. 94 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-153-2022-Amparo": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o74_0.pdf",
+    "title": "Ley No. 153 de 2022, Del Proceso de Amparo de los Derechos Constitucionales",
+    "rank": "ley",
+    "publication_date": "2022-07-15",
+    "journal_issue": "No. 74 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-154-2022-Derecho-de-Autor": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o122_0.pdf",
+    "title": "Ley 154/2022, De los Derechos del Autor y del Artista Intérprete",
+    "rank": "ley",
+    "publication_date": "2022-12-05",
+    "journal_issue": "No. 122 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-156-2022-Codigo-de-las-Familias": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o99_0.pdf",
+    "title": "Ley No. 156 de 2022, Código de las Familias",
+    "rank": "codigo",
+    "publication_date": "2022-09-27",
+    "journal_issue": "No. 99 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-158-2022-Contraloria": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2023-o21_0.pdf",
+    "title": "Ley 158/2022, De la Contraloría General de la República de Cuba y del Sistema de Control Interno",
+    "rank": "ley",
+    "publication_date": "2023-02-28",
+    "journal_issue": "No. 21 Ordinaria de 2023",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-160-2022-Fiscalia-General": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2023-o5_0.pdf",
+    "title": "Ley No. 160/2022, De la Fiscalía General de la República",
+    "rank": "ley",
+    "publication_date": "2023-01-13",
+    "journal_issue": "No. 5 Ordinaria de 2023",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-161-2022-Ganaderia": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2023-o58_0_0.pdf",
+    "title": "Ley 161/2022, Ley de Fomento y Desarrollo de la Ganadería",
+    "rank": "ley",
+    "publication_date": "2023-06-26",
+    "journal_issue": "No. 58 Ordinaria de 2023",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-162-2023-Comunicacion-Social": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o48.pdf",
+    "title": "Ley 162/2023, De Comunicación Social",
+    "rank": "ley",
+    "publication_date": "2024-06-05",
+    "journal_issue": "No. 48 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-166-2023-Fiscalia-Militar": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o43_0.pdf",
+    "title": "Ley 166/2023, Ley de la Fiscalía Militar",
+    "rank": "ley",
+    "publication_date": "2024-05-22",
+    "journal_issue": "No. 43 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-167-2023-Quejas-y-Peticiones": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o123_0.pdf",
+    "title": "Ley 167/2023, Del Sistema de Atención a las Quejas y Peticiones de las Personas",
+    "rank": "ley",
+    "publication_date": "2024-12-13",
+    "journal_issue": "No. 123 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-169-2024-Procedimiento-Administrativo": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o121_0.pdf",
+    "title": "Ley 169/2024, Ley de Procedimiento Administrativo",
+    "rank": "ley",
+    "publication_date": "2024-12-11",
+    "journal_issue": "No. 121 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Ley-65-1988-Vivienda": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2017-o23.pdf",
+    "title": "Ley No. 65 de 1988, Ley General de la Vivienda",
+    "rank": "ley",
+    "publication_date": "1988-12-23",
+    "journal_issue": "No. 23 Ordinaria de 2017",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "notes": "Texto anotado y concordado (GOC-2017-506-O23), Gaceta Oficial No. 23 Ordinaria de 24 de julio de 2017, conforme a la Disposicion Final Segunda del Decreto-Ley No. 342 de 2016. Ley original aprobada el 23 de diciembre de 1988."
+  },
+  "Decreto-Ley-31-2021-Bienestar-Animal": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-ex25.pdf",
+    "title": "Decreto-Ley No. 31 de 2021, De Bienestar Animal",
+    "rank": "decreto_ley",
+    "publication_date": "2021-04-10",
+    "journal_issue": "No. 25 Extraordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-51-2021-Registros-Publicos": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-ex90_0.pdf",
+    "title": "Decreto-Ley 51 de 2021, De los Registros Públicos de Bienes Inmuebles",
+    "rank": "decreto_ley",
+    "publication_date": "2021-10-20",
+    "journal_issue": "No. 90 Extraordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-56-2021-Maternidad": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2021-o145_0.pdf",
+    "title": "Decreto-Ley 56/2021, De la maternidad de la trabajadora y la responsabilidad de las familias",
+    "rank": "decreto_ley",
+    "publication_date": "2021-12-14",
+    "journal_issue": "No. 145 Ordinaria de 2021",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-66-2022-Contratos-Bancarios": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o133.pdf",
+    "title": "Decreto-Ley 66 de 2022, De los Contratos Bancarios",
+    "rank": "decreto_ley",
+    "publication_date": "2022-12-27",
+    "journal_issue": "No. 133 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2022-1165-O133"
+  },
+  "Decreto-Ley-67-2022-Funcionarios": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2022-o133_1.pdf",
+    "title": "Decreto-Ley 67 de 2022, Sobre las relaciones de trabajo de los funcionarios públicos",
+    "rank": "decreto_ley",
+    "publication_date": "2022-12-27",
+    "journal_issue": "No. 133 Ordinaria de 2022",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2022-1166-O133"
+  },
+  "Decreto-Ley-69-2023-Mediacion": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2023-o19_0.pdf",
+    "title": "Decreto-Ley 69/2023, Sobre la Mediación de Conflictos",
+    "rank": "decreto_ley",
+    "publication_date": "2023-02-22",
+    "journal_issue": "No. 19 Ordinaria de 2023",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-78-2023-Seguridad-Informacion": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o88_0.pdf",
+    "title": "Decreto-Ley 78/2023, Sobre la seguridad y protección de la información",
+    "rank": "decreto_ley",
+    "publication_date": "2024-09-13",
+    "journal_issue": "No. 88 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-81-2023-Personas-Privadas": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o6_0.pdf",
+    "title": "Decreto-Ley 81/2023, Del régimen laboral especial de las personas privadas de libertad",
+    "rank": "decreto_ley",
+    "publication_date": "2024-01-17",
+    "journal_issue": "No. 6 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-86-2024-Caja-Resarcimientos": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o124_0.pdf",
+    "title": "Decreto-Ley 86/2024, De la Caja de Resarcimientos",
+    "rank": "decreto_ley",
+    "publication_date": "2024-12-14",
+    "journal_issue": "No. 124 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-88-2024-MIPYME": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o78.pdf",
+    "title": "Decreto-Ley 88/2024, Sobre las micro, pequeñas y medianas empresas",
+    "rank": "decreto_ley",
+    "publication_date": "2024-08-19",
+    "journal_issue": "No. 78 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2024-440-O78"
+  },
+  "Decreto-Ley-89-2024-Cooperativas": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o78_1.pdf",
+    "title": "Decreto-Ley 89/2024, De las cooperativas no agropecuarias",
+    "rank": "decreto_ley",
+    "publication_date": "2024-08-19",
+    "journal_issue": "No. 78 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2024-441-O78"
+  },
+  "Decreto-Ley-90-2024-Trabajo-Por-Cuenta": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o78_2.pdf",
+    "title": "Decreto-Ley 90/2024, Sobre el ejercicio del trabajo por cuenta propia",
+    "rank": "decreto_ley",
+    "publication_date": "2024-08-19",
+    "journal_issue": "No. 78 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2024-442-O78"
+  },
+  "Decreto-Ley-91-2024-Contravenciones": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o78_3.pdf",
+    "title": "Decreto-Ley 91/2024, De las contravenciones en el ejercicio del trabajo por cuenta propia",
+    "rank": "decreto_ley",
+    "publication_date": "2024-08-19",
+    "journal_issue": "No. 78 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2024-443-O78"
+  },
+  "Decreto-Ley-92-2024-Seguridad-Social": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2024-o78_4.pdf",
+    "title": "Decreto-Ley 92/2024, Del régimen especial de seguridad social para los trabajadores por cuenta propia",
+    "rank": "decreto_ley",
+    "publication_date": "2024-08-19",
+    "journal_issue": "No. 78 Ordinaria de 2024",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "goc": "GOC-2024-444-O78"
+  },
+  "Decreto-Ley-226-Registro-Mercantil": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/decreto_ley_226_del_registro_mercantil_-actualizado_20230417.pdf",
+    "title": "Decreto-Ley No. 226 de 2002, Del Registro Mercantil",
+    "rank": "decreto_ley",
+    "publication_date": "2002-01-10",
+    "journal_issue": "No. 2 Ordinaria de 2002",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-289-2011-Creditos": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/go_x_040_2011_0.pdf",
+    "title": "Decreto-Ley No. 289 de 2011, De los créditos a las personas naturales y otros servicios",
+    "rank": "decreto_ley",
+    "publication_date": "2011-11-21",
+    "journal_issue": "No. 40 Extraordinaria de 2011",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-304-2012-Contratacion-Economica": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/ord_o_062_2012_0.pdf",
+    "title": "Decreto-Ley No. 304 de 2012, De la Contratación Económica",
+    "rank": "decreto_ley",
+    "publication_date": "2012-12-27",
+    "journal_issue": "No. 62 Ordinaria de 2012",
+    "source": "https://www.minjus.gob.cu/sites/default/files/archivos/publicacion/2019-11/ley_de_contratacion.pdf",
+    "end_regex": "^(?:CONSEJO DE MINISTROS|DECRETO No\\.?\\s*310)\\b",
+    "notes": "MINJUS book edition (DL-304 + Decreto 310 Reglamento + índice); sliced at Decreto 310 heading."
+  },
+  "Decreto-326-2014-Reglamento-Codigo-Trabajo": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/reglamento_codigo_de_trabajo.pdf",
+    "title": "Decreto No. 326 de 2014, Reglamento del Código de Trabajo",
+    "rank": "decreto",
+    "publication_date": "2014-06-17",
+    "journal_issue": "No. 29 Extraordinaria de 2014",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  },
+  "Decreto-Ley-252-2007-Direccion-Gestion-Empresarial": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/decreto_ley_252_p-e_actualizado_20230322.pdf",
+    "title": "Decreto-Ley 252 de 2007, Sobre la continuidad y el fortalecimiento del Sistema de Dirección y Gestión Empresarial Cubano",
+    "rank": "decreto_ley",
+    "publication_date": "2007-08-17",
+    "journal_issue": "No. 41 Extraordinaria de 2007",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas",
+    "notes": "1ra. Actualizacion: 14 de febrero de 2020. 2da. Actualizacion: 22 de marzo de 2023."
+  },
+  "Ley-116-2013-Codigo-de-Trabajo": {
+    "url": "https://www.gacetaoficial.gob.cu/sites/default/files/codigotrabajoactualizado_20022020.pdf",
+    "title": "Ley No. 116 de 2013, Código de Trabajo",
+    "rank": "codigo",
+    "publication_date": "2014-06-17",
+    "journal_issue": "No. 29 Extraordinaria de 2014",
+    "source": "https://www.gacetaoficial.gob.cu/es/algunas-legislaciones-cubanas"
+  }
+}
