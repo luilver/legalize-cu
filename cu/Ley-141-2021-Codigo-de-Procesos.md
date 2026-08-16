@@ -25,7 +25,7 @@ HAGO SABER: Que la Asamblea Nacional del Poder Popular, en sesión del día 28 d
 
 1. El presente Código uniforma los procesos para el conocimiento y la solución de los asuntos de las materias civil, familiar, mercantil, del trabajo y de la seguridad social, y la ejecución de las resoluciones judiciales recaídas en ellos.
 
-7 de diciembre de 2021 2. Este Código tiene carácter supletorio con respecto a otros procesos, en defecto de las disposiciones específicas de las leyes que los regulan.
+2. Este Código tiene carácter supletorio con respecto a otros procesos, en defecto de las disposiciones específicas de las leyes que los regulan.
 
 ###### Artículo 2
 
@@ -59,7 +59,7 @@ Los tribunales tienen el deber inexcusable de resolver todos los casos que se so
 
 1. En los procesos previstos en este Código prevalece la igualdad efectiva entre las partes. 2. El tribunal, en los asuntos relativos a las personas menores de edad, garantiza el derecho de estas a ser escuchadas y a que sus opiniones sean tomadas en cuenta, en atención a la capacidad progresiva y al interés superior del niño. 3. Cuando se ventilen cuestiones relacionadas con las personas en situación de vulnerabilidad, el tribunal protege sus intereses; a tal fin, realiza los ajustes razonables en cuanto al acceso a la justicia, las audiencias, los actos de comunicación procesal,
 
-7 de diciembre de 2021 la intervención de los especialistas que requiera su condición, el uso del lenguaje, la redacción de las resoluciones judiciales, los medios de ejecución y cualquier otra medida necesaria para garantizar su participación y la defensa de sus derechos. 4. En los conflictos del trabajo y de la seguridad social, el tribunal presta especial atención a la protección de la persona trabajadora y del beneficiario de la seguridad social.
+la intervención de los especialistas que requiera su condición, el uso del lenguaje, la redacción de las resoluciones judiciales, los medios de ejecución y cualquier otra medida necesaria para garantizar su participación y la defensa de sus derechos. 4. En los conflictos del trabajo y de la seguridad social, el tribunal presta especial atención a la protección de la persona trabajadora y del beneficiario de la seguridad social.
 
 ###### Artículo 10
 
@@ -101,7 +101,7 @@ Los tribunales cubanos tienen jurisdicción exclusiva cuando el objeto del proce
 
 Los tribunales cubanos pueden conocer de los asuntos: a) Cuando las partes, expresa o tácitamente, se hayan sometido a ellos o cuando la ley aplicable elegida sea la cubana, salvo que se trate de materias indisponibles; b) cuando el demandado, cualquiera que sea su nacionalidad, tenga domicilio o residencia en la República de Cuba; en esta situación también se encuentra la persona jurídica extranjera con domicilio o representación en el país, en lo que corresponde a los actos y contratos celebrados por estas; c) cuando la obligación deba ser cumplida en la República de Cuba;
 
-7 de diciembre de 2021 d) cuando el hecho, acto o negocio jurídico tenga lugar o genere sus efectos en la República de Cuba; e) los asuntos relativos a las familias y las personas que tengan su domicilio en la República de Cuba.
+d) cuando el hecho, acto o negocio jurídico tenga lugar o genere sus efectos en la República de Cuba; e) los asuntos relativos a las familias y las personas que tengan su domicilio en la República de Cuba.
 
 ###### Artículo 18
 
@@ -143,19 +143,19 @@ Competencia por razón de la materia
 
 El Tribunal Municipal Popular conoce: 1. En materia civil, de: a) Las demandas sobre la interpretación, la modificación, la ineficacia, la terminación o el incumplimiento de contratos civiles;
 
-7 de diciembre de 2021 b) las demandas referidas a la ineficacia de los actos jurídicos o la nulidad de la escritura pública que lo contiene y de cualquier otro documento notarial; c) los conflictos relativos al derecho de propiedad; d) las controversias que surjan entre los partícipes en relación con la administración y el uso de la cosa común; e) las demandas sobre la suspensión de obra nueva y las demás reclamaciones posesorias, excepto cuando las perturbaciones o despojos provengan de actuaciones judiciales; f) las demandas sobre la reivindicación, restitución, accesión o usucapión de bienes; g) las demandas sobre el resarcimiento derivado de la responsabilidad civil extracontractual; h) las demandas referidas a los conflictos de vecindad a que se contrae el Código civil; i) las demandas sobre el estado civil de las personas; j) las demandas relativas al ejercicio de la capacidad jurídica y la provisión de apoyos y salvaguardias; k) los procesos sucesorios y otros que se deriven de la muerte; l) los asuntos de jurisdicción voluntaria de naturaleza civil; m) los procesos ejecutivos de títulos de crédito que generen ejecución. 2. En materia de familia, de las demandas y los asuntos de jurisdicción voluntaria que se susciten por la aplicación de la legislación familiar. 3. En materia del trabajo y de la seguridad social, de: a) Las demandas con causa en la aplicación de las medidas disciplinarias, excepto la de separación del sector o actividad; b) las demandas fundadas en vulneraciones de los derechos del trabajo y de la seguridad social a corto plazo; c) los asuntos de jurisdicción voluntaria relativos al trabajo. 4. En materia mercantil, de: a) Las demandas que se promuevan con motivo de la interpretación, la modificación, la ineficacia, la terminación o el incumplimiento de los contratos; b) las demandas derivadas de la responsabilidad extracontractual; c) los procesos ejecutivos de títulos de crédito que generan ejecución; d) los asuntos de jurisdicción voluntaria de naturaleza mercantil.
+b) las demandas referidas a la ineficacia de los actos jurídicos o la nulidad de la escritura pública que lo contiene y de cualquier otro documento notarial; c) los conflictos relativos al derecho de propiedad; d) las controversias que surjan entre los partícipes en relación con la administración y el uso de la cosa común; e) las demandas sobre la suspensión de obra nueva y las demás reclamaciones posesorias, excepto cuando las perturbaciones o despojos provengan de actuaciones judiciales; f) las demandas sobre la reivindicación, restitución, accesión o usucapión de bienes; g) las demandas sobre el resarcimiento derivado de la responsabilidad civil extracontractual; h) las demandas referidas a los conflictos de vecindad a que se contrae el Código civil; i) las demandas sobre el estado civil de las personas; j) las demandas relativas al ejercicio de la capacidad jurídica y la provisión de apoyos y salvaguardias; k) los procesos sucesorios y otros que se deriven de la muerte; l) los asuntos de jurisdicción voluntaria de naturaleza civil; m) los procesos ejecutivos de títulos de crédito que generen ejecución. 2. En materia de familia, de las demandas y los asuntos de jurisdicción voluntaria que se susciten por la aplicación de la legislación familiar. 3. En materia del trabajo y de la seguridad social, de: a) Las demandas con causa en la aplicación de las medidas disciplinarias, excepto la de separación del sector o actividad; b) las demandas fundadas en vulneraciones de los derechos del trabajo y de la seguridad social a corto plazo; c) los asuntos de jurisdicción voluntaria relativos al trabajo. 4. En materia mercantil, de: a) Las demandas que se promuevan con motivo de la interpretación, la modificación, la ineficacia, la terminación o el incumplimiento de los contratos; b) las demandas derivadas de la responsabilidad extracontractual; c) los procesos ejecutivos de títulos de crédito que generan ejecución; d) los asuntos de jurisdicción voluntaria de naturaleza mercantil.
 
 ###### Artículo 25
 
 El Tribunal Provincial Popular conoce: 1. En materia civil, de: a) Las reclamaciones derivadas de la violación de los derechos inherentes a la personalidad; b) los conflictos relativos a las infracciones de los derechos de la propiedad industrial, con excepción de los que se generen en la actividad mercantil; c) las reclamaciones derivadas del derecho de autor y derechos conexos; d) los recursos de apelación que se interpongan contra las resoluciones definitivas dictadas por el Tribunal Municipal Popular; e) los demás asuntos civiles cuyo conocimiento no esté atribuido, expresamente, a otro órgano judicial. 2. En materia de familia, los recursos de apelación que se interpongan contra las resoluciones definitivas dictadas por el Tribunal Municipal Popular.
 
-7 de diciembre de 2021 3. En materia del trabajo y de la seguridad social, de: a) Las inconformidades con la aplicación de la medida disciplinaria de separación del sector o actividad; b) las demandas contra lo resuelto por la última instancia administrativa en materia de seguridad social a largo plazo; c) los recursos de apelación contra las resoluciones definitivas adoptadas por el Tribunal Municipal Popular; d) las demandas por vulneraciones de los derechos del trabajo no atribuidas, expresamente, a ningún otro órgano judicial. 4. En materia mercantil, de: a) Los conflictos que se presenten entre los socios de una sociedad mercantil constituida conforme a la ley nacional o entre aquellos y esta; b) las demandas promovidas por las partes de un contrato de asociación económica internacional suscrito conforme a la ley nacional; c) las controversias que se presenten entre los socios de una cooperativa o cualquier otra forma asociativa constituida conforme a la ley nacional, o entre aquellos y esta; d) los conflictos relativos a las infracciones de los derechos de la propiedad industrial que se generen en la actividad mercantil y los relacionados con la competencia desleal; e) las demandas que se promuevan con motivo del incumplimiento de contratos, o de hechos o actos relacionados con la navegación o el tráfico marítimo, derivados de una actividad comercial; f) la adopción y ejecución de las medidas cautelares en apoyo al arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional, siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba; g) las solicitudes de asistencia a la actividad probatoria dispuesta en el arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional cuando las diligencias deban practicarse en la República de Cuba; h) las solicitudes de ejecución de laudos dictados en el arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional, siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba; i) los recursos de apelación que se interpongan contra las resoluciones definitivas dictadas por el Tribunal Municipal Popular; j) los demás asuntos mercantiles cuyo conocimiento no esté atribuido, expresamente, a otro órgano judicial. 5. Si en el momento de la admisión de la demanda, en los casos de los apartados 1, inciso e); 3, inciso d) y 4, inciso j), el tribunal aprecia que, por la magnitud o cualidad del asunto, este no amerita ser de su conocimiento, se inhibe, fundadamente, a favor del Tribunal Municipal Popular que resulte competente por razón del lugar, al cual remite el expediente.
+3. En materia del trabajo y de la seguridad social, de: a) Las inconformidades con la aplicación de la medida disciplinaria de separación del sector o actividad; b) las demandas contra lo resuelto por la última instancia administrativa en materia de seguridad social a largo plazo; c) los recursos de apelación contra las resoluciones definitivas adoptadas por el Tribunal Municipal Popular; d) las demandas por vulneraciones de los derechos del trabajo no atribuidas, expresamente, a ningún otro órgano judicial. 4. En materia mercantil, de: a) Los conflictos que se presenten entre los socios de una sociedad mercantil constituida conforme a la ley nacional o entre aquellos y esta; b) las demandas promovidas por las partes de un contrato de asociación económica internacional suscrito conforme a la ley nacional; c) las controversias que se presenten entre los socios de una cooperativa o cualquier otra forma asociativa constituida conforme a la ley nacional, o entre aquellos y esta; d) los conflictos relativos a las infracciones de los derechos de la propiedad industrial que se generen en la actividad mercantil y los relacionados con la competencia desleal; e) las demandas que se promuevan con motivo del incumplimiento de contratos, o de hechos o actos relacionados con la navegación o el tráfico marítimo, derivados de una actividad comercial; f) la adopción y ejecución de las medidas cautelares en apoyo al arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional, siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba; g) las solicitudes de asistencia a la actividad probatoria dispuesta en el arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional cuando las diligencias deban practicarse en la República de Cuba; h) las solicitudes de ejecución de laudos dictados en el arbitraje administrado por la Corte Cubana de Arbitraje Comercial Internacional, siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba; i) los recursos de apelación que se interpongan contra las resoluciones definitivas dictadas por el Tribunal Municipal Popular; j) los demás asuntos mercantiles cuyo conocimiento no esté atribuido, expresamente, a otro órgano judicial. 5. Si en el momento de la admisión de la demanda, en los casos de los apartados 1, inciso e); 3, inciso d) y 4, inciso j), el tribunal aprecia que, por la magnitud o cualidad del asunto, este no amerita ser de su conocimiento, se inhibe, fundadamente, a favor del Tribunal Municipal Popular que resulte competente por razón del lugar, al cual remite el expediente.
 
 ###### Artículo 26
 
 El Tribunal Supremo Popular conoce de: a) Los recursos de casación que se interpongan contra las resoluciones definitivas que se dicten por el Tribunal Provincial Popular en materia civil, familiar y mercantil, en los casos que proceda de acuerdo con lo dispuesto en este Código; b) los recursos de apelación contra las resoluciones definitivas dictadas por el Tribunal Provincial Popular, en primera instancia, en materia del trabajo y de la seguridad social a largo plazo; c) los procesos de revisión;
 
-7 de diciembre de 2021 d) el procedimiento para el reconocimiento y la ejecución de las resoluciones extranjeras; e) las demandas sobre declaración de nulidad del laudo arbitral dictado por la Corte Cubana de Arbitraje Comercial Internacional; en el arbitraje comercial internacional administrado por cortes extranjeras y en el arbitraje ad hoc, en estos últimos cuando la sede del arbitraje haya sido la República de Cuba; f) las solicitudes de reconocimiento y ejecución de laudos dictados en los procesos de arbitraje comercial internacional administrados por cortes extranjeras y en el arbitraje ad hoc, con independencia de la sede del arbitraje y siempre que la parte obligada tenga domicilio, representación, bienes o intereses en la República de Cuba; g) cualquier otro asunto que le sea expresamente atribuido por las leyes.
+d) el procedimiento para el reconocimiento y la ejecución de las resoluciones extranjeras; e) las demandas sobre declaración de nulidad del laudo arbitral dictado por la Corte Cubana de Arbitraje Comercial Internacional; en el arbitraje comercial internacional administrado por cortes extranjeras y en el arbitraje ad hoc, en estos últimos cuando la sede del arbitraje haya sido la República de Cuba; f) las solicitudes de reconocimiento y ejecución de laudos dictados en los procesos de arbitraje comercial internacional administrados por cortes extranjeras y en el arbitraje ad hoc, con independencia de la sede del arbitraje y siempre que la parte obligada tenga domicilio, representación, bienes o intereses en la República de Cuba; g) cualquier otro asunto que le sea expresamente atribuido por las leyes.
 
 ###### Artículo 27
 
@@ -181,7 +181,7 @@ Se entiende hecha la sumisión tácita: a) En cuanto al demandante, por el hecho
 
 No procede sumisión de parte: a) En los asuntos que tengan por objeto la suspensión de obra nueva, los conflictos de vecindad y otros de naturaleza similar, para los que resulta competente el tribunal en el que está ubicado el inmueble que genera el conflicto; b) en los procesos relacionados con la capacidad jurídica de las personas y la provisión de apoyos y salvaguardias, en los que es competente el tribunal del lugar donde resida la persona a que se refieren; c) en los asuntos de la materia mercantil, con motivo del incumplimiento del contrato de ejecución de obra, en los que es competente el tribunal del lugar de realización de esta; d) en los procesos relativos al incumplimiento de contratos, o de hechos o actos relacionados con la navegación o el tráfico marítimo, derivados de una actividad comercial, para los que es competente el tribunal del territorio más próximo al lugar en el que se produjo el daño o se originó el conflicto; e) en el embargo de buques, embarcaciones, artefactos navales o aeronaves surtos en los puertos y aeropuertos cubanos, en los que es competente el tribunal del territorio donde se encuentren; f) en los conflictos que se presenten entre los socios de una sociedad mercantil constituida conforme a la ley nacional o entre aquellos y esta, en los que es competente el tribunal del domicilio social;
 
-7 de diciembre de 2021 g) en las demandas que se promuevan por las partes de un contrato de asociación económica internacional, suscrito conforme a la ley nacional, para los que es competente el tribunal del domicilio social de la parte cubana; h) las controversias que se presenten entre los socios de una cooperativa o cualquier otra forma asociativa, o entre aquellos y esta, en las que es competente el tribunal del domicilio social; i) los asuntos en materia de seguros, para los que resulta competente el tribunal del domicilio del asegurado; j) el proceso ejecutivo, para el que es competente el tribunal del domicilio del demandado.
+g) en las demandas que se promuevan por las partes de un contrato de asociación económica internacional, suscrito conforme a la ley nacional, para los que es competente el tribunal del domicilio social de la parte cubana; h) las controversias que se presenten entre los socios de una cooperativa o cualquier otra forma asociativa, o entre aquellos y esta, en las que es competente el tribunal del domicilio social; i) los asuntos en materia de seguros, para los que resulta competente el tribunal del domicilio del asegurado; j) el proceso ejecutivo, para el que es competente el tribunal del domicilio del demandado.
 
 ###### Artículo 32
 
@@ -195,7 +195,7 @@ No procede sumisión de parte: a) En los asuntos que tengan por objeto la suspen
 
 Fuera de los casos de sumisión expresa o tácita, la competencia para conocer de los asuntos civiles y de familia por razón del lugar se determina de acuerdo con las reglas siguientes: a) En los procesos en los que se ejerciten reclamaciones sobre derechos personales, es competente el tribunal del lugar en el que deba cumplirse la obligación y, a falta de este, a elección del demandante, el del domicilio del demandado, el del lugar del contrato o el de aquel en el que se haya ocasionado el daño o perjuicio que se reclama. Cuando sean varios los demandados, con domicilios en lugares distintos, a falta del lugar del cumplimiento de la obligación, es competente el tribunal del domicilio de cualquiera de aquellos, a elección del demandante; b) en los procesos en los que se ejerciten reclamaciones sobre bienes muebles, ganado, aves y demás especies animales, es competente el tribunal del lugar en el que se halle el bien objeto del litigio; cuando sean varios bienes, situados en demarcaciones distintas, es competente el tribunal de cualquiera de estos lugares, a elección del demandante;
 
-7 de diciembre de 2021 c) en los procesos en los que se ejerciten reclamaciones sobre un bien inmueble, es competente el tribunal del lugar en el que esté ubicado; cuando sean varios inmuebles situados en demarcaciones distintas o uno solo ubicado en diferentes territorios, es competente el tribunal de cualquiera de estos lugares, a elección del demandante; d) en los procesos en los que se acumulen pretensiones sobre derechos reales y personales, la competencia se determina de acuerdo con las reglas anteriores, a elección del demandante; e) en los procesos referidos al estado civil, es competente el tribunal del domicilio común y, de no existir este, el del demandado, si es conocido o, en su defecto, el del demandante; f) en los procesos referentes a las relaciones de familia, es competente el tribunal del domicilio del demandado; g) en los procesos en los que se ventilen derechos o intereses de una persona en situación de vulnerabilidad, es competente el tribunal del domicilio de esta o, en su defecto, el del demandado; cuando sean varios los demandados en situación de vulnerabilidad, con domicilios diferentes, es competente el tribunal de cualquiera de ellos, a elección del demandante; h) en las declaraciones de ausencia o de presunción de muerte, es competente el tribunal del último domicilio del ausente o el desaparecido; i) en los procesos entre cotitulares, concernientes a la comunidad, es competente el tribunal del lugar en el que estén los bienes comunes; cuando sean varios bienes, situados en demarcaciones distintas o uno solo, ubicado en diferentes territorios, es competente el tribunal de cualquiera de estos lugares, a elección del demandante; j) en los procesos sucesorios es competente el tribunal del último domicilio del causante en la República de Cuba; k) en los demás procesos en los que no pueda determinarse la competencia con arreglo a los incisos anteriores, es competente el tribunal del domicilio del demandado o, si este no es conocido, el del demandante.
+c) en los procesos en los que se ejerciten reclamaciones sobre un bien inmueble, es competente el tribunal del lugar en el que esté ubicado; cuando sean varios inmuebles situados en demarcaciones distintas o uno solo ubicado en diferentes territorios, es competente el tribunal de cualquiera de estos lugares, a elección del demandante; d) en los procesos en los que se acumulen pretensiones sobre derechos reales y personales, la competencia se determina de acuerdo con las reglas anteriores, a elección del demandante; e) en los procesos referidos al estado civil, es competente el tribunal del domicilio común y, de no existir este, el del demandado, si es conocido o, en su defecto, el del demandante; f) en los procesos referentes a las relaciones de familia, es competente el tribunal del domicilio del demandado; g) en los procesos en los que se ventilen derechos o intereses de una persona en situación de vulnerabilidad, es competente el tribunal del domicilio de esta o, en su defecto, el del demandado; cuando sean varios los demandados en situación de vulnerabilidad, con domicilios diferentes, es competente el tribunal de cualquiera de ellos, a elección del demandante; h) en las declaraciones de ausencia o de presunción de muerte, es competente el tribunal del último domicilio del ausente o el desaparecido; i) en los procesos entre cotitulares, concernientes a la comunidad, es competente el tribunal del lugar en el que estén los bienes comunes; cuando sean varios bienes, situados en demarcaciones distintas o uno solo, ubicado en diferentes territorios, es competente el tribunal de cualquiera de estos lugares, a elección del demandante; j) en los procesos sucesorios es competente el tribunal del último domicilio del causante en la República de Cuba; k) en los demás procesos en los que no pueda determinarse la competencia con arreglo a los incisos anteriores, es competente el tribunal del domicilio del demandado o, si este no es conocido, el del demandante.
 
 ###### Artículo 35
 
@@ -205,7 +205,7 @@ Fuera de los casos de sumisión expresa o tácita, la competencia para conocer d
 
 A los efectos de este Código, el domicilio: a) De la persona natural, es el lugar en el que tiene su residencia habitual; a ese efecto, se considera el sitio en el que esté establecida permanentemente, aunque no figure en registro alguno y carezca de la autorización de residencia o aquel en el que demuestre tener vínculos duraderos personales, familiares o profesionales; b) cuando la persona posea más de un domicilio, en países diferentes, el tribunal selecciona el que corresponda al Estado con el que considere que existen mayores vínculos en el caso en cuestión; c) de los cubanos que, por cualquier motivo, residan temporalmente en el extranjero, es el que ostenten en ese país o, en su defecto, el último conocido en el territorio nacional;
 
-7 de diciembre de 2021 d) de la persona menor de edad, es el lugar del domicilio común de los padres que ejercen la patria potestad o, en su defecto, el de donde vivan, habitualmente, quienes tienen la representación legal o la guarda y cuidado; e) de la persona a quien se le ha designado judicialmente un apoyo intenso con facultades de representación, el de donde resida este; f) de la persona jurídica, es el de la demarcación en la que tiene su sede social o, de no conocerse esta, el de donde se desarrolle la actividad principal para la cual fue constituida; g) cuando la persona jurídica tenga una unidad, filial, sucursal, oficina de representación u otra entidad que no tenga personalidad jurídica propia en un sitio diferente al de su sede social, puede ser considerado como domicilio el lugar en el que estas radiquen, siempre que los actos realizados y las obligaciones contraídas, objeto del litigio, sean atribuibles a ellas; h) cuando el domicilio en el territorio de un Estado esté determinado solo por el cumplimiento de funciones oficiales, conferidas por un organismo público nacional, extranjero o internacional, se asume como único domicilio el del Estado de procedencia.
+d) de la persona menor de edad, es el lugar del domicilio común de los padres que ejercen la patria potestad o, en su defecto, el de donde vivan, habitualmente, quienes tienen la representación legal o la guarda y cuidado; e) de la persona a quien se le ha designado judicialmente un apoyo intenso con facultades de representación, el de donde resida este; f) de la persona jurídica, es el de la demarcación en la que tiene su sede social o, de no conocerse esta, el de donde se desarrolle la actividad principal para la cual fue constituida; g) cuando la persona jurídica tenga una unidad, filial, sucursal, oficina de representación u otra entidad que no tenga personalidad jurídica propia en un sitio diferente al de su sede social, puede ser considerado como domicilio el lugar en el que estas radiquen, siempre que los actos realizados y las obligaciones contraídas, objeto del litigio, sean atribuibles a ellas; h) cuando el domicilio en el territorio de un Estado esté determinado solo por el cumplimiento de funciones oficiales, conferidas por un organismo público nacional, extranjero o internacional, se asume como único domicilio el del Estado de procedencia.
 
 ### CAPÍTULO IV
 
@@ -226,8 +226,6 @@ El conflicto de atribuciones se inicia mediante escrito en el que se expresan lo
 ###### Artículo 40
 
 1. El Consejo de Gobierno del Tribunal Supremo Popular reclama un informe fundamentado a la autoridad o tribunal en conflicto, el que debe ser remitido en un plazo que no exceda de veinte días y, de estimarlo necesario, solicita nuevos antecedentes e incluso, el expediente original; con este trámite se suspenden las actuaciones del asunto principal. 2. El Consejo de Gobierno del Tribunal Supremo Popular, recibida la documentación pertinente, resuelve el conflicto en un plazo que no exceda de diez días.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO V
 
@@ -281,8 +279,6 @@ Cuando el tribunal requerido reciba el oficio de inhibición, mantiene la suspen
 
 1. El tribunal requerido escucha, en el plazo de tres días, a las partes que hayan comparecido ante él, pasados los cuales decide si acepta o se resiste al requerimiento de inhibición. 2. Si lo acepta, una vez que esta decisión sea firme, lo comunica a las partes y remite las actuaciones al tribunal requirente, para que continúe con la tramitación del asunto. 3. Si el tribunal requerido resiste la inhibición, lo comunica al requirente, con remisión de copia de los escritos de los interesados y de los demás particulares que estime convenientes.
 
-7 de diciembre de 2021
-
 ###### Artículo 51
 
 1. Recibido por el requirente el oficio resistiendo la inhibición, en el plazo de tres días, resuelve si insiste o no. 2. Si el requirente desiste de la propuesta, lo declara mediante auto y lo comunica al requerido, por la vía más rápida posible, para que este continúe la sustanciación del proceso.
@@ -323,8 +319,6 @@ Al tribunal le corresponde la dirección e impulso del proceso; una vez iniciado
 
 El tribunal puede exigir una fianza o caución, cuando lo estime necesario, para lo cual está obligado a señalar su objeto, clase o cuantía, modo y plazo en que ha de prestarse.
 
-7 de diciembre de 2021
-
 ###### Artículo 60
 
 El tribunal, en cualquier estado del proceso, puede hacer comparecer a las partes para interrogarlas sobre los hechos del litigio u ordenar la inspección de las cosas que sean objeto de este y de los libros o documentos que tengan relación con él, siempre que sea indispensable para el conocimiento de los hechos; asimismo, puede ordenar la presencia de testigos y de peritos para requerirles las explicaciones necesarias respecto al objeto del debate.
@@ -357,7 +351,7 @@ INTERVENCIÓN DE LA FISCALÍA
 
 1. El fiscal es parte en los procesos concernientes al estado civil y la capacidad de las personas, en el reconocimiento judicial de la unión de hecho, en los que se vean involucrados intereses de personas menores de edad y de otras personas en situación de vulnerabilidad, y en todos aquellos en los que la ley así lo prevenga. 2. Puede, además, intervenir en cualquier otro asunto en el que alegue un interés social, independientemente del estado de su tramitación. 3. El fiscal ejercita la acción correspondiente cuando conozca de violaciones de la legalidad que afecten los derechos e intereses legítimos de las personas menores de edad, personas con discapacidad intelectual o sicosocial y personas declaradas judicialmente
 
-7 de diciembre de 2021 ausentes cuando carezcan de representante legal o, aun teniéndolo, este no pueda o no desee ejercitar la acción, o exista un interés contrapuesto entre ellos.
+ausentes cuando carezcan de representante legal o, aun teniéndolo, este no pueda o no desee ejercitar la acción, o exista un interés contrapuesto entre ellos.
 
 ### CAPÍTULO VIII
 
@@ -387,7 +381,7 @@ Solo pueden recusar los que sean parte legítima o tengan derecho a serlo y se p
 
 1. Si el recusado acepta la causal alegada es sustituido por el que legalmente corresponda. 2. En otro caso, si el tribunal admite la cuestión incidental de recusación, se forma pieza separada para sustanciarlo, se suspende el curso del proceso, se escucha a las partes, se practican las pruebas necesarias y se resuelve en el plazo de cinco días.
 
-7 de diciembre de 2021 3. Si todos los integrantes del tribunal son recusados, la cuestión incidental se resuelve por un tribunal superior.
+3. Si todos los integrantes del tribunal son recusados, la cuestión incidental se resuelve por un tribunal superior.
 
 ###### Artículo 72
 
@@ -433,8 +427,6 @@ LAS PARTES Y SU CAPACIDAD PROCESAL
 
 1. Es parte en el proceso el que pide a nombre propio o aquel a cuyo nombre se pide. 2. Pueden ser partes, además, todos los que lo sean en la relación material de la cual deriva el conflicto. 3. Son capaces para comparecer en el proceso e instar ante los tribunales las personas naturales que estén en el pleno ejercicio de sus derechos civiles. 4. Por las que no se hallen en ese caso, actúan: a) Sus representantes legales, si son personas menores de edad; b) sus apoyos intensos con facultades de representación cuando se trate de personas con discapacidad que así lo requieran.
 
-7 de diciembre de 2021
-
 ###### Artículo 79
 
 En los conflictos que se susciten en materia del trabajo y de la seguridad social, todos los trabajadores tienen capacidad procesal, con independencia de su edad.
@@ -467,7 +459,7 @@ REPRESENTACIÓN Y DIRECCIÓN DE LAS PARTES EN EL PROCESO
 
 1. Los abogados que representen a las partes y el fiscal pueden delegar en uno o varios auxiliares la práctica de las diligencias de presentación de escritos y aceptación de notificaciones, recibimiento de despachos y cualquier otra de mero trámite, las que surten los mismos efectos que si se realizaran por el abogado o el fiscal.
 
-7 de diciembre de 2021 2. La delegación se realiza mediante escrito presentado por el abogado o el fiscal y puede ser revocada en cualquier momento con los mismos requisitos.
+2. La delegación se realiza mediante escrito presentado por el abogado o el fiscal y puede ser revocada en cualquier momento con los mismos requisitos.
 
 ###### Artículo 86
 
@@ -492,8 +484,6 @@ En los casos de la comunidad hereditaria o de bienes en los que los herederos o 
 ###### Artículo 91
 
 La entidad a la que pertenezca o represente el abogado, está en la obligación de hacer saber a las partes y al tribunal el fallecimiento, la presunción de muerte, inhabilitación o discapacidades que lo inhabiliten con necesidad de apoyo intenso, a los efectos del cumplimiento de lo dispuesto en el artículo anterior.
-
-7 de diciembre de 2021
 
 ###### Artículo 92
 
@@ -543,8 +533,6 @@ Acumulación de procesos
 
 La acumulación puede disponerse de oficio cuando los procesos pendan en un mismo tribunal, si oídas las partes, aquel lo estima procedente.
 
-7 de diciembre de 2021
-
 ###### Artículo 101
 
 1. Procede la acumulación: a) Cuando la sentencia que haya de dictarse en uno de los procesos cuya acumulación se pida, produzca excepción de cosa juzgada en el otro; b) cuando en tribunal competente haya pendiente proceso sobre lo mismo que sea objeto del que después se haya promovido; c) cuando haya un proceso sucesorio y se promueva otro derivado de la muerte de la misma persona; d) cuando entre los objetos de los procesos de cuya acumulación se trate exista tal conexión que, de seguirse por separado, pudieran dictarse sentencias contradictorias. 2. Se entiende que pueden dictarse sentencias contradictorias: a) Cuando haya, entre dos pleitos, identidad de causas, personas y cosas; b) cuando haya identidad de personas y cosas, aunque las causas sean distintas; c) cuando las personas y las causas sean las mismas, aunque las cosas sean distintas; d) cuando las pretensiones provengan de una misma causa, aunque se den contra varios y haya, por tanto, diversidad de personas; e) cuando las pretensiones provengan de la misma causa, aunque sean diversas las personas y las cosas; f) cuando haya identidad de causas y de cosas, aunque las personas sean distintas.
@@ -568,8 +556,6 @@ Si la solicitud de acumulación se presenta al mismo tribunal que está conocien
 ###### Artículo 106
 
 1. Los procesos acumulados se siguen en uno solo y son resueltos en una misma sentencia. 2. Cuando se acumulen dos o más procesos se suspende el curso del que esté más próximo a su terminación hasta que los otros se hallen en el mismo estado.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO IV
 
@@ -614,8 +600,6 @@ Los tribunales pueden habilitar los días y horas inhábiles, de oficio o a inst
 ###### Artículo 114
 
 La continuación de una actuación judicial iniciada en horas hábiles, una vez transcurridas estas, lleva implícita la habilitación a que se refiere el artículo anterior, sin necesidad de declaración expresa.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO II
 
@@ -664,8 +648,6 @@ Cuando el tribunal abriga alguna duda sobre la rúbrica consignada en el escrito
 ###### Artículo 124
 
 1. Los documentos emitidos en otros países deben cumplir los requisitos siguientes: a) Que el asunto o materia del acto sea lícito y permitido por las leyes cubanas; b) que los otorgantes tengan aptitud y capacidad legal para obligarse con arreglo a las leyes de su país; c) que en la autorización se hayan observado las formas y solemnidades establecidas en el país donde se han realizado los actos; y emitido por una autoridad pública u otra autoridad habilitada en el Estado de origen para tal fin; d) que el documento contenga los requisitos necesarios para su validez en la República de Cuba. 2. A los documentos redactados en idioma extranjero se acompaña su traducción en español; y si esta se impugna, se hace traducir oficialmente por traductores o intérpretes judiciales.
-
-7 de diciembre de 2021
 
 ###### Artículo 125
 
@@ -719,7 +701,7 @@ ESCUCHA DE LAS PERSONAS MENORES DE EDAD
 
 1. Para la protección del interés superior del niño, el tribunal garantiza que sea escuchado, en correspondencia con la capacidad que posea, según su edad, para comprender y formarse un juicio propio, a tenor de las reglas siguientes: a) Se realiza en un ambiente propicio y protector y, siempre que sea posible, fuera de la sede del tribunal;
 
-7 de diciembre de 2021 b) participan el ponente, el fiscal, un especialista idóneo y, según las circunstancias del caso, puede permitirse la presencia de los representantes legales o de otra persona de confianza del niño; c) se extiende acta sin la presencia del niño; d) se prohíbe la grabación de esta diligencia y el uso de cualquier otro medio de reproducción audiovisual. 2. El acta que se extiende en estos casos no es susceptible de certificación.
+b) participan el ponente, el fiscal, un especialista idóneo y, según las circunstancias del caso, puede permitirse la presencia de los representantes legales o de otra persona de confianza del niño; c) se extiende acta sin la presencia del niño; d) se prohíbe la grabación de esta diligencia y el uso de cualquier otro medio de reproducción audiovisual. 2. El acta que se extiende en estos casos no es susceptible de certificación.
 
 ### CAPÍTULO VI
 
@@ -757,7 +739,7 @@ La discusión y votación se efectúa a puerta cerrada; iniciado el acto, solo p
 
 1. Ningún miembro del tribunal puede abstenerse de votar el asunto ni de firmar la resolución acordada; el que disienta de la mayoría puede emitir un voto particular ajustado a las formalidades siguientes: a) En el encabezamiento expresa “Voto particular” y, a continuación, consigna los puntos en los que discrepa del parecer de los demás y los pronunciamientos que, a su juicio, debiera hacer el tribunal, mediante los fundamentos en los que apoya su voto;
 
-7 de diciembre de 2021 b) la firma del que disiente. 2. Cuando sea el ponente el que no esté conforme con el parecer de la mayoría, quien presida la sala en el Tribunal Supremo Popular y en el Tribunal Provincial Popular, encarga la redacción de la resolución a otro de los magistrados o jueces profesionales que haya participado en la votación, o la redacta por sí; en el Tribunal Municipal Popular corresponde la elaboración del documento a quien presida el tribunal o la sección, o a quien este designe, cualquiera que haya sido el sentido de su voto. 3. El voto así formulado se conserva en sobre cerrado y se une a las actuaciones; en el caso de que la resolución sea recurrida, debe ser abierto en la oportunidad en la que se discuta la resolución que deba recaer sobre el recurso.
+b) la firma del que disiente. 2. Cuando sea el ponente el que no esté conforme con el parecer de la mayoría, quien presida la sala en el Tribunal Supremo Popular y en el Tribunal Provincial Popular, encarga la redacción de la resolución a otro de los magistrados o jueces profesionales que haya participado en la votación, o la redacta por sí; en el Tribunal Municipal Popular corresponde la elaboración del documento a quien presida el tribunal o la sección, o a quien este designe, cualquiera que haya sido el sentido de su voto. 3. El voto así formulado se conserva en sobre cerrado y se une a las actuaciones; en el caso de que la resolución sea recurrida, debe ser abierto en la oportunidad en la que se discuta la resolución que deba recaer sobre el recurso.
 
 ###### Artículo 142
 
@@ -795,7 +777,7 @@ Las providencias consignan el lugar y la fecha en que se dictan, los datos ident
 
 1. Adoptan la forma de autos las resoluciones que deban dictarse de forma razonada, según lo dispuesto en este Código o de acuerdo con su naturaleza, y las que
 
-7 de diciembre de 2021 decidan las cuestiones incidentales y los puntos esenciales en la tramitación del proceso, rechacen de oficio un trámite o denieguen las solicitudes de las partes. 2. Los autos se acuerdan en el plazo de los cinco días siguientes a la fecha en la que se dé cuenta por el secretario.
+decidan las cuestiones incidentales y los puntos esenciales en la tramitación del proceso, rechacen de oficio un trámite o denieguen las solicitudes de las partes. 2. Los autos se acuerdan en el plazo de los cinco días siguientes a la fecha en la que se dé cuenta por el secretario.
 
 ###### Artículo 150
 
@@ -821,7 +803,7 @@ En la resolución judicial en que se disponga la disolución de una sociedad mer
 
 1. Cuando el tribunal considere que deba fundar la sentencia, exclusivamente, en el supuesto de la existencia de un delito o cuando una de las partes, en la oportunidad procesal correspondiente, tache de falso un documento de influencia notoria en la decisión del asunto, procede de la forma siguiente: a) Suspende el curso del proceso y comunica al fiscal lo acontecido, con una síntesis del hecho presuntamente delictivo que pone en su conocimiento; b) le concede un plazo de treinta días para que investigue el hecho informado y le dé a conocer si existen elementos para poder promover la acción penal, en su momento, o no; c) si el fiscal decide la incoación del proceso penal, el tribunal archiva el expediente hasta que este se resuelva y le impone a aquel la obligación de informar el resultado;
 
-7 de diciembre de 2021 d) una vez conocida la decisión recaída en el proceso penal, el tribunal reanuda la tramitación del asunto en el estado en el que se encontraba, si fuera procedente; e) cuando el fiscal informe que no existen elementos para poder promover la acción penal, se continúa el proceso y se resuelve en la forma que corresponda. 2. El plazo previsto en el inciso b) del apartado anterior puede prorrogarse por diez días, a solicitud del fiscal.
+d) una vez conocida la decisión recaída en el proceso penal, el tribunal reanuda la tramitación del asunto en el estado en el que se encontraba, si fuera procedente; e) cuando el fiscal informe que no existen elementos para poder promover la acción penal, se continúa el proceso y se resuelve en la forma que corresponda. 2. El plazo previsto en el inciso b) del apartado anterior puede prorrogarse por diez días, a solicitud del fiscal.
 
 ###### Artículo 156
 
@@ -843,7 +825,7 @@ Las sentencias se dictan en los plazos establecidos en este Código, salvo que, 
 
 Las sentencias que resuelven los recursos de apelación y de casación, y el proceso de revisión se redactan ajustadas, en lo pertinente, a lo establecido en los incisos a), b), e), h) e i), del Artículo 157 de este Código y expresan, además: a) La síntesis del fallo de la sentencia recurrida;
 
-7 de diciembre de 2021 b) en las de apelación, la síntesis de la inconformidad; c) en las de casación, los preceptos autorizantes e infringidos de los motivos en los que se fundamenta el recurso y la respuesta razonada a cada uno de ellos.
+b) en las de apelación, la síntesis de la inconformidad; c) en las de casación, los preceptos autorizantes e infringidos de los motivos en los que se fundamenta el recurso y la respuesta razonada a cada uno de ellos.
 
 ###### Artículo 161
 
@@ -881,7 +863,7 @@ El estado diario se mantiene en tablilla durante cinco días y contiene los núm
 
 1. La diligencia de citación se hace por medio de cédula que contiene los particulares siguientes: a) El tribunal que la dispone; b) los nombres y apellidos del que deba ser citado, y la dirección de su domicilio o del lugar donde deba practicarse la diligencia; c) el objeto de la citación; d) el lugar, el día y la hora en que deba concurrir el citado; e) el apercibimiento de que, si no concurre sin causa justificada, asumirá los perjuicios procedentes en derecho. 2. La citación debe hacerse personalmente siempre que sea posible; en su defecto, se realiza por medio de un familiar o un vecino, mayores de edad, un miembro del órgano de justicia laboral o de cualquier otra organización social o de masas, algún directivo, funcionario o representante de la entidad o la dependencia de esta de que se trate.
 
-7 de diciembre de 2021 3. Cuando la citación no se efectúe personalmente con el interesado, en la diligencia de entrega de la cédula se hace constar la obligación de quien la reciba de entregarla al citado, inmediatamente, con los apercibimientos procedentes si no lo hiciera.
+3. Cuando la citación no se efectúe personalmente con el interesado, en la diligencia de entrega de la cédula se hace constar la obligación de quien la reciba de entregarla al citado, inmediatamente, con los apercibimientos procedentes si no lo hiciera.
 
 ###### Artículo 169
 
@@ -914,8 +896,6 @@ Las diligencias de citación, emplazamiento, notificación y requerimiento que d
 ###### Artículo 176
 
 Cuando la persona notificada, citada, emplazada o requerida se dé por enterada de lo dispuesto, en cualquier forma, la diligencia surte todos sus efectos, aunque no se haya realizado conforme a las previsiones anteriores.
-
-7 de diciembre de 2021
 
 ###### Artículo 177
 
@@ -953,7 +933,7 @@ NULIDADES
 
 1. Los tribunales, de oficio o a instancia de parte, declaran la nulidad de las actuaciones en los casos en los que, por violación de las garantías del debido proceso o el incumplimiento de las formalidades legales, se produzca o pueda producirse indefensión o algún perjuicio irreparable a cualquiera de las partes.
 
-7 de diciembre de 2021 2. Si se trata de resoluciones judiciales, las partes deben establecer el recurso que la ley autoriza.
+2. Si se trata de resoluciones judiciales, las partes deben establecer el recurso que la ley autoriza.
 
 ###### Artículo 184
 
@@ -987,7 +967,7 @@ En los procesos que regula este Código, las correcciones disciplinarias pueden 
 
 Son causas de imposición de medidas disciplinarias: 1. En cuanto a los magistrados y jueces, las infracciones que cometan en la tramitación de los asuntos de los que conozcan. 2. Para los secretarios judiciales, las violaciones en las que incurran en las actuaciones a su cargo. 3. En relación con las partes y sus representantes, los abogados y sus auxiliares: a) Infringir las disposiciones de este Código en sus escritos, peticiones u otra actuación que realice durante el proceso;
 
-7 de diciembre de 2021 b) no observar, en ocasión del ejercicio de sus funciones en el proceso, el debido respeto a los tribunales; c) alterarse de manera grave o faltarle el respeto a otra persona, durante el desarrollo del proceso; d) interrumpir las audiencias, perturbar el orden, de cualquier modo, desobedecer a quien preside el tribunal, cuando sea requerido en sus alegaciones orales o menoscabar el respeto y la consideración debidos al órgano judicial durante la celebración del acto de justicia; e) ausentarse a las audiencias sin causa justificada. 4. Respecto a los peritos, testigos y cualquier persona del público asistente a las audiencias, los actos que menoscaben el respeto y la obediencia debidos a los tribunales.
+b) no observar, en ocasión del ejercicio de sus funciones en el proceso, el debido respeto a los tribunales; c) alterarse de manera grave o faltarle el respeto a otra persona, durante el desarrollo del proceso; d) interrumpir las audiencias, perturbar el orden, de cualquier modo, desobedecer a quien preside el tribunal, cuando sea requerido en sus alegaciones orales o menoscabar el respeto y la consideración debidos al órgano judicial durante la celebración del acto de justicia; e) ausentarse a las audiencias sin causa justificada. 4. Respecto a los peritos, testigos y cualquier persona del público asistente a las audiencias, los actos que menoscaben el respeto y la obediencia debidos a los tribunales.
 
 ###### Artículo 191
 
@@ -1009,7 +989,7 @@ El tribunal impone las correcciones disciplinarias inmediatamente y sin trámite
 
 1. Contra las correcciones disciplinarias impuestas a los magistrados, los jueces, los abogados y sus auxiliares, y los secretarios judiciales, estos pueden solicitar que se les oiga en justicia por el propio tribunal que las haya impuesto, en un plazo de tres días.
 
-7 de diciembre de 2021 2. A ese efecto, se convoca a los interesados a una audiencia, que se celebra dentro de los cinco días posteriores a la fecha de la solicitud, en la cual interviene el fiscal. 3. El tribunal, mediante auto, puede confirmar, atenuar o dejar sin efecto la medida impuesta, sin ulterior recurso.
+2. A ese efecto, se convoca a los interesados a una audiencia, que se celebra dentro de los cinco días posteriores a la fecha de la solicitud, en la cual interviene el fiscal. 3. El tribunal, mediante auto, puede confirmar, atenuar o dejar sin efecto la medida impuesta, sin ulterior recurso.
 
 ###### Artículo 196
 
@@ -1058,8 +1038,6 @@ La condena al pago de las costas a una o más partes implica la obligación de e
 ###### Artículo 205
 
 Entre las costas procesales se encuentran comprendidos: a) Los gastos en los que se incurra por la prestación del servicio profesional de los abogados; b) la retribución debida a los peritos con derecho a ella, designados para la práctica de la prueba pericial propuesta por las partes o acordada de oficio por el tribunal; c) los gastos de indemnización debidos a los testigos que hayan concurrido a prestar declaración, si los reclaman; d) cualquier otro gasto por concepto de derechos para la expedición de certificaciones, testimonios u otra clase de documentos que los devenguen y que haya sido necesario traer al proceso.
-
-7 de diciembre de 2021
 
 ###### Artículo 206
 
@@ -1117,7 +1095,7 @@ EXPEDIENTES DEL PROCESO
 
 1. Con el escrito de promoción de cada asunto se inicia un expediente, el que se numera y asienta en el libro correspondiente; se le incorporan sucesivamente los demás escritos y actuaciones relativos al proceso; todos los folios se enumeran correlativamente. 2. Cuando, por cualquier causa, se haya perdido o destruido un expediente, el tribunal interesa a las partes que aporten las copias de los documentos integrantes de él, de las que
 
-7 de diciembre de 2021 dispongan y procede a su autenticación; a ese fin, le confiere traslado a las demás partes, para que puedan manifestar su desacuerdo y, en caso de no hacerlo, la tiene por fidedigna. 3. Cuando no se aporten copias o estas sean impugnadas, el tribunal practica las pruebas necesarias para reconstruir las actuaciones. 4. Cuando la reconstrucción no sea posible, el tribunal dispone la realización de los actos procesales nuevamente.
+dispongan y procede a su autenticación; a ese fin, le confiere traslado a las demás partes, para que puedan manifestar su desacuerdo y, en caso de no hacerlo, la tiene por fidedigna. 3. Cuando no se aporten copias o estas sean impugnadas, el tribunal practica las pruebas necesarias para reconstruir las actuaciones. 4. Cuando la reconstrucción no sea posible, el tribunal dispone la realización de los actos procesales nuevamente.
 
 ###### Artículo 219
 
@@ -1158,8 +1136,6 @@ En caso de que la decisión sea impugnada, el tribunal puede convocar a una audi
 ###### Artículo 226
 
 Si el solicitante no concurre a la audiencia, injustificadamente, se le tiene por desistido.
-
-7 de diciembre de 2021
 
 ###### Artículo 227
 
@@ -1213,7 +1189,7 @@ Si la medida cautelar está dirigida al aseguramiento de obligaciones de pago, c
 
 1. Cuando la medida cautelar sea solicitada y adoptada antes de la presentación de la demanda principal, el actor debe interponerla en el plazo de los veinte días siguientes a la notificación de la resolución en la que se disponga su adopción.
 
-7 de diciembre de 2021 2. De no interponerse la demanda, la medida adoptada queda sin efecto y se archivan las actuaciones.
+2. De no interponerse la demanda, la medida adoptada queda sin efecto y se archivan las actuaciones.
 
 ###### Artículo 238
 
@@ -1251,8 +1227,6 @@ El destinatario de la medida, una vez acordada, puede solicitar al tribunal que 
 
 1. La medida cautelar, una vez dispuesta, puede ser sustituida, modificada o revocada, a instancia de parte o interviniente, cuando varíen las circunstancias, mediante el procedimiento previsto para su adopción. 2. Durante la tramitación del recurso de casación, no se pueden hacer solicitudes de adopción, modificación, sustitución o revocación de medidas cautelares, salvo que circunstancias excepcionales lo ameriten.
 
-7 de diciembre de 2021
-
 #### SECCIÓN SEGUNDA
 
 Medidas cautelares relativas a bienes
@@ -1276,8 +1250,6 @@ El pronunciamiento sobre la admisión o denegación de la medida se realiza sin 
 ###### Artículo 251
 
 Cuando el tribunal considere que, para la adopción de la medida cautelar, deba escuchar las razones de los intervinientes, puede convocarlos a una audiencia, en el plazo de los diez días siguientes a la promoción.
-
-7 de diciembre de 2021
 
 ###### Artículo 252
 
@@ -1323,7 +1295,7 @@ En los casos en los que la medida cautelar de embargo de cuenta bancaria haya re
 
 1. La modificación de la medida cautelar establecida en el artículo anterior no debe atentar contra la ejecución del fallo y está sujeta a un plazo prudencial que se determina por el tribunal.
 
-7 de diciembre de 2021 2. A este efecto, el deudor aporta, con la solicitud, el criterio del banco en el que opere y, si se trata de una entidad estatal, además, la opinión de su instancia superior. 3. El tribunal, antes de decidir, escucha el parecer del acreedor.
+2. A este efecto, el deudor aporta, con la solicitud, el criterio del banco en el que opere y, si se trata de una entidad estatal, además, la opinión de su instancia superior. 3. El tribunal, antes de decidir, escucha el parecer del acreedor.
 
 ###### Artículo 263
 
@@ -1361,7 +1333,7 @@ La medida cautelar de designación de interventor, gestor depositario o cualquie
 
 Son facultades y deberes del designado: a) Conservar los bienes a su cuidado; b) realizar las reparaciones menores y de mantenimiento que exija su naturaleza; c) administrar los bienes a su cuidado, según su destino;
 
-7 de diciembre de 2021 d) otras que el tribunal determine, de acuerdo con la naturaleza de la cautela y de la función del designado.
+d) otras que el tribunal determine, de acuerdo con la naturaleza de la cautela y de la función del designado.
 
 ###### Artículo 272
 
@@ -1387,7 +1359,7 @@ El embargo de buque, embarcación o artefacto naval se rige por las reglas que s
 
 Por crédito marítimo se entiende la alegación de un derecho o de un crédito que tenga por causa: a) Los daños causados por un buque, embarcación o artefacto naval, por abordaje o de otro modo; b) la pérdida de vidas humanas o los daños corporales causados por un buque, embarcación o artefacto naval o provenientes de su explotación; c) la asistencia o el salvamento; d) los contratos relativos a la utilización o al arriendo de un buque, embarcación o artefacto naval mediante póliza de fletamento o de otro modo; e) los contratos relativos al transporte de mercancías por un buque, embarcación o artefacto naval en virtud de una póliza de fletamento, de un conocimiento o de otra forma; f) las pérdidas o los daños causados a las mercancías y los equipajes transportados por un buque, embarcación o artefacto naval; g) la avería común; h) el préstamo a la gruesa; i) el remolque; j) el pilotaje; k) el suministro de productos o de materiales hechos a un buque, embarcación o artefacto naval para su explotación o su conservación; l) la construcción, la reparación, el equipamiento o los gastos de puerto de un buque, embarcación o artefacto naval;
 
-7 de diciembre de 2021 m) los salarios del capitán y la oficialidad o tripulación; n) los desembolsos del capitán y por los cargadores, los fletadores o los agentes por cuenta del buque, embarcación o artefacto naval o de su propietario; ñ) la propiedad impugnada de un buque, embarcación o artefacto naval; o) la copropiedad impugnada de un buque, embarcación o artefacto naval, su posesión o su explotación, o los derechos a los productos de la explotación de un buque, embarcación o artefacto naval para la ejecución de un título; p) cualquier hipoteca naval.
+m) los salarios del capitán y la oficialidad o tripulación; n) los desembolsos del capitán y por los cargadores, los fletadores o los agentes por cuenta del buque, embarcación o artefacto naval o de su propietario; ñ) la propiedad impugnada de un buque, embarcación o artefacto naval; o) la copropiedad impugnada de un buque, embarcación o artefacto naval, su posesión o su explotación, o los derechos a los productos de la explotación de un buque, embarcación o artefacto naval para la ejecución de un título; p) cualquier hipoteca naval.
 
 ###### Artículo 277
 
@@ -1413,8 +1385,6 @@ La entidad designada como depositaria, en adición a las obligaciones generales 
 
 Lo dispuesto en los artículos de esta Sección resulta de aplicación, en lo atinente, al embargo de aeronaves en aeropuertos de la República de Cuba.
 
-7 de diciembre de 2021
-
 #### SECCIÓN CUARTA
 
 Medidas cautelares relativas a las personas y las familias
@@ -1438,8 +1408,6 @@ Cuando concurran razones de urgencia u otras que así lo justifiquen, el tribuna
 ###### Artículo 287
 
 Los demás intervinientes en el proceso o expediente pueden interesar las medidas cautelares previstas en el Artículo 283 de este Código en cualquier estado de la tramitación, siempre que se sustenten en la satisfacción del interés superior del niño o en la protección a la persona en situación de vulnerabilidad.
-
-7 de diciembre de 2021
 
 ###### Artículo 288
 
@@ -1489,7 +1457,7 @@ Las partes pueden proponer pruebas sobre todo tipo de hechos o circunstancias de
 
 No requieren prueba: a) El derecho nacional vigente y los tratados internacionales que resulten de aplicación; b) los hechos notorios por su publicidad y evidencia; c) los hechos admitidos o no negados por las partes, a menos que la materia a que se refieran esté fuera de su poder de disposición;
 
-7 de diciembre de 2021 d) los hechos favorecidos por una presunción legal.
+d) los hechos favorecidos por una presunción legal.
 
 ###### Artículo 298
 
@@ -1543,8 +1511,6 @@ Para la práctica de las pruebas, conforme a lo dispuesto en el artículo anteri
 
 Puede disponerse la práctica de determinados medios probatorios a través de videoconferencia u otros medios tecnológicos aptos para transmitir, directamente y de modo fiable, la imagen y el sonido.
 
-7 de diciembre de 2021
-
 ###### Artículo 311
 
 1. La práctica de la prueba, conforme a lo dispuesto en el artículo anterior, se hace constar en un acta sucinta y, además, se documenta en un soporte idóneo para conservar la imagen y el sonido; el tribunal cuida de que este quede resguardado durante el transcurso del proceso. 2. De no ser posible la documentación de la diligencia en forma digital, se deja referencia pormenorizada de su resultado en el acta.
@@ -1597,8 +1563,6 @@ Las preguntas se formulan oralmente, en el momento de practicarse la prueba, con
 
 El tribunal rechaza de oficio o a instancia de parte, en el acto, las preguntas que no reúnan los requisitos a que se refiere el artículo anterior y las que resulten capciosas, inútiles o impertinentes.
 
-7 de diciembre de 2021
-
 ###### Artículo 322
 
 1. El declarante responde por sí mismo, de palabra y sobre lo que conozca de aquello que se le pregunta. 2. Excepcionalmente, el tribunal puede permitirle que consulte en el acto simples notas o apuntes.
@@ -1630,8 +1594,6 @@ Evacuado el interrogatorio, las partes, por sí o por medio de sus abogados, pue
 ###### Artículo 329
 
 1. Los órganos u organismos del Estado pueden optar por comparecer ante el tribunal a evacuar la diligencia, por medio de su representante legal, o por prestar declaración mediante un informe. 2. En cuanto a las demás personas jurídicas, el tribunal decide si llama a declarar personalmente a sus representantes legales o les solicita un informe en el que respondan las preguntas de las partes y del órgano judicial. 3. De disponerse la práctica de la prueba mediante informe, se procede en la forma establecida en el Artículo 326 de este Código.
-
-7 de diciembre de 2021
 
 ###### Artículo 330
 
@@ -1668,8 +1630,6 @@ Los documentos públicos son traídos a las actuaciones mediante los originales,
 ###### Artículo 337
 
 1. No puede obligarse a la exhibición de documentos privados a quienes no sean partes en el proceso; si están dispuestos a la exhibición, el secretario se constituye en su domicilio u oficina para testimoniarlos. 2. En cuanto a los documentos obrantes en poder de la parte contraria, se está a lo que disponen los artículos 293 al 295 de este Código.
-
-7 de diciembre de 2021
 
 ###### Artículo 338
 
@@ -1731,7 +1691,7 @@ Al proponer la prueba, la parte expresa con toda precisión los particulares que
 
 1. Las partes pueden sugerir los peritos que consideren apropiados según la experticia requerida.
 
-7 de diciembre de 2021 2. Los peritos son designados por el tribunal al pronunciarse sobre la admisión de la prueba.
+2. Los peritos son designados por el tribunal al pronunciarse sobre la admisión de la prueba.
 
 ###### Artículo 352
 
@@ -1764,8 +1724,6 @@ Es inhábil para prestar servicios como perito la persona en quien concurra algu
 ###### Artículo 359
 
 1. Los peritos deben presentar dictamen mediante escrito en el plazo fijado por el tribunal. 2. Cuando sean varios, presentan su dictamen conjuntamente, en forma escrita y razonada y, si no estuvieran de acuerdo, dictaminan por separado; en este supuesto, el tribunal puede disponer que se practique de nuevo la prueba con la intervención de otros peritos.
-
-7 de diciembre de 2021
 
 ###### Artículo 360
 
@@ -1810,8 +1768,6 @@ Las partes, sus representantes y abogados pueden concurrir a la diligencia de re
 ###### Artículo 369
 
 Puede disponerse que las pruebas de reconocimiento judicial y pericial se practiquen simultáneamente, conforme a las reglas establecidas para cada una de ellas.
-
-7 de diciembre de 2021
 
 ###### Artículo 370
 
@@ -1865,7 +1821,7 @@ Antes de prestar declaración, el testigo es advertido de la obligación de deci
 
 El testigo es interrogado, antes de proceder a su examen: a) Por su nombre, apellidos, número de identidad, lugar de nacimiento, ciudadanía, edad, estado civil, ocupación y domicilio;
 
-7 de diciembre de 2021 b) por las causas que puedan comprenderle del Artículo 356 de este Código; c) si ha sido sancionado por perjurio.
+b) por las causas que puedan comprenderle del Artículo 356 de este Código; c) si ha sido sancionado por perjurio.
 
 ###### Artículo 382
 
@@ -1915,7 +1871,7 @@ El testigo puede ser tachado por la parte contraria a la que lo propuso siempre 
 
 La tacha puede formularse: a) En el acto de la declaración;
 
-7 de diciembre de 2021 b) en el plazo de los dos días siguientes a esta o de haberse unido a las actuaciones las resultas del despacho librado.
+b) en el plazo de los dos días siguientes a esta o de haberse unido a las actuaciones las resultas del despacho librado.
 
 ###### Artículo 394
 
@@ -1957,7 +1913,7 @@ AMPARO EN ACTUACIONES JUDICIALES
 
 1. Para obtener el amparo es suficiente que el perturbado o despojado lo solicite por escrito, siempre que los fundamentos que justifiquen su solicitud consten en las actuaciones o que, en su defecto, se presenten documentos fehacientes que los demuestren.
 
-7 de diciembre de 2021 2. En los casos previstos en el apartado anterior, el tribunal resuelve el amparo, inmediatamente y sin trámites, y dispone que se practiquen las diligencias necesarias para hacerlo efectivo.
+2. En los casos previstos en el apartado anterior, el tribunal resuelve el amparo, inmediatamente y sin trámites, y dispone que se practiquen las diligencias necesarias para hacerlo efectivo.
 
 ###### Artículo 402
 
@@ -1995,7 +1951,7 @@ Ninguna resolución judicial puede ser revocada por motivos de forma a menos que
 
 1. Salvo en los casos en los que la ley disponga expresamente lo contrario, la admisión de un recurso impide que se ejecute, en todo o en parte, la resolución contra la cual se haya interpuesto. 2. Excepcionalmente, la parte favorecida por la resolución, puede instar su ejecución; el tribunal, cuando lo considere pertinente, la condiciona a la prestación de fianza, que debe constituirse en el plazo de cinco días. 3. La ejecución se solicita mediante escrito razonado ante el tribunal que conoce del recurso, el que, de admitirla, remite los oportunos testimonios al tribunal inferior a los efectos procedentes; de revocarse la resolución, con la fianza prestada se cubren las responsabilidades por daños y perjuicios resultantes.
 
-7 de diciembre de 2021 4. La solicitud del cumplimiento de la resolución se tramita en pieza separada y no impide la sustanciación del recurso.
+4. La solicitud del cumplimiento de la resolución se tramita en pieza separada y no impide la sustanciación del recurso.
 
 ###### Artículo 409
 
@@ -2053,7 +2009,7 @@ Recurso de apelación
 
 1. Procede el recurso de apelación contra las siguientes resoluciones dictadas por el Tribunal Municipal Popular: a) Las sentencias;
 
-7 de diciembre de 2021 b) los autos que declaren la inadmisión de la demanda o pongan fin al proceso haciendo imposible su continuación, para lo cual es obligatorio agotar previamente el recurso de súplica; c) los autos resolutorios del recurso de súplica dictados en el trámite de ejecución de sentencia referidos a puntos sustanciales no controvertidos en el proceso ni decididos en la ejecutoria, o en contradicción con los términos de esta. 2. Asimismo, son impugnables en apelación las resoluciones definitivas del Tribunal Provincial Popular, en materia del trabajo y la seguridad social.
+b) los autos que declaren la inadmisión de la demanda o pongan fin al proceso haciendo imposible su continuación, para lo cual es obligatorio agotar previamente el recurso de súplica; c) los autos resolutorios del recurso de súplica dictados en el trámite de ejecución de sentencia referidos a puntos sustanciales no controvertidos en el proceso ni decididos en la ejecutoria, o en contradicción con los términos de esta. 2. Asimismo, son impugnables en apelación las resoluciones definitivas del Tribunal Provincial Popular, en materia del trabajo y la seguridad social.
 
 ###### Artículo 421
 
@@ -2083,8 +2039,6 @@ Puede proponerse prueba en la segunda instancia cuando: a) En la primera se dene
 
 La celebración de vista puede ser dispuesta por el tribunal, cuando haya sido solicitada por alguna de las partes.
 
-7 de diciembre de 2021
-
 ###### Artículo 428
 
 1. Si no se hubieran admitido pruebas o en el caso de que todas las propuestas fueran posibles de practicar el día de la vista, el tribunal señala esta última en un plazo que no exceda de los diez días siguientes a la admisión del recurso. 2. Este mismo plazo comienza a contarse desde el vencimiento del concedido para la práctica de las demás pruebas, o del recibo de los despachos librados a sus efectos, según el caso.
@@ -2108,8 +2062,6 @@ Recurso de casación
 ###### Artículo 432
 
 Procede el recurso de casación por los motivos siguientes: a) El quebrantamiento de formalidades procesales y de garantías de las partes, siempre que sean suficientes para arribar a una decisión distinta de la adoptada por el tribunal; b) la arbitrariedad o irracionalidad en la valoración de la prueba, con trascendencia al fallo, que condujo a tener por justificada una situación de hecho distinta a la demostrada; c) la infracción, con trascendencia al fallo, de la interpretación y aplicación de las fuentes legales previstas en el Artículo 4 de este Código.
-
-7 de diciembre de 2021
 
 ###### Artículo 433
 
@@ -2135,8 +2087,6 @@ Señalada la vista, es obligatoria la asistencia de la parte que la haya solicit
 
 Celebrada la vista o no dispuesta su celebración, el tribunal dicta la sentencia en un plazo que no exceda de treinta días, contados a partir de la celebración o de la admisión del recurso, según el caso.
 
-7 de diciembre de 2021
-
 ###### Artículo 439
 
 1. En la sentencia que desestime el recurso de casación, el tribunal hace pronunciamiento expreso y razonado sobre todos los motivos que lo sustentan, además, ratifica la resolución impugnada y declara su firmeza. 2. Si el tribunal estima alguno de los motivos establecidos, en todo o en parte, revoca la resolución impugnada y dicta una nueva sentencia en los términos en que debió hacerlo el tribunal de instancia. 3. Cuando, al estimar alguno de los motivos del recurso, en todo o en parte, el tribunal advierta la existencia de infracciones en la resolución impugnada o en la tramitación que le precede, que no puedan ser subsanadas por el juzgamiento de casación, acoge el recurso, dispone la nulidad de las actuaciones hasta el trámite en el que se produjo el quebrantamiento y devuelve el expediente al tribunal del que proceda para su subsanación. 4. Si existen infracciones que no pueden ser subsanadas de otro modo, por quebrantar las garantías esenciales del debido proceso o la aplicación del Derecho al caso concreto, aunque no sean referidas por el recurrente, el tribunal, sin entrar a conocer de los motivos esgrimidos en el recurso, declara, de oficio, la nulidad de la resolución impugnada y devuelve las actuaciones al tribunal del que proceden para que se dicte una nueva resolución en la que se corrija la infracción, o anula las actuaciones hasta el trámite en el que se produjo el quebrantamiento, para que se proceda a su subsanación por el órgano judicial inferior.
@@ -2157,8 +2107,6 @@ Las resoluciones firmes solo pueden ser examinadas mediante el proceso de revisi
 
 1. Procede la revisión de resolución firme: a) Si se obtienen documentos decisivos de los que no se pudo disponer a tiempo por fuerza mayor o por obra de la contraparte; b) si el fallo se funda en un documento que, al tiempo de dictarse, ignoraba la parte haber sido declarado falso en un proceso penal o se declara después la falsedad por esa vía; c) cuando, habiéndose dictado en virtud de prueba testifical, los testigos hubieran sido después sancionados por perjurio y su declaración hubiera servido de fundamento a la sentencia; d) cuando la sentencia haya sido dictada por un tribunal cuyos integrantes sean posteriormente sancionados por prevaricación o cohecho cometido al dictarla o decidida debido a la violencia ejercida sobre ellos; e) cuando, atendiendo a argumento debidamente fundamentado, se constate una situación de indefensión concreta, con trascendencia al resultado del proceso, en la que haya sido colocada la parte interesada, por obra de la contraparte, de los representantes procesales o por disposición del tribunal que dictó la resolución, al haberle privado, indebidamente, de las garantías del debido proceso o del ejercicio de algún derecho previsto en la Constitución de la República y las leyes. 2. La demanda y la contestación se redactan en la forma establecida para el proceso ordinario, en lo pertinente.
 
-7 de diciembre de 2021
-
 ###### Artículo 443
 
 Pueden promover la revisión: a) Los que hayan sido partes en el proceso o sus causahabientes; b) cualquier persona que demuestre suficientemente tener un interés legítimo vulnerado por la resolución judicial sujeta al proceso; c) el Fiscal General de la República; d) el Presidente del Tribunal Supremo Popular; e) el Ministro de Justicia.
@@ -2175,7 +2123,7 @@ Pueden promover la revisión: a) Los que hayan sido partes en el proceso o sus c
 
 1. Presentada la demanda, el tribunal la eleva, conjuntamente con las actuaciones correspondientes, en un plazo que no exceda de diez días y, recibido el expediente, la Sala correspondiente del Tribunal Supremo Popular, resuelve lo que proceda sobre su admisión. 2. Admitida la demanda, se emplaza al fiscal y a los que en ellas hayan figurado como partes para que se personen y contesten lo que, a juicio de cada uno, corresponda; los emplazamientos se hacen con entrega de las copias respectivas, por el plazo de quince días.
 
-7 de diciembre de 2021 3. Contestada la demanda o transcurrido el plazo que señala el párrafo anterior, el tribunal dicta la sentencia en un plazo que no exceda de treinta días. 4. No obstante lo dispuesto en el apartado anterior, el tribunal, de oficio o a instancia de parte, puede abrir previamente el proceso a prueba por un plazo que no exceda de sesenta días.
+3. Contestada la demanda o transcurrido el plazo que señala el párrafo anterior, el tribunal dicta la sentencia en un plazo que no exceda de treinta días. 4. No obstante lo dispuesto en el apartado anterior, el tribunal, de oficio o a instancia de parte, puede abrir previamente el proceso a prueba por un plazo que no exceda de sesenta días.
 
 ###### Artículo 447
 
@@ -2205,7 +2153,7 @@ Los modos de extinción del proceso son: a) El auto definitivo firme; b) la sent
 
 1. EI desistimiento se hace constar por declaración formulada por el demandante de no querer continuar el proceso y hace innecesaria la sentencia. 2. De la solicitud se confiere traslado a las demás partes por el plazo de cinco días a fin de que muestren su conformidad o no con él y, en su vista, el tribunal resuelve lo que corresponda sobre la continuación o no del proceso.
 
-7 de diciembre de 2021 3. Aunque todas las partes hayan mostrado su conformidad con el desistimiento, el tribunal, previo traslado al fiscal por tres días, puede disponer que el proceso continúe hasta su terminación, siempre que aquel sea contrario al interés social o a los derechos de las personas protegidas por la ley; en este caso, el fiscal asume la representación de dichos intereses o derechos. 4. El desistimiento por sí solo produce todos sus efectos si se formula antes del emplazamiento de la demanda.
+3. Aunque todas las partes hayan mostrado su conformidad con el desistimiento, el tribunal, previo traslado al fiscal por tres días, puede disponer que el proceso continúe hasta su terminación, siempre que aquel sea contrario al interés social o a los derechos de las personas protegidas por la ley; en este caso, el fiscal asume la representación de dichos intereses o derechos. 4. El desistimiento por sí solo produce todos sus efectos si se formula antes del emplazamiento de la demanda.
 
 ###### Artículo 453
 
@@ -2231,7 +2179,7 @@ RESOLUCIONES JUDICIALES
 
 1. Al promover la ejecución, el ejecutante puede solicitar las medidas cautelares que estime convenientes a su derecho, las cuales se tramitan de acuerdo con lo dispuesto en el Título V. 2. Si durante la ejecución se producen acuerdos parciales o totales sobre derechos reconocidos en la resolución a favor de una de las partes, se aprueban en este propio trámite y se ejecutan de la manera acordada.
 
-7 de diciembre de 2021 3. El tribunal puede derivar a la mediación, en la forma regulada en el Artículo 539 de este Código.
+3. El tribunal puede derivar a la mediación, en la forma regulada en el Artículo 539 de este Código.
 
 ###### Artículo 457
 
@@ -2253,7 +2201,7 @@ RESOLUCIONES JUDICIALES
 
 1. En el caso del pago de alimentos u otras prestaciones periódicas, se procede directamente al embargo en la proporción que este Código autoriza, de los haberes u otras prestaciones de cualquier clase que el condenado perciba, en forma que cubra las mensualidades vencidas y las sucesivas.
 
-7 de diciembre de 2021 2. De no poder hacerse efectivo el pago de la pensión conforme al apartado precedente, la ejecución se realiza mediante la vía de apremio.
+2. De no poder hacerse efectivo el pago de la pensión conforme al apartado precedente, la ejecución se realiza mediante la vía de apremio.
 
 ###### Artículo 462
 
@@ -2270,8 +2218,6 @@ Si la condena consiste en el cumplimiento de una obligación de no hacer: a) Se 
 ###### Artículo 465
 
 Cuando resulte imposible el cumplimiento de la ejecutoria del modo expuesto en los artículos que anteceden, la condena se convierte en el resarcimiento de daños y perjuicios, que se liquidan y hacen efectivos a tenor de lo que establece el artículo siguiente.
-
-7 de diciembre de 2021
 
 ###### Artículo 466
 
@@ -2301,7 +2247,7 @@ El tribunal, para el cumplimiento de sus resoluciones, ante la negativa o resist
 
 1. Las conminaciones personales consisten en el arresto y traslado del obligado o la entrada forzosa a la vivienda u otro inmueble.
 
-7 de diciembre de 2021 2. El arresto y traslado del obligado al tribunal procede si, debidamente convocado, se ausenta sin causa justificada o se niega al cumplimiento de la resolución judicial o entorpece su realización, en cuyo caso, puede procederse, además, a la formulación de denuncia por el delito correspondiente. 3. La entrada forzosa a la vivienda u otro inmueble procede cuando: a) Habiendo sido convocado el condenado para la ejecución, no se encuentre presente en el inmueble indicado; a ese efecto, el tribunal tiene amplias facultades para eliminar cualquier obstáculo e ingresar al lugar; b) por circunstancias justificadas, se requiera realizar la ejecución sin previa comunicación al condenado, siempre que esté presente en el lugar, aun cuando se oponga a su realización. 4. Si, en el caso a que se refiere el inciso a) del apartado anterior, no se encuentra presente el ejecutado ni algún miembro de su familia u otro conviviente mayor de edad, se procede a practicar la diligencia con la presencia de dos testigos residentes en la localidad.
+2. El arresto y traslado del obligado al tribunal procede si, debidamente convocado, se ausenta sin causa justificada o se niega al cumplimiento de la resolución judicial o entorpece su realización, en cuyo caso, puede procederse, además, a la formulación de denuncia por el delito correspondiente. 3. La entrada forzosa a la vivienda u otro inmueble procede cuando: a) Habiendo sido convocado el condenado para la ejecución, no se encuentre presente en el inmueble indicado; a ese efecto, el tribunal tiene amplias facultades para eliminar cualquier obstáculo e ingresar al lugar; b) por circunstancias justificadas, se requiera realizar la ejecución sin previa comunicación al condenado, siempre que esté presente en el lugar, aun cuando se oponga a su realización. 4. Si, en el caso a que se refiere el inciso a) del apartado anterior, no se encuentra presente el ejecutado ni algún miembro de su familia u otro conviviente mayor de edad, se procede a practicar la diligencia con la presencia de dos testigos residentes en la localidad.
 
 ###### Artículo 472
 
@@ -2315,7 +2261,7 @@ RECONOCIMIENTO Y EJECUCIÓN DE RESOLUCIONES EXTRANJERAS
 
 Las sentencias u otras resoluciones de tribunales extranjeros, que hayan adquirido firmeza en el país donde se dictaron, tienen la eficacia que les concedan los tratados vigentes para la República de Cuba y, si no los hubiera, se cumplen como las nacionales, siempre que concurran las condiciones siguientes: a) Que no hayan sido dictadas en aquellos asuntos sobre los cuales los tribunales cubanos ejercen de manera exclusiva su jurisdicción; b) que el demandado haya sido emplazado y notificado, en forma legal, de acuerdo con las normas del Estado de donde provenga el fallo; c) que no contravengan el orden público; d) que no sean incompatibles con resolución anterior dictada en la República de Cuba, entre las mismas partes, con el mismo objeto e identidad de causa; e) que no sean incompatibles con resolución precedente dictada en otro Estado, entre las mismas partes, con identidad objetiva y de causa, siempre que la primera resolución reúna las condiciones necesarias para su reconocimiento en la República de Cuba; f) que el proceso en el cual recayó la resolución cuyo reconocimiento se pretende, se haya iniciado con anterioridad a cualquier proceso promovido en la República de Cuba con identidad de sujetos, objeto y causa; g) que el tribunal extranjero que dictó la resolución tuviera competencia para ello; h) que el documento contentivo de la resolución haya sido expedido con los requisitos exigidos para su autenticidad en el país de donde proceda y con los establecidos en la legislación cubana para que surtan efectos en el territorio nacional;
 
-7 de diciembre de 2021 i) que se señale con precisión el domicilio o lugar de localización, en la República de Cuba, de la persona condenada por la resolución cuya ejecución se interesa.
+i) que se señale con precisión el domicilio o lugar de localización, en la República de Cuba, de la persona condenada por la resolución cuya ejecución se interesa.
 
 ###### Artículo 474
 
@@ -2349,7 +2295,7 @@ Cuando los títulos se encuentren en un archivo público y su entrega no sea pos
 
 1. Practicada la tasación y aprobada esta por el tribunal, en el caso de inmuebles, buques, embarcaciones o artefactos navales y bienes de valor patrimonial se ofrece al Estado su adquisición por el precio fijado, a fin de que pueda ejercitar el derecho de tanteo dentro del plazo de diez días.
 
-7 de diciembre de 2021 2. Si el Estado ejercita su derecho, consigna dentro de treinta días el importe del avalúo y, verificado, se adoptan las medidas necesarias para ponerlo en posesión de los bienes cuyo dominio adquiere; transcurrido dicho plazo sin que se haya efectuado la consignación, se entiende que el Estado renuncia a los beneficios del tanteo.
+2. Si el Estado ejercita su derecho, consigna dentro de treinta días el importe del avalúo y, verificado, se adoptan las medidas necesarias para ponerlo en posesión de los bienes cuyo dominio adquiere; transcurrido dicho plazo sin que se haya efectuado la consignación, se entiende que el Estado renuncia a los beneficios del tanteo.
 
 ###### Artículo 481
 
@@ -2382,8 +2328,6 @@ Las tercerías deben fundarse en el dominio de los bienes embargados al deudor o
 ###### Artículo 487
 
 Las demandas de tercería suspenden la ejecución y se sustancian por los trámites de las cuestiones incidentales.
-
-7 de diciembre de 2021
 
 ###### Artículo 488
 
@@ -2436,8 +2380,6 @@ AUDIENCIA EN REBELDÍA
 ###### Artículo 497
 
 Para la retroacción del proceso es requisito que el demandado se persone solicitando la audiencia en rebeldía dentro de un plazo igual al que la ley concede para la contestación, contado desde la fecha en la que tuvo conocimiento, en cualquier forma, de la existencia del proceso, o desde aquella en la que haya cesado la fuerza mayor impeditiva.
-
-7 de diciembre de 2021
 
 ###### Artículo 498
 
@@ -2499,8 +2441,6 @@ No procede la audiencia en rebeldía contra las sentencias firmes dictadas en lo
 
 Las sentencias firmes dictadas en rebeldía pueden ser ejecutadas, salvo el derecho del demandado para solicitar su ineficacia mediante la audiencia que se regula en el presente Título.
 
-7 de diciembre de 2021
-
 ###### Artículo 513
 
 El que haya obtenido la sentencia a su favor, no puede disponer libremente del bien o derecho que tenga en posesión, mientras no transcurran los plazos previstos en los artículos 507 y 509 de este Código, según el caso.
@@ -2549,7 +2489,7 @@ DEMANDA Y CONTESTACIÓN
 
 1. De las materias civil y familiar, se tramitan por el proceso ordinario: a) Las demandas sobre la interpretación, la modificación, la ineficacia, la terminación o el incumplimiento de los contratos civiles;
 
-7 de diciembre de 2021 b) las demandas sobre privación de la patria potestad o suspensión de su ejercicio; c) las demandas referidas a la declaración de nulidad del matrimonio; d) las demandas sobre el estado civil de las personas; e) las reclamaciones derivadas de la violación de los derechos inherentes a la personalidad; f) los conflictos que se susciten por la aplicación de la legislación familiar, con excepción de los que surjan con motivo del ejercicio de la patria potestad, entre cónyuges o integrantes de la unión de hecho sobre la administración y disfrute de los bienes comunes y las reclamaciones de alimentos; g) las demandas referidas a la ineficacia de los actos jurídicos o la nulidad de la escritura pública que lo contiene y de cualquier otro documento notarial; h) los conflictos relativos al derecho de propiedad; i) las demandas sobre la reivindicación, restitución, accesión o usucapión de bienes; j) los conflictos relativos a las infracciones de los derechos de la propiedad industrial; k) las reclamaciones derivadas del derecho de autor y derechos conexos; l) las demandas sobre el resarcimiento derivado de la responsabilidad civil extracontractual; m) las demandas de divorcio, en que se pretenda privar de la patria potestad o suspender de su ejercicio a alguno de los padres; n) las demandas para la decisión de las cuales la ley no establezca otro procedimiento. 2. Los conflictos en materia mercantil se tramitan por el proceso ordinario. 3. Las cuestiones susceptibles de modificación, que surjan posteriormente a la firmeza de la sentencia que ponga fin a los conflictos a que se contraen los incisos b), f) y m), del apartado 1, del presente artículo, se ventilan por los trámites que este Código señala para el proceso sumario.
+b) las demandas sobre privación de la patria potestad o suspensión de su ejercicio; c) las demandas referidas a la declaración de nulidad del matrimonio; d) las demandas sobre el estado civil de las personas; e) las reclamaciones derivadas de la violación de los derechos inherentes a la personalidad; f) los conflictos que se susciten por la aplicación de la legislación familiar, con excepción de los que surjan con motivo del ejercicio de la patria potestad, entre cónyuges o integrantes de la unión de hecho sobre la administración y disfrute de los bienes comunes y las reclamaciones de alimentos; g) las demandas referidas a la ineficacia de los actos jurídicos o la nulidad de la escritura pública que lo contiene y de cualquier otro documento notarial; h) los conflictos relativos al derecho de propiedad; i) las demandas sobre la reivindicación, restitución, accesión o usucapión de bienes; j) los conflictos relativos a las infracciones de los derechos de la propiedad industrial; k) las reclamaciones derivadas del derecho de autor y derechos conexos; l) las demandas sobre el resarcimiento derivado de la responsabilidad civil extracontractual; m) las demandas de divorcio, en que se pretenda privar de la patria potestad o suspender de su ejercicio a alguno de los padres; n) las demandas para la decisión de las cuales la ley no establezca otro procedimiento. 2. Los conflictos en materia mercantil se tramitan por el proceso ordinario. 3. Las cuestiones susceptibles de modificación, que surjan posteriormente a la firmeza de la sentencia que ponga fin a los conflictos a que se contraen los incisos b), f) y m), del apartado 1, del presente artículo, se ventilan por los trámites que este Código señala para el proceso sumario.
 
 ###### Artículo 521
 
@@ -2558,8 +2498,6 @@ La demanda se formula por escrito en el que se expresan: a) Las generales del ac
 ###### Artículo 522
 
 1. Con la demanda y la contestación se presentan los documentos justificativos de la representación. 2. Se aportan, asimismo, los documentos acreditativos de la condición con la que se comparece y en los que el actor o el demandado funden el derecho alegado; si no los tienen a su disposición, indican el archivo, oficina o lugar en que se encuentran los originales. 3. Con las demandas mercantiles se acredita, además, la realización previa de gestiones de cobro de la deuda o del cumplimiento de la obligación en que se fundamenta la reclamación.
-
-7 de diciembre de 2021
 
 ###### Artículo 523
 
@@ -2597,7 +2535,7 @@ El demandado, al personarse en el plazo establecido para contestar, puede allana
 
 1. Solo pueden proponerse como excepciones procesales las siguientes: a) La falta de competencia por razón de la materia; b) la falta de capacidad procesal; c) la indebida representación en el proceso; d) el defecto en el modo de proponer la demanda; e) la indebida acumulación de pretensiones; f) la litis pendencia en el mismo u otro tribunal;
 
-7 de diciembre de 2021 g) la falta de estado del proceso por no haberse ejercitado la acción por todas las personas que debieron hacerlo o no haberse demandado a todos los que deban serlo para que quede válidamente constituida la relación procesal. 2. En la contestación a la reconvención, el actor originario puede oponer, como excepción procesal, la improcedencia de aquella, por los motivos que se regulan en este Código.
+g) la falta de estado del proceso por no haberse ejercitado la acción por todas las personas que debieron hacerlo o no haberse demandado a todos los que deban serlo para que quede válidamente constituida la relación procesal. 2. En la contestación a la reconvención, el actor originario puede oponer, como excepción procesal, la improcedencia de aquella, por los motivos que se regulan en este Código.
 
 ###### Artículo 532
 
@@ -2627,8 +2565,6 @@ AUDIENCIA PRELIMINAR
 
 El tribunal puede convocar a la audiencia preliminar al directivo que represente legalmente a la persona jurídica y su incomparecencia injustificada puede ocasionar que se le imponga una multa que no exceda de trescientas cuotas.
 
-7 de diciembre de 2021
-
 ###### Artículo 538
 
 1. La audiencia preliminar tiene el cometido de: a) Escuchar a las partes sobre las alegaciones previamente formuladas, quienes pueden aclarar sus extremos, si resultan imprecisos, a juicio del tribunal o de las partes; b) concretar los hechos, la pretensión o la defensa, cuando las partes los modifiquen, siempre que la variación no tenga un carácter sustancial, en cuyo caso, se rechaza; c) resolver las excepciones procesales y cualquier otra cuestión que impida entrar al fondo del asunto, siempre que hayan sido debidamente propuestas por las partes en sus escritos o argüidas en el propio acto; d) conciliar todos o algunos de los puntos controvertidos, siempre que la naturaleza de las pretensiones formuladas tenga carácter disponible o derivar a la mediación en los casos que proceda; e) fijar los términos del objeto del proceso y del debate; f) pronunciarse sobre la admisión y denegación de los medios de prueba propuestos por las partes, y el orden para su práctica en el propio acto u otro posterior; g) cualquier otra actuación indispensable, orientada a garantizar la sustanciación del proceso. 2. Si el tribunal, en el ejercicio de la función conciliadora a que se refiere el inciso d) del apartado anterior, aprecia la conveniencia de que los litigantes alcancen un mayor grado de comunicación, al objeto de esclarecer o resolver por sí algunos de los extremos asociados a las pretensiones deducidas, puede suspender la audiencia preliminar, para que, en un plazo que no exceda de veinte días, fuera de la sede del tribunal y sin su intervención, arriben a un acuerdo. 3. Las partes están obligadas a presentar el escrito, suscrito por ambas, con los resultados alcanzados; si el acuerdo es claro y concluyente, dicta un auto en el que lo aprueba. 4. De no presentarse el escrito, no ser claros o concluyentes los términos en los que fue redactado o no haberse arribado a un acuerdo total, el tribunal dispone la continuación de la audiencia preliminar, sin renunciar a su actividad conciliadora.
@@ -2645,7 +2581,7 @@ Las decisiones que el tribunal adopte durante el acto pueden ser objeto de recur
 
 1. Sobre las excepciones procesales propuestas, el tribunal se pronuncia en el sentido siguiente: a) De estimar la falta de competencia por razón de la materia, dispone la conclusión del proceso, sin perjuicio del derecho del actor para presentar la demanda ante el tribunal que corresponda; b) de acoger la falta de capacidad procesal, la indebida representación o el defecto en el modo de proponer la demanda, se le concede al demandante un plazo que no exceda de cinco días para que lo subsane;
 
-7 de diciembre de 2021 c) de apreciar la indebida acumulación de pretensiones, se le exige al actor originario o reconvencional, que defina su pretensión principal y renuncie a las restantes que pretende acumular, en el acto o en un plazo que no exceda de cinco días; d) de estimar la litis pendencia, pone fin al proceso, con independencia del derecho del actor para ejercitarlo ante quien y como corresponda; e) de acoger la falta de estado, dispone que se constituya válidamente la relación jurídica procesal en un plazo que no exceda de cinco días. 2. Si el tribunal estima la improcedencia de la reconvención, dispone su inadmisión, sin perjuicio del derecho del interesado para interponer la demanda en el proceso que corresponda. 3. En los supuestos a que se refieren los incisos b), c) y e), del apartado 1, de este artículo, transcurrido el plazo concedido sin haberse cumplido lo dispuesto, se archivan las actuaciones.
+c) de apreciar la indebida acumulación de pretensiones, se le exige al actor originario o reconvencional, que defina su pretensión principal y renuncie a las restantes que pretende acumular, en el acto o en un plazo que no exceda de cinco días; d) de estimar la litis pendencia, pone fin al proceso, con independencia del derecho del actor para ejercitarlo ante quien y como corresponda; e) de acoger la falta de estado, dispone que se constituya válidamente la relación jurídica procesal en un plazo que no exceda de cinco días. 2. Si el tribunal estima la improcedencia de la reconvención, dispone su inadmisión, sin perjuicio del derecho del interesado para interponer la demanda en el proceso que corresponda. 3. En los supuestos a que se refieren los incisos b), c) y e), del apartado 1, de este artículo, transcurrido el plazo concedido sin haberse cumplido lo dispuesto, se archivan las actuaciones.
 
 ###### Artículo 542
 
@@ -2679,7 +2615,7 @@ Antes de que concluya la fase probatoria, previo a los alegatos orales conclusiv
 
 Concluida la práctica de las pruebas o, en su caso, el trámite a que se contrae el artículo anterior, el tribunal, en el propio acto, pide a las partes que formulen
 
-7 de diciembre de 2021 sus alegatos orales conclusivos y dispone que el proceso quede concluso para sentencia, la que se dicta en un plazo que no exceda de veinte días.
+sus alegatos orales conclusivos y dispone que el proceso quede concluso para sentencia, la que se dicta en un plazo que no exceda de veinte días.
 
 ###### Artículo 549
 
@@ -2702,8 +2638,6 @@ Lo previsto en los artículos 538, apartado 1, inciso d), 2, 3 y 4, y 539 de est
 ###### Artículo 552
 
 1. El proceso sumario se inicia mediante demanda que se formula en idénticos términos a lo previsto para el proceso ordinario, con excepción de los alimentos; las reclamaciones del trabajo y la seguridad social, y el sumario sobre el ejercicio de la capacidad jurídica y la provisión de apoyos y salvaguardias. 2. En el caso de la liquidación de la comunidad de bienes adquiridos en el matrimonio o la unión de hecho, se acompaña la relación de estos y las bases a cuyo tenor se propone la partición.
-
-7 de diciembre de 2021
 
 ###### Artículo 553
 
@@ -2735,7 +2669,7 @@ En todo lo no previsto expresamente en este capítulo, el proceso sumario se rig
 
 1. El tribunal, de oficio y antes de dar traslado al demandado, solicita de los centros de trabajo u otras entidades y organismos, los antecedentes e informes que constituyan los elementos fundamentales de prueba de la pretensión ejercitada, de no haberlos aportado quien promueva. 2. En vista de estos antecedentes, el tribunal fija una pensión alimenticia provisional que debe pagar el demandado mientras se sustancia el proceso, la cual, en ningún caso, puede exceder de los límites establecidos en el Artículo 249, apartado 2, de este Código;
 
-7 de diciembre de 2021 esta pensión es exigible por la vía de apremio y contra la resolución que la dispone no se admite recurso alguno.
+esta pensión es exigible por la vía de apremio y contra la resolución que la dispone no se admite recurso alguno.
 
 ###### Artículo 560
 
@@ -2777,7 +2711,7 @@ La demanda se ajusta a lo establecido en el Artículo 521 de este Código, en lo
 
 Con la admisión de la demanda, el tribunal dispone que se examine a la persona sobre la que versa la solicitud por dos médicos distintos al de asistencia; practica
 
-7 de diciembre de 2021 su reconocimiento y escucha al cónyuge o integrante de la unión de hecho y a los parientes que no hayan formulado la solicitud, preferentemente los más próximos, lo que debe cumplirse en un plazo que no exceda de diez días.
+su reconocimiento y escucha al cónyuge o integrante de la unión de hecho y a los parientes que no hayan formulado la solicitud, preferentemente los más próximos, lo que debe cumplirse en un plazo que no exceda de diez días.
 
 ###### Artículo 569
 
@@ -2797,7 +2731,7 @@ Una vez firme la sentencia, el tribunal envía oficio al Registro del estado civ
 
 1. Las demandas en materia del trabajo y de la seguridad social se interponen en los plazos siguientes: a) Diez días, cuando se impugne la decisión adoptada en un procedimiento previo, tanto en materia de disciplina, como de derechos del trabajo y de la seguridad social a corto plazo; b) treinta días, para la impugnación de la decisión de la última instancia administrativa en materia de seguridad social a largo plazo; c) ciento ochenta días naturales, para la reclamación de vulneraciones de los derechos del trabajo, siempre que no exista un procedimiento prejudicial que deba incoarse de acuerdo con la ley. 2. Los plazos a que se refieren los incisos a) y b) del apartado anterior, se computan a partir de la fecha de notificación de la decisión cuestionada; el contemplado en el inciso c), decursa desde el momento en que se produce la violación o desde que se tiene conocimiento de ella por el demandante.
 
-7 de diciembre de 2021 3. Para la presentación de la demanda es necesario agotar las vías previas de solución de conflictos establecidas en la ley. 4. Si el órgano o la autoridad al que le corresponde pronunciarse en la vía previa no lo hace en los plazos legalmente establecidos, el tribunal puede tenerla por agotada, a solicitud del actor, quien debe acreditar la fecha de presentación de la reclamación y la inactividad del órgano o autoridad encargado de resolverla en el caso concreto.
+3. Para la presentación de la demanda es necesario agotar las vías previas de solución de conflictos establecidas en la ley. 4. Si el órgano o la autoridad al que le corresponde pronunciarse en la vía previa no lo hace en los plazos legalmente establecidos, el tribunal puede tenerla por agotada, a solicitud del actor, quien debe acreditar la fecha de presentación de la reclamación y la inactividad del órgano o autoridad encargado de resolverla en el caso concreto.
 
 ###### Artículo 573
 
@@ -2826,8 +2760,6 @@ Al admitir la demanda, el tribunal puede acordar, de oficio o a instancia de par
 ###### Artículo 579
 
 En todo lo no previsto expresamente en este Capítulo, se aplican las reglas del proceso sumario.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO V
 
@@ -2859,7 +2791,7 @@ El escrito expresa la causal de la promoción y qué personas tienen vocación p
 
 1. Admitida la promoción, se confiere traslado a todos los interesados para que en el plazo de cinco días aleguen lo que convenga a su derecho, aporten los documentos y propongan las declaraciones de testigos que resulten necesarias, las que se practican en un plazo que no exceda de diez días.
 
-7 de diciembre de 2021 2. El fiscal es convocado para la práctica de las pruebas a que se refiere el apartado anterior.
+2. El fiscal es convocado para la práctica de las pruebas a que se refiere el apartado anterior.
 
 ###### Artículo 585
 
@@ -2889,7 +2821,7 @@ Procede la intervención judicial para la práctica de las operaciones relativas
 
 1. Si no se aportan los documentos relacionados en el artículo anterior, se concede el plazo de cinco días para su presentación, transcurrido el cual, sin ser evacuado, se dicta auto de inadmisión de la promoción. 2. En el caso del inciso d), del apartado 3, del artículo anterior, el tribunal puede admitir la solicitud, oídas las alegaciones del promovente, aunque no se aporten por este
 
-7 de diciembre de 2021 los documentos que se indican, en cuyo caso lo apercibe de su obligación de presentarlos antes de la celebración de la audiencia. 3. De no acreditarse oportunamente la titularidad del bien, derecho u obligación sujeto a registro u otra regulación especial, estos no se consideran parte del caudal a dividir.
+los documentos que se indican, en cuyo caso lo apercibe de su obligación de presentarlos antes de la celebración de la audiencia. 3. De no acreditarse oportunamente la titularidad del bien, derecho u obligación sujeto a registro u otra regulación especial, estos no se consideran parte del caudal a dividir.
 
 ###### Artículo 591
 
@@ -2910,8 +2842,6 @@ El tribunal encauza la discusión al objeto de alcanzar acuerdo y, una vez obten
 ###### Artículo 595
 
 De no obtenerse acuerdo, el tribunal deja constancia de los términos del conflicto y concede a las partes el plazo de diez días para la proposición de las pruebas justificativas de sus peticiones.
-
-7 de diciembre de 2021
 
 ###### Artículo 596
 
@@ -2957,8 +2887,6 @@ La prueba del otorgamiento del testamento puede ser corroborada o suplida, en ca
 
 1. Si alguien se opone a la adveración, se suspende la tramitación y se concede al oponente un plazo de treinta días para que establezca la demanda en proceso sumario. 2. Cuando el oponente ejercite este derecho, se archivan las actuaciones. 3. De no hacerlo, se tiene por desistido de la oposición y se continúa la tramitación en el estado en que se encontraba al disponerse la suspensión.
 
-7 de diciembre de 2021
-
 ###### Artículo 606
 
 Para dictar la resolución que corresponda, el tribunal comprueba el cumplimiento de las exigencias legales en el otorgamiento y documentación del testamento.
@@ -2995,7 +2923,7 @@ Los hechos declarados se presumen ciertos y los actos que se autoricen, eficaces
 
 1. Admitida la promoción y previo traslado al fiscal, se convoca a una audiencia a los fines de conocer el parecer de las personas indicadas en el artículo anterior y del fiscal.
 
-7 de diciembre de 2021 2. En el expediente de solicitud de consignación de bienes, se convoca al acreedor o al interesado en el pago, a fin de que acepte la consignación o reciba en el acto lo debido, de ser esto posible. 3. En los casos de divorcio en los que no existan hijos menores de edad, el tribunal, recibida la promoción, dicta la resolución que corresponda.
+2. En el expediente de solicitud de consignación de bienes, se convoca al acreedor o al interesado en el pago, a fin de que acepte la consignación o reciba en el acto lo debido, de ser esto posible. 3. En los casos de divorcio en los que no existan hijos menores de edad, el tribunal, recibida la promoción, dicta la resolución que corresponda.
 
 ###### Artículo 614
 
@@ -3029,7 +2957,7 @@ PROCESO EJECUTIVO DE TÍTULOS DE CRÉDITO
 
 1. Tienen fuerza ejecutiva los siguientes títulos líquidos, vencidos y exigibles: a) Las copias de escrituras públicas expedidas con arreglo a la ley; b) las letras de cambio, los pagarés y cheques con sus correspondientes protestos o las declaraciones equivalentes previstas en la legislación especial, salvo que se dispense al tenedor de hacer que se levante del protesto; c) los contratos derivados de operaciones crediticias realizadas por las instituciones financieras; d) las garantías derivadas de contratos; e) los documentos privados cuyo reconocimiento o el de su firma se pida y obtengan en diligencia previa a la ejecución; f) la confesión de la deuda en diligencia previa a la ejecución; g) las letras de cambio, los pagarés y cheques solo contra el aceptante de la letra, el emisor del pagaré o el librador del cheque, aun sin el protesto o las declaraciones equivalentes, cuyo reconocimiento de la deuda o el de su firma se pida y obtengan en diligencia previa a la ejecución.
 
-7 de diciembre de 2021 2. Los documentos suscritos por persona distinta al representante legal de la persona jurídica u otra debidamente autorizada, carecen de fuerza ejecutiva.
+2. Los documentos suscritos por persona distinta al representante legal de la persona jurídica u otra debidamente autorizada, carecen de fuerza ejecutiva.
 
 ###### Artículo 621
 
@@ -3063,7 +2991,7 @@ En la realización de la diligencia previa, el demandado está obligado a manife
 
 1. Cuando la demanda ejecutiva se funde en uno de los títulos a que se refiere el Artículo 620, apartado 1, incisos a), b), c) y d), de este Código, que no requieren
 
-7 de diciembre de 2021 diligencia previa para su preparación, el tribunal, en vista de los documentos presentados y si el título reúne los requisitos legales, dicta auto despachando la ejecución; en caso contrario, dicta auto de no admisión de la demanda. 2. Despachada la ejecución sin diligencia previa, se cita al deudor para que comparezca en un plazo que no exceda de diez días, con entrega del auto dictado y la copia de la demanda ejecutiva, a fin de realizar el requerimiento de pago. 3. De no hacerse efectivo el pago en la audiencia, o si no comparece el demandado sin causa justificada, el tribunal procede como lo disponen los artículos 626 y 627 de este Código, según el caso.
+diligencia previa para su preparación, el tribunal, en vista de los documentos presentados y si el título reúne los requisitos legales, dicta auto despachando la ejecución; en caso contrario, dicta auto de no admisión de la demanda. 2. Despachada la ejecución sin diligencia previa, se cita al deudor para que comparezca en un plazo que no exceda de diez días, con entrega del auto dictado y la copia de la demanda ejecutiva, a fin de realizar el requerimiento de pago. 3. De no hacerse efectivo el pago en la audiencia, o si no comparece el demandado sin causa justificada, el tribunal procede como lo disponen los artículos 626 y 627 de este Código, según el caso.
 
 ###### Artículo 629
 
@@ -3088,8 +3016,6 @@ La interposición del recurso contra la resolución que ponga fin al proceso, no
 ###### Artículo 634
 
 1. Las sentencias dictadas en esta clase de procesos, carecen de la autoridad de cosa juzgada. 2. De haberse denegado la ejecución, quien la haya promovido puede establecer el proceso de conocimiento que corresponda ante el tribunal competente. 3. Cumplida la sentencia, el ejecutado puede promover, en el plazo de ciento veinte días, el examen de lo resuelto mediante el proceso de conocimiento que corresponda y ante el propio tribunal que dispuso la ejecución.
-
-7 de diciembre de 2021
 
 ## TÍTULO VI
 
@@ -3131,7 +3057,7 @@ A los efectos de la adopción y ejecución de las medidas cautelares en apoyo al
 
 1. La parte que solicitó la adopción de la medida cautelar y el presidente de la Corte Cubana de Arbitraje Comercial Internacional, en el caso previsto en el Artículo 639,
 
-7 de diciembre de 2021 informan al órgano judicial, en los plazos establecidos por este, sobre el estado en que se encuentra la tramitación del proceso arbitral hasta su terminación. 2. De incumplirse la obligación prevista en el apartado anterior, el órgano judicial deja sin efecto las medidas adoptadas o las diligencias realizadas para su cumplimiento y archiva el expediente radicado a esos efectos.
+informan al órgano judicial, en los plazos establecidos por este, sobre el estado en que se encuentra la tramitación del proceso arbitral hasta su terminación. 2. De incumplirse la obligación prevista en el apartado anterior, el órgano judicial deja sin efecto las medidas adoptadas o las diligencias realizadas para su cumplimiento y archiva el expediente radicado a esos efectos.
 
 ### CAPÍTULO III
 
@@ -3173,7 +3099,7 @@ Las partes favorecidas por laudos arbitrales dictados por la Corte Cubana de Arb
 
 1. En los casos de la ejecución en el territorio nacional de los laudos dictados en procesos de arbitraje comercial internacional, administrados por cortes
 
-7 de diciembre de 2021 extranjeras o de arbitraje ad hoc, se requiere el reconocimiento previo por el Tribunal Supremo Popular, con independencia de cuál haya sido la sede del arbitraje. 2. La solicitud de ejecución a que se refiere el apartado anterior procede siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba. 3. A estos casos le son aplicables las reglas previstas en este Código para el reconocimiento y ejecución de sentencias extranjeras, en lo pertinente.
+extranjeras o de arbitraje ad hoc, se requiere el reconocimiento previo por el Tribunal Supremo Popular, con independencia de cuál haya sido la sede del arbitraje. 2. La solicitud de ejecución a que se refiere el apartado anterior procede siempre que el obligado tenga domicilio, representación, bienes o intereses en la República de Cuba. 3. A estos casos le son aplicables las reglas previstas en este Código para el reconocimiento y ejecución de sentencias extranjeras, en lo pertinente.
 
 ### CAPÍTULO V
 
@@ -3207,4 +3133,4 @@ La sentencia que resuelve la solicitud de nulidad del laudo arbitral es definiti
 
 PRIMERA: El Tribunal Supremo Popular y la Fiscalía General de la República, en el plazo de un año posterior a la entrada en vigor de este Código, en sus ámbitos de
 
-7 de diciembre de 2021 actuación, adoptan las disposiciones relativas a la provisión de apoyos y salvaguardias para las personas sujetas al régimen de tutela. SEGUNDA: El Ministro de Justicia adopta las medidas que correspondan para implementar la Defensoría establecida en el Artículo 83 de este Código. TERCERA: Se faculta al Consejo de Gobierno del Tribunal Supremo Popular, de conformidad con lo dispuesto en el Artículo 148 de la Constitución de la República para dictar las disposiciones que resulten necesarias a fin de garantizar la efectiva implementación de este Código y su aplicación uniforme por los tribunales de justicia. CUARTA: Se derogan: 1. De la Ley No. 7, de 19 de agosto de 1977, “De Procedimiento Civil, Administrativo, Laboral y Económico”, la Primera, Tercera y Cuarta Partes, dedicadas a los procedimientos civil, laboral y económico, artículos 1 al 653 y 696 al 829; 2. las demás disposiciones normativas que se opongan a lo establecido por la presente. QUINTA: Este Código entra en vigor el primero de enero de 2022. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional de Poder Popular, Palacio de Convenciones, en La Habana, a los 28 días del mes de octubre de 2021. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel Mario Díaz-Canel Bermúdez Presidente de la República
+actuación, adoptan las disposiciones relativas a la provisión de apoyos y salvaguardias para las personas sujetas al régimen de tutela. SEGUNDA: El Ministro de Justicia adopta las medidas que correspondan para implementar la Defensoría establecida en el Artículo 83 de este Código. TERCERA: Se faculta al Consejo de Gobierno del Tribunal Supremo Popular, de conformidad con lo dispuesto en el Artículo 148 de la Constitución de la República para dictar las disposiciones que resulten necesarias a fin de garantizar la efectiva implementación de este Código y su aplicación uniforme por los tribunales de justicia. CUARTA: Se derogan: 1. De la Ley No. 7, de 19 de agosto de 1977, “De Procedimiento Civil, Administrativo, Laboral y Económico”, la Primera, Tercera y Cuarta Partes, dedicadas a los procedimientos civil, laboral y económico, artículos 1 al 653 y 696 al 829; 2. las demás disposiciones normativas que se opongan a lo establecido por la presente. QUINTA: Este Código entra en vigor el primero de enero de 2022. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional de Poder Popular, Palacio de Convenciones, en La Habana, a los 28 días del mes de octubre de 2021. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel Mario Díaz-Canel Bermúdez Presidente de la República
