@@ -13,7 +13,7 @@ journal_issue: "No. 116 Ordinaria de 2022"
 
 HAGO SABER: Que la Asamblea Nacional del Poder Popular, en su sesión celebrada el día 21 de diciembre del año 2021, correspondiente al Octavo Período Ordinario de Se-siones de la IX Legislatura, aprobó lo siguiente: POR CUANTO: La Constitución de la República de Cuba reconoce como uno de los derechos de las personas el disfrute de un medio ambiente sano y equilibrado, promueve su protección y el uso racional de los recursos naturales del país, su estrecha vinculación con el desarrollo sostenible de la economía y la sociedad para hacer más racional la vida humana y asegurar la supervivencia, el bienestar y la seguridad de las generaciones actua-les y futuras; defiende la identidad y la cultura cubanas, y salvaguarda la riqueza artística, patrimonial e histórica de la Nación, lo que se asegura con las políticas públicas y las normas del ordenamiento territorial y urbano. POR CUANTO: El suelo es un espacio físico finito objeto del ordenamiento territorial y urbano, en virtud de lo cual es un recurso que requiere de un uso racional y sostenible. POR CUANTO: El Decreto 21 “Reglamento sobre la Planificación Física”, de 28 de febrero de 1978, regula los instrumentos de ordenamiento y la localización de inversio-nes; lo que unido a la aprobación con posterioridad de nuevas normas jurídicas de igual y superior rango, requieren el ordenamiento del marco jurídico y de una norma con rango de Ley, capaz de articular y coordinar las diferentes competencias que inciden sobre el terri-torio, que regule de forma adecuada las exigencias del planeamiento, la gestión, el control y la disciplina territorial y urbana. POR TANTO: La Asamblea Nacional del Poder Popular, en el ejercicio de las atribu-ciones que le están conferidas en el inciso c) del Artículo 108 de la Constitución de la República de Cuba, aprueba la siguiente:
 
-24 de noviembre de 2022 LEY No. 145 DEL ORDENAMIENTO TERRITORIAL Y URBANO Y LA GESTIÓN DEL SUELO
+LEY No. 145 DEL ORDENAMIENTO TERRITORIAL Y URBANO Y LA GESTIÓN DEL SUELO
 
 ## TÍTULO I
 
@@ -47,7 +47,7 @@ OBJETIVOS Y ALCANCE
 
 Son objetivos de esta Ley definir: 1. Los instrumentos de ordenamiento territorial y urbano, su contenido, ámbito, alcan-ce, instancias de aprobación y su gestión. 2. Las responsabilidades del Consejo de Ministros, los órganos locales del Poder Popu-lar, del Instituto Nacional, las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo. 3. El régimen jurídico y urbanístico del suelo, con su clasificación y calificación, a partir de la definición de su uso, vocación y destino, con una ocupación y utilización sostenible, equitativa, equilibrada y racional. 4. Los instrumentos para la gestión del suelo que permitan su uso de manera racional y sostenible. 5. Las servidumbres. 6. El catastro nacional y las zonas con regulaciones especiales.
 
-24 de noviembre de 2022 7. Los actores que intervienen en el ordenamiento territorial y urbano y la gestión del suelo, participación y comunicación, responsabilidades y deberes. 8. La inspección, el control y la disciplina territorial y urbana. 9. Las responsabilidades y deberes de los organismos de la Administración Central del Estado y de otras entidades.
+7. Los actores que intervienen en el ordenamiento territorial y urbano y la gestión del suelo, participación y comunicación, responsabilidades y deberes. 8. La inspección, el control y la disciplina territorial y urbana. 9. Las responsabilidades y deberes de los organismos de la Administración Central del Estado y de otras entidades.
 
 ###### Artículo 6
 
@@ -65,7 +65,7 @@ PRINCIPIOS QUE RIGEN EL ORDENAMIENTO TERRITORIAL Y URBANO Y LA GESTIÓN DEL SUEL
 
 1. El ordenamiento territorial y urbano y la gestión del suelo, a los efectos de esta Ley, se rigen por los principios siguientes: a) Sostenibilidad: promueve el manejo eficiente y racional de los recursos teniendo en cuenta las dimensiones espacial, ambiental, económica, social y cultural para la satisfacción de las necesidades de las presentes y futuras generaciones; b) resiliencia: capacidad de los territorios y asentamientos humanos expuestos a peligros de cualquier naturaleza para resistir, absorber, mitigar, adaptarse y recuperarse de sus efectos de manera oportuna y eficaz; lo que incluye la preservación y restauración de sus estructuras básicas y funciones, así como la articulación y la gestión de los actores nacionales y locales; c) autonomía local: derecho y capacidad efectiva para ordenar, gestionar y controlar el desarrollo económico y social del territorio en beneficio de sus habitantes, articulado con las determinaciones de los niveles superiores; d) coherencia: las decisiones territoriales de los órganos locales del Poder Popular se corresponden con las políticas y determinaciones emanadas de los instrumen-tos de ordenamiento territorial y urbano y la gestión del suelo, y tienen en cuenta políticas nacionales y sectoriales, en armonía con las realidades ambientales, eco-nómicas, sociales y culturales propias de cada territorio; e) participación: sobre la base de la concertación, la cooperación y la corresponsabilidad de todos los actores de manera activa; lo que incluye capacitación, deliberación, valoración, priorización y aporte de información para la toma de decisiones por los órganos locales del Poder Popular y el control del cumplimiento de lo decidido, de manera independiente y sin necesidad de formar parte de la administración pública o de organizaciones profesionales, políticas y de masas; f) equidad territorial: las decisiones que se adopten en relación con el territorio contribuyen a garantizar a las personas naturales y jurídicas igualdad de oportu-nidades, en especial la atención a los grupos vulnerables, con el fin de aprovechar
 
-24 de noviembre de 2022 las opciones de desarrollo sostenible y el acceso a servicios de diferente jerarquía, donde prima el interés general sobre el particular para lograr justicia social; g) equilibrio territorial: consolida, diversifica y potencia las actividades económicas, en armonía con las potencialidades y ventajas comparativas de cada territorio, lo que garantiza un hábitat seguro y saludable; h) distribución equitativa: pone los beneficios derivados de operaciones sobre el suelo al servicio del interés general; las utilidades derivadas de las recalificaciones del suelo y de una mayor edificabilidad concedida por el planeamiento se revierten en la sociedad en su conjunto; i) enfoque ecosistémico: incorpora la valoración de los bienes y servicios ambientales, las soluciones naturales y otras medidas de adaptación basadas en los ecosistemas; y j) preservación del patrimonio: protege el patrimonio cultural y natural existente, asegura que se conserve para presentes y futuras generaciones, es fuente de iden-tidad cultural y cohesión social, y un activo económico que impulsa el desarrollo sostenible. 2. El Instituto Nacional de Ordenamiento Territorial y Urbanismo, para la consecución de estos principios, establece la estrategia comunicacional que proceda.
+las opciones de desarrollo sostenible y el acceso a servicios de diferente jerarquía, donde prima el interés general sobre el particular para lograr justicia social; g) equilibrio territorial: consolida, diversifica y potencia las actividades económicas, en armonía con las potencialidades y ventajas comparativas de cada territorio, lo que garantiza un hábitat seguro y saludable; h) distribución equitativa: pone los beneficios derivados de operaciones sobre el suelo al servicio del interés general; las utilidades derivadas de las recalificaciones del suelo y de una mayor edificabilidad concedida por el planeamiento se revierten en la sociedad en su conjunto; i) enfoque ecosistémico: incorpora la valoración de los bienes y servicios ambientales, las soluciones naturales y otras medidas de adaptación basadas en los ecosistemas; y j) preservación del patrimonio: protege el patrimonio cultural y natural existente, asegura que se conserve para presentes y futuras generaciones, es fuente de iden-tidad cultural y cohesión social, y un activo económico que impulsa el desarrollo sostenible. 2. El Instituto Nacional de Ordenamiento Territorial y Urbanismo, para la consecución de estos principios, establece la estrategia comunicacional que proceda.
 
 ### CAPÍTULO IV
 
@@ -79,7 +79,7 @@ El Instituto Nacional de Ordenamiento Territorial y Urbanismo, en materia de ord
 
 Corresponde a las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo, lo siguiente: 1. Elaborar los instrumentos de ordenamiento territorial y urbano de su demarcación, para su aprobación por las instancias correspondientes.
 
-24 de noviembre de 2022 2. Gestionar los instrumentos de ordenamiento territorial y urbano y de gestión del suelo de forma articulada con los planes de la economía y las estrategias de desarrollo, y asegurar, en lo que les competa, su divulgación y publicación.
+2. Gestionar los instrumentos de ordenamiento territorial y urbano y de gestión del suelo de forma articulada con los planes de la economía y las estrategias de desarrollo, y asegurar, en lo que les competa, su divulgación y publicación.
 
 ###### Artículo 11
 
@@ -97,8 +97,6 @@ La Dirección Municipal de Ordenamiento Territorial y Urbanismo: 1. Cumple las p
 
 El Consejo Provincial y la Asamblea Municipal del Poder Popular, en sus respectivas jurisdicciones, definen y emiten las políticas públicas locales en lo relativo al ordenamiento territorial y urbano y la gestión del suelo, de acuerdo con lo establecido por la presente Ley.
 
-24 de noviembre de 2022
-
 ###### Artículo 15
 
 Corresponde al Consejo Provincial: 1. Aprobar los instrumentos de ordenamiento territorial y urbano de su ámbito de competencia. 2. Incorporar, en lo que le corresponda, en el plan y presupuesto anual, el aseguramiento financiero para las inversiones y la formulación y gestión de los instrumentos de ordenamiento territorial y urbano. 3. Asignar el suelo urbanizado para la construcción por esfuerzo propio en los casos que le competa y de conformidad con lo establecido en la legislación vigente en la materia. 4. Adoptar decisiones territoriales coherentes con las políticas y determinaciones emanadas de los instrumentos de ordenamiento territorial y urbano aprobados.
@@ -111,7 +109,7 @@ Al Consejo de la Administración Municipal, en materia de ordenamiento territori
 
 Corresponde al Gobernador. 1. Exigir y controlar el cumplimiento de los instrumentos de ordenamiento territorial y urbano. 2. Convocar a las instituciones para la participación en la elaboración de los instru-mentos de ordenamiento territorial y urbano que les corresponda.
 
-24 de noviembre de 2022 3. Coordinar con otros gobiernos provinciales del Poder Popular la concertación y compatibilización de programas y proyectos que involucren el manejo compartido del territorio, y articular las dimensiones urbana y rural cuando convergen en una misma demarcación territorial.
+3. Coordinar con otros gobiernos provinciales del Poder Popular la concertación y compatibilización de programas y proyectos que involucren el manejo compartido del territorio, y articular las dimensiones urbana y rural cuando convergen en una misma demarcación territorial.
 
 ## TÍTULO II
 
@@ -137,7 +135,7 @@ INSTRUMENTOS DE ORDENAMIENTO TERRITORIAL Y URBANO
 
 Los instrumentos de ordenamiento territorial y urbano son el complemento territorial de los planes de desarrollo económico y social a mediano y largo plazos; generan productos distintos, los cuales no son excluyentes sino interrelacionados; contemplan el territorio que ordenan como un todo y, en consecuencia, consideran los valores y usos
 
-24 de noviembre de 2022 presentes en él, así como los previstos en cualquier otro plan o proyecto, aunque este sea de la competencia de otra instancia de Gobierno.
+presentes en él, así como los previstos en cualquier otro plan o proyecto, aunque este sea de la competencia de otra instancia de Gobierno.
 
 ###### Artículo 21
 
@@ -155,8 +153,6 @@ Los instrumentos de ordenamiento territorial y urbano constituyen instru-mentos 
 
 El contenido del modelo de ordenamiento, las políticas, las determina-ciones y las regulaciones territoriales y urbanísticas, y el programa de acciones de los instrumentos de ordenamiento territorial y urbano se definen en el Reglamento de la presente Ley.
 
-24 de noviembre de 2022
-
 ###### Artículo 25
 
 En las zonas priorizadas para la conservación, el plan de ordenamiento territorial o urbano incorpora contenidos específicos derivados de las convenciones, recomendaciones y cartas emitidas por organismos internacionales relacionados con el patrimonio cultural.
@@ -173,7 +169,7 @@ El ámbito de los instrumentos de ordenamiento territorial y urbano es espa-cial
 
 Los instrumentos de ordenamiento territorial y urbano se elaboran según el ámbito, de la forma siguiente: 1. Nacional, por el Instituto Nacional de Ordenamiento Territorial y Urbanismo o las personas jurídicas especializadas autorizadas, mediante el cual formulan propuestas integrales de las estructuras territoriales del ámbito nacional y supraprovincial a partir del conocimiento de las potencialidades y restricciones de los municipios, las proyecciones deseables del desarrollo territorial y la evaluación de las sectoriales de carácter nacional. 2. Provincial, por las delegaciones provinciales de Ordenamiento Territorial y Urba-nismo o las personas jurídicas especializadas autorizadas, y por este se formulan propuestas de ordenamiento territorial en el ámbito provincial; tienen en cuenta las directrices y recomendaciones que deriven de los instrumentos del ámbito nacional, municipal, asentamiento humano y parcial; proponen soluciones a los problemas del ámbito supramunicipal y formulan a su vez determinaciones para el planea-miento del ámbito municipal. 3. Municipal, por la Delegación del municipio especial Isla de la Juventud, las direc-ciones municipales de Ordenamiento Territorial y Urbanismo o las personas ju-rídicas especializadas autorizadas, y a través de este se formulan propuestas de ordenamiento territorial y urbano en el ámbito municipal, teniendo en cuenta las directrices y recomendaciones que deriven de los instrumentos del ámbito nacional, provincial, asentamiento humano y parcial, oído el parecer de la población cuando sea el caso; proponen soluciones a los problemas en el ámbito de su competencia y formulan determinaciones para la implementación de sus instrumentos. 4. Asentamiento humano, por la Delegación del municipio especial Isla de la Juven-tud, las direcciones municipales de Ordenamiento Territorial y Urbanismo o las personas jurídicas especializadas autorizadas; mediante estos se formulan propues-tas de ordenamiento urbano teniendo en cuenta las directrices y recomendaciones que deriven de los instrumentos del ámbito nacional, provincial, municipal y par-cial, proponen soluciones a los problemas en el ámbito de su competencia para los asentamientos humanos concentrados y formulan determinaciones urbanísticas y programas de acciones para la implementación de sus instrumentos. 5. La Habana, por la Delegación Provincial de Ordenamiento Territorial y Urbanismo o personas jurídicas especializadas autorizadas. 6. Parcial, por el Instituto Nacional, las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo o las personas jurídicas especializadas autorizadas, para parte de un territorio y de los asentamientos
 
-24 de noviembre de 2022 humanos concentrados; mediante este se proponen soluciones a los problemas en el ámbito de su competencia y formulan precisiones y regulaciones sobre el uso del suelo, su estructura y morfología por el impacto de los procesos que en ellos se producen.
+humanos concentrados; mediante este se proponen soluciones a los problemas en el ámbito de su competencia y formulan precisiones y regulaciones sobre el uso del suelo, su estructura y morfología por el impacto de los procesos que en ellos se producen.
 
 ###### Artículo 28
 
@@ -223,7 +219,7 @@ El derecho del uso del suelo se le otorga a una persona natural o jurídica para
 
 1. El suelo forma parte de la propiedad socialista de todo el pueblo, excepto el que pertenece a particulares o a cooperativas integradas por estos y a otras de las formas de propiedad previstas en la ley.
 
-24 de noviembre de 2022 2. La posesión, uso, disfrute y disposición sobre el suelo no edificado se otorgan para los fines y de conformidad con lo previsto en la Constitución de la República de Cuba y la legislación vigente establecida al efecto.
+2. La posesión, uso, disfrute y disposición sobre el suelo no edificado se otorgan para los fines y de conformidad con lo previsto en la Constitución de la República de Cuba y la legislación vigente establecida al efecto.
 
 ###### Artículo 37
 
@@ -261,8 +257,6 @@ En el suelo no urbanizable, excepcionalmente se autoriza, por la autoridad compe
 
 Las categorías de uso del suelo se establecen por su: 1. Función. 2. Limitación. 3. Naturaleza.
 
-24 de noviembre de 2022
-
 ###### Artículo 45
 
 El suelo, según su función, se califica: 1. Por su utilización o destino para el suelo no urbanizable, en: agrícola, pecuario, forestal, recursos minerales, áreas de interés turístico, áreas protegidas, áreas de interés para la defensa, franjas de protección costeras, franjas hidrorreguladoras, corredores infraestructurales, parques eólicos y fotovoltaicos, accidentes geográficos como furnias, cavernas, acantilados, zonas vulnerables extremas y las edificaciones dispersas. 2. Por su definición del uso para el suelo urbanizado y urbanizable, en: residencial, producción, industrias, almacenes, agricultura urbana, instalaciones de salud, educación, cultura, deportes, transporte, espacios públicos y áreas verdes, servicios comunales, vertederos, cementerios, centros y sub-centros de servicios, político-administrativos, turismo y recreación, e infraestructuras técnicas; se recomiendan los usos mixtos.
@@ -290,8 +284,6 @@ Los instrumentos para la gestión del suelo se emiten conforme a lo establecido 
 ###### Artículo 50
 
 La facultad que tienen las personas naturales y jurídicas para edificar se ejerce previa obtención de la licencia o autorización de obra; el plazo máximo para iniciarla se establece en la legislación específica.
-
-24 de noviembre de 2022
 
 ###### Artículo 51
 
@@ -341,8 +333,6 @@ El Coeficiente de Utilización del Suelo establece la relación entre el área c
 
 1. Los coeficientes de ocupación y utilización del suelo se fijan en el instrumento para la gestión del suelo, según corresponda, que indica, del área disponible, cuál puede ser edificada y los niveles de edificación permitidos, de acuerdo con las condiciones topográficas y las tipologías urbanísticas existentes y propuestas por los planes de ordenamiento urbano. 2. Se expresan en porciento como máximos y mínimos a cumplir, y se definen en los instrumentos de ordenamiento urbano.
 
-24 de noviembre de 2022
-
 #### SECCIÓN SEGUNDA
 
 De la urbanización
@@ -375,7 +365,7 @@ De las intervenciones
 
 Se establecen como intervenciones urbanísticas las siguientes: 1. Conservación: preservación de los valores culturales y ambientales presentes en un espacio urbanizado a partir del conocimiento del legado histórico y de los procesos ambientales, económicos, sociales y culturales que en él se desarrollan. 2. Renovación: transformación planificada del suelo urbanizado. 3. Remodelación: demolición de parte de la estructura física de una zona y nueva construcción en las áreas liberadas, alterando o no la trama urbanística original. 4. Reanimación: acción superficial apoyada en la estructura física existente que posi-bilita su utilización en breve plazo con mínima intervención y cambio de imagen. 5. Refuncionalización: modificación de la función de una estructura física existente. 6. Rehabilitación: recuperación de la estructura funcional y morfológica de una zona a partir de volver a poner en funcionamiento sus distintos componentes y las rela-ciones entre ellos.
 
-24 de noviembre de 2022 7. Completamiento: relleno de los espacios libres del suelo urbanizado con condicio-nes adecuadas. 8. Erradicación: demolición total de la estructura física de una zona por tener res-tricciones urbanísticas definidas en los instrumentos de ordenamiento territorial y urbano, o ser altamente vulnerable ante peligros de origen natural y antrópico, a la que se le asigna un uso según la calificación determinada en el propio instrumento. 9. Nueva urbanización: acondicionamiento y preparación de una porción de terreno para su construcción, dotado de la infraestructura técnica y los servicios necesarios. 10. Reconstrucción: representación por la nueva construcción de la forma, características y detalles de un sitio o paisaje, con el fin de replicar su aparición en un período de tiempo específico y en un lugar histórico.
+7. Completamiento: relleno de los espacios libres del suelo urbanizado con condicio-nes adecuadas. 8. Erradicación: demolición total de la estructura física de una zona por tener res-tricciones urbanísticas definidas en los instrumentos de ordenamiento territorial y urbano, o ser altamente vulnerable ante peligros de origen natural y antrópico, a la que se le asigna un uso según la calificación determinada en el propio instrumento. 9. Nueva urbanización: acondicionamiento y preparación de una porción de terreno para su construcción, dotado de la infraestructura técnica y los servicios necesarios. 10. Reconstrucción: representación por la nueva construcción de la forma, características y detalles de un sitio o paisaje, con el fin de replicar su aparición en un período de tiempo específico y en un lugar histórico.
 
 ###### Artículo 67
 
@@ -389,7 +379,7 @@ Declaración de incompatibilidad y ruina
 
 La incompatibilidad de un inmueble se declara en los instrumentos de ordenamiento territorial y urbano aprobados mediante Acuerdo de la Asamblea Municipal,
 
-24 de noviembre de 2022 el Consejo Provincial o el Consejo de Ministros, según corresponda y de conformidad con lo establecido en el Reglamento de esta Ley.
+el Consejo Provincial o el Consejo de Ministros, según corresponda y de conformidad con lo establecido en el Reglamento de esta Ley.
 
 ###### Artículo 69
 
@@ -431,8 +421,6 @@ Las servidumbres son indivisibles, para lo que se tiene en cuenta lo si-guiente:
 
 Las servidumbres tienen su origen en la voluntad del ser humano o de la ley; las primeras se llaman voluntarias y las segundas legales.
 
-24 de noviembre de 2022
-
 #### SECCIÓN SEGUNDA
 
 De las servidumbres voluntarias
@@ -473,7 +461,7 @@ De los tipos de servidumbres en materia de ordenamiento territorial y urbano
 
 En materia de ordenamiento territorial y urbano se pueden constituir las servidumbres legales siguientes: 1. Servidumbre de medianería: mediante esta se otorga el derecho a los propietarios a servirse de la medianería de manera proporcional y comparten por igual derechos y deberes; está referida a la utilización de muros. 2. Servidumbre de paso: mediante esta se garantiza el acceso a inmuebles que por pro-blemas de localización o ser productos de divisiones, solo pueden hacerlo por los espacios que se someten a este régimen. 3. Servidumbre de vistas y luces: gravámenes o limitaciones impuestas por unos inmue-bles a otros por razones de evitar vistas rectas, de costados u oblicuas, separación entre ventanas colindantes, apertura de vanos en paredes medianeras y otros aspectos similares. 4. Servidumbre de infraestructuras: mediante esta se garantiza la conexión a las redes de abasto de agua y evacuación de residuales, drenajes, electricidad, comunicaciones y
 
-24 de noviembre de 2022 gas de inmuebles que, por problemas de localización, o ser producto de divisiones, solo pueden hacerlo por los espacios que se someten a este régimen.
+gas de inmuebles que, por problemas de localización, o ser producto de divisiones, solo pueden hacerlo por los espacios que se someten a este régimen.
 
 #### SECCIÓN QUINTA
 
@@ -519,7 +507,7 @@ DE LA INSPECCIÓN Y CONTROL DEL TERRITORIO
 
 1. El Instituto Nacional, las delegaciones provinciales y las direcciones municipales de Ordenamiento Territorial y Urbanismo organizan, dirigen y, en su caso, ejecutan la inspección y el control del territorio en materia de ordenamiento territorial y
 
-24 de noviembre de 2022 urbano, según corresponda, a partir de lo regulado en la presente Ley, su Reglamento y demás disposiciones vigentes. 2. Son sujetos de la inspección y el control del territorio las personas naturales y jurídicas usuarias del ordenamiento territorial y urbano, responsables de prevenir y enfrentar las ilegalidades en materia de ordenamiento territorial y urbano en los terrenos, instalaciones y espacios que integran su patrimonio.
+urbano, según corresponda, a partir de lo regulado en la presente Ley, su Reglamento y demás disposiciones vigentes. 2. Son sujetos de la inspección y el control del territorio las personas naturales y jurídicas usuarias del ordenamiento territorial y urbano, responsables de prevenir y enfrentar las ilegalidades en materia de ordenamiento territorial y urbano en los terrenos, instalaciones y espacios que integran su patrimonio.
 
 ###### Artículo 91
 
@@ -548,8 +536,6 @@ Los procesos participativos se dividen en institucional y social, y se complemen
 ###### Artículo 95
 
 Son actores de la participación: 1. Órganos locales del Poder Popular. 2. Delegaciones de instituciones de otros niveles de subordinación. 3. Entidades económicas, productivas y de servicios, y otros organismos e instituciones cuya actividad incida en el ordenamiento territorial y urbano. 4. Universidades, institutos y centros de investigación científicos enclavados en el territorio. 5. Medios de comunicación. 6. Sociedad civil. 7. Población.
-
-24 de noviembre de 2022
 
 ###### Artículo 96
 
@@ -583,7 +569,7 @@ El Instituto Nacional, las delegaciones provinciales y direcciones muni-cipales 
 
 1. Los contenidos principales de los instrumentos de ordenamiento territorial y urbano aprobados por el Consejo de Ministros, así como sus actualizaciones, entran en vigor una vez publicadas las disposiciones legales que los implementan en la
 
-24 de noviembre de 2022 2. Los contenidos principales de los instrumentos de ordenamiento territorial y urbano aprobados por el Consejo Provincial y la Asamblea Municipal del Poder Popular, según corresponda, se publican en las múltiples plataformas de los medios de comunicación social disponibles en cada territorio, el sistema de gobierno electrónico y a través del empleo de las Tecnologías de la Información y la Comunicación disponibles en cada territorio.
+2. Los contenidos principales de los instrumentos de ordenamiento territorial y urbano aprobados por el Consejo Provincial y la Asamblea Municipal del Poder Popular, según corresponda, se publican en las múltiples plataformas de los medios de comunicación social disponibles en cada territorio, el sistema de gobierno electrónico y a través del empleo de las Tecnologías de la Información y la Comunicación disponibles en cada territorio.
 
 ###### Artículo 103
 
@@ -617,8 +603,6 @@ El Ministerio de las Fuerzas Armadas Revolucionarias compatibiliza, en el marco 
 
 El Ministerio del Interior, en el marco de su competencia, compatibiliza las inversiones que se prevé ejecutar, según corresponda.
 
-24 de noviembre de 2022
-
 ###### Artículo 108
 
 El Estado Mayor Nacional de la Defensa Civil, en el marco de su competencia: 1. Concilia el Plan de Reducción del Riesgo de Desastres con los instrumentos de ordenamiento territorial y urbano. 2. Compatibiliza las inversiones que se prevén ejecutar, según corresponda.
@@ -631,7 +615,7 @@ El Ministerio de Ciencia, Tecnología y Medio Ambiente, en el marco de su compet
 
 El Ministerio de Energía y Minas, en el marco de su competencia: 1. Brinda información geológica y cualquier otra relacionada con las especialidades de la geología sobre los sitios de interés geológico o geositios y sobre las propuestas de áreas con regulaciones especiales, para ser designados como geoparques por los valores geológicos y paisajísticos que contiene. 2. Proporciona de forma regular el inventario de los derechos mineros y los yacimientos minerales, depósitos, prospectos, manifestaciones y puntos de mineralización, así como de las minas y canteras abandonadas.
 
-24 de noviembre de 2022 3. Concilia los estudios referentes al desarrollo de la energía renovable y para la electrificación de asentamientos humanos y objetivos económicos con los instrumentos de ordenamiento territorial y urbano. 4. Compatibiliza las inversiones que se prevén ejecutar, según corresponda.
+3. Concilia los estudios referentes al desarrollo de la energía renovable y para la electrificación de asentamientos humanos y objetivos económicos con los instrumentos de ordenamiento territorial y urbano. 4. Compatibiliza las inversiones que se prevén ejecutar, según corresponda.
 
 ###### Artículo 111
 
@@ -652,8 +636,6 @@ El Ministerio del Transporte, en el marco de su competencia: 1. Concilia los est
 ###### Artículo 115
 
 El Ministerio de Comunicaciones, en el marco de su competencia: 1. Compatibiliza las inversiones que se prevén ejecutar, según corresponda. 2. Concilia los estudios de propuestas de desarrollo de las telecomunicaciones con los instrumentos de ordenamiento territorial y urbano.
-
-24 de noviembre de 2022
 
 ###### Artículo 116
 
@@ -691,8 +673,6 @@ La Oficina Nacional de Estadísticas e Información, en el marco de su compe-ten
 
 Las oficinas del Historiador y Conservador de las ciudades patrimoniales, en el marco de su competencia, previo consentimiento de las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo, formulan y proponen los planes de ordenamiento territorial y urbano para el desarrollo integral acorde a las dimensiones cultural, ambiental, económica y social, de manera sostenible, en la Zona Priorizada para la Conservación, según corresponda, de conformidad con la legislación vigente de la citada zona, y una vez aprobados por las autoridades competentes, controlan su implementación.
 
-24 de noviembre de 2022
-
 #### DISPOSICIONES ESPECIALES
 
 PRIMERA: El Instituto Nacional de Ordenamiento Territorial y Urbanismo, las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo, según corresponda, autorizan a las personas jurídicas especializadas a elaborar instrumentos de ordenamiento territorial y urbano, previo cumplimiento de lo establecido en la presente Ley y su Reglamento. SEGUNDA: Las delegaciones provinciales y direcciones municipales de Ordenamiento Territorial y Urbanismo cumplen lo que en materia de ordenamiento territorial y urbano y gestión del suelo establezca el Instituto Nacional de Ordenamiento Territorial y Urbanismo, así como realizan y controlan lo que en estas actividades regule la presente Ley y sus normas complementarias. TERCERA: Siempre que se utilice el término de delegaciones provinciales de Ordenamiento Territorial y Urbanismo, se entiende como incluida la Delegación del municipio especial Isla de la Juventud.
@@ -701,4 +681,4 @@ PRIMERA: El Instituto Nacional de Ordenamiento Territorial y Urbanismo, las dele
 
 PRIMERA: El Consejo de Ministros, en el plazo de sesenta (60) días posteriores a la aprobación de la presente Ley, dicta su Reglamento. SEGUNDA: El Ministro de Finanzas y Precios dicta la Resolución que establece el Módulo de Valor para la determinación del valor del suelo y la construcción de los bienes inmuebles. TERCERA. El Presidente del Instituto Nacional de Ordenamiento Territorial y Urbanismo dicta la Resolución que pone en vigor la metodología única a partir del valor catastral para la valoración del suelo urbano y rural, y determinar el valor adecuado del suelo. CUARTA: El Presidente del Instituto Nacional de Ordenamiento Territorial y Urbanismo establece los factores de corrección que modifican el valor del suelo, de acuerdo con la ubicación, facilidades urbanísticas, uso y características técnico constructivas del inmueble. QUINTA: El Ministro de Finanzas y Precios, en el plazo de hasta un año a partir de la aprobación de la presente Ley, propone al Consejo de Ministros los mecanismos e incentivos económicos, fiscales y legales que contribuyen al manejo sostenible del suelo y las herramientas que permiten poner los beneficios derivados de las operaciones sobre el suelo al servicio del interés general. SEXTA: Modificar el Artículo 9 del Decreto 333 “Reglamento del Decreto-Ley de las Zonas con Regulaciones Especiales”, de 10 de agosto de 2015, al que se le añade un inciso, que queda redactado de la forma siguiente: “g) Monumentos nacionales y locales, en los casos que corresponda, de conformidad con lo establecido.” SÉPTIMA: Derogar las disposiciones legales siguientes: a) El Decreto 21, “Reglamento sobre la Planificación Física”, de 28 de febrero de 1978; b) el apartado Quinto del Acuerdo 1810 del Comité Ejecutivo del Consejo de Ministros, de 25 de junio de 1985; y c) cuanta disposición jurídica de cualquier naturaleza que se oponga a la presente Ley.
 
-24 de noviembre de 2022 OCTAVA: La presente Ley entra en vigor a los ciento veinte días posteriores a su publicación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional del Poder Popular, Palacio de Convenciones, La Habana, a los veintiún días del mes de diciembre de dos mil veintiuno, “Año 63 de la Revolución”. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel M. Díaz-Canel Bermúdez Presidente de la República CONSEJO DE MINISTROS ______
+OCTAVA: La presente Ley entra en vigor a los ciento veinte días posteriores a su publicación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional del Poder Popular, Palacio de Convenciones, La Habana, a los veintiún días del mes de diciembre de dos mil veintiuno, “Año 63 de la Revolución”. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel M. Díaz-Canel Bermúdez Presidente de la República CONSEJO DE MINISTROS ______
