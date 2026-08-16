@@ -25,7 +25,7 @@ DEL CONTENIDO DE ESTA LEY
 
 Esta Ley tiene como objetivo fundamental regular:
 
-19 de agosto de 2019 a) La elección o designación de los integrantes de los órganos electorales, su constitu-ción, atribuciones y funcionamiento; b) la nominación y elección de los delegados a las asambleas municipales del Poder Popular, la constitución de estas y la elección de su presidente y vicepresidente; c) la nominación y elección de los diputados, la constitución de la Asamblea Nacional del Poder Popular, la elección de su presidente, vicepresidente, secretario y los de-más miembros del Consejo de Estado; d) la nominación y elección del presidente y el vicepresidente de la República; e) la elección de los gobernadores y vicegobernadores provinciales; f) el modo de cubrir los cargos que queden vacantes; g) la organización y realización de consultas populares, referendos y plebiscitos; h) la organización y funcionamiento de las comisiones de candidaturas; i) la tramitación de las reclamaciones que se establezcan en materia electoral; j) el Registro Electoral; y k) la ética electoral.
+a) La elección o designación de los integrantes de los órganos electorales, su constitu-ción, atribuciones y funcionamiento; b) la nominación y elección de los delegados a las asambleas municipales del Poder Popular, la constitución de estas y la elección de su presidente y vicepresidente; c) la nominación y elección de los diputados, la constitución de la Asamblea Nacional del Poder Popular, la elección de su presidente, vicepresidente, secretario y los de-más miembros del Consejo de Estado; d) la nominación y elección del presidente y el vicepresidente de la República; e) la elección de los gobernadores y vicegobernadores provinciales; f) el modo de cubrir los cargos que queden vacantes; g) la organización y realización de consultas populares, referendos y plebiscitos; h) la organización y funcionamiento de las comisiones de candidaturas; i) la tramitación de las reclamaciones que se establezcan en materia electoral; j) el Registro Electoral; y k) la ética electoral.
 
 ### CAPÍTULO II
 
@@ -63,7 +63,7 @@ DEL SUFRAGIO ACTIVO
 
 Los ciudadanos cubanos, incluidos los miembros de las instituciones arma-das, que hayan cumplido los dieciséis (16) años de edad, se encuentren en pleno goce de
 
-19 de agosto de 2019 sus derechos civiles y políticos, que no estén comprendidos en las excepciones previstas en la Constitución y la ley, tienen derecho a participar como electores en las elecciones municipales, nacionales, referendos y plebiscitos que se convoquen.
+sus derechos civiles y políticos, que no estén comprendidos en las excepciones previstas en la Constitución y la ley, tienen derecho a participar como electores en las elecciones municipales, nacionales, referendos y plebiscitos que se convoquen.
 
 ###### Artículo 7
 
@@ -93,7 +93,7 @@ DE LOS CARGOS A ELEGIR
 
 El ciudadano cubano en pleno goce de sus derechos civiles y políticos es elegible si en cada caso cumple los requisitos siguientes: a) Para delegado a la Asamblea Municipal del Poder Popular, haber cumplido die-ciséis (16) años de edad, tener su residencia en una circunscripción electoral del municipio y haber sido nominado candidato en ella; b) para presidente y vicepresidente de la Asamblea Municipal del Poder Popular, ha-ber resultado elegido previamente delegado a la propia asamblea; c) para diputado a la Asamblea Nacional del Poder Popular, tener cumplidos diecio-cho (18) años de edad y haber resultado nominado previamente como candidato por una Asamblea Municipal del Poder Popular; d) para presidente, vicepresidente y secretario de la Asamblea Nacional del Poder Po-pular, haber sido elegido previamente diputado a dicha asamblea; e) para miembro del Consejo de Estado, haber sido elegido previamente diputado a la Asamblea Nacional del Poder Popular, no ser miembro del Consejo de Ministros ni
 
-19 de agosto de 2019 ocupar cargos como máximas autoridades de los órganos judiciales, electorales y de control estatal; f) para presidente y vicepresidente de la República, haber sido elegido previamente diputado a la Asamblea Nacional del Poder Popular, ser ciudadano cubano por naci-miento y no tener otra ciudadanía, haber cumplido treinta y cinco (35) años de edad y hallarse en pleno goce de los derechos civiles y políticos; g) para presidente de la República se exige, además, no haber ejercido este cargo por dos períodos y tener hasta sesenta (60) años de edad para su primera elección; y h) para gobernador y vicegobernador, ser ciudadano cubano por nacimiento y no tener otra ciudadanía, haber cumplido treinta (30) años de edad, residir en la provincia y hallarse en pleno goce de sus derechos civiles y políticos.
+ocupar cargos como máximas autoridades de los órganos judiciales, electorales y de control estatal; f) para presidente y vicepresidente de la República, haber sido elegido previamente diputado a la Asamblea Nacional del Poder Popular, ser ciudadano cubano por naci-miento y no tener otra ciudadanía, haber cumplido treinta y cinco (35) años de edad y hallarse en pleno goce de los derechos civiles y políticos; g) para presidente de la República se exige, además, no haber ejercido este cargo por dos períodos y tener hasta sesenta (60) años de edad para su primera elección; y h) para gobernador y vicegobernador, ser ciudadano cubano por nacimiento y no tener otra ciudadanía, haber cumplido treinta (30) años de edad, residir en la provincia y hallarse en pleno goce de sus derechos civiles y políticos.
 
 ###### Artículo 12
 
@@ -131,8 +131,6 @@ Las circunscripciones electorales se numeran consecutivamente y conser-van ese n
 
 1. De considerarse necesario, por el surgimiento de un nuevo asentamien-to poblacional o por el crecimiento de los habitantes de una circunscripción, el Consejo Electoral Nacional puede aprobar la creación de una nueva circunscripción electoral. 2. Asimismo, el Consejo Electoral Nacional puede aprobar la extinción o unificación de determinadas circunscripciones, de ser solicitado por acuerdo fundado de su Asamblea Municipal del Poder Popular.
 
-19 de agosto de 2019
-
 ###### Artículo 20
 
 1. En caso de que todos los integrantes de una circunscripción especial se trasladen a otro municipio, el delegado electo por ella cesa en la Asamblea Municipal del Poder Popular de la que forma parte y causa alta en la del municipio donde va a radicar, sin necesidad de una nueva elección. 2. Cuando se aprueba eliminar una circunscripción especial, con ella cesa el mandato del correspondiente delegado.
@@ -169,8 +167,6 @@ Los órganos electorales a los que se refiere el artículo 23, apartado 1, se or
 
 Entre uno y otro proceso electoral, los órganos electorales organizan, dirigen y supervisan la elección para cubrir los cargos vacantes que se produzcan a su nivel, de acuerdo con lo regulado en esta Ley; asimismo, realizan las acciones necesarias para la organización y aseguramiento de las consultas populares cuando corresponda, referendos y plebiscitos que se convoquen. También cumplen sus funciones en los casos que la Asamblea Municipal del Poder Popular decida iniciar el proceso de revocación de uno de sus delegados.
 
-19 de agosto de 2019
-
 ### CAPÍTULO II
 
 DE LOS CONSEJOS ELECTORALES
@@ -203,7 +199,7 @@ Los consejos y comisiones electorales deben auxiliarse entre sí para la ejecuci
 
 Los pioneros, convocados por su organización, las instituciones educacio-nales y las familias, participan en los procesos electorales, referendos y plebiscitos.
 
-19 de agosto de 2019 Sección Primera Del Consejo Electoral Nacional
+Sección Primera Del Consejo Electoral Nacional
 
 ###### Artículo 34
 
@@ -213,7 +209,7 @@ Los pioneros, convocados por su organización, las instituciones educacio-nales 
 
 El Consejo Electoral Nacional ejerce su autoridad en todo el territorio nacional y tiene las funciones siguientes: a) Organizar, dirigir, supervisar y validar los procesos que se convoquen; b) dictar las normas o reglas complementarias a esta ley y disponer su publicación en la Gaceta Oficial de la República cuando corresponda; c) designar o sustituir, cuando proceda, a los miembros de los consejos electorales pro-vinciales y del municipio especial de Isla de la Juventud, excepto a sus presidentes; d) establecer los requisitos para la constitución, modificación o disolución de las cir-cunscripciones electorales ordinarias y especiales; e) aprobar la creación de los distritos electorales en los municipios que así proceda conforme a lo dispuesto en esta Ley; f) crear las comisiones electorales especiales de carácter nacional; g) determinar el número de diputados a la Asamblea Nacional del Poder Popular a elegir en cada municipio conforme a los datos oficiales de población y a las regula-ciones de esta Ley; h) comprobar que los propuestos como candidatos a diputados reúnen los requisitos establecidos y validar su elección; i) aprobar los horarios y contenido de los partes electorales a emitir, modelos, urnas, actas de escrutinio, actas y certificados de elección de los diputados y delegados, cuños y cualquier otro documento que sea necesario para realizar los procesos elec-torales, consultas populares, referendos y plebiscitos; j) coordinar la estrategia y campaña de comunicación del proceso que se convoque; k) declarar la nulidad de las elecciones, en una o varias circunscripciones de un muni-cipio, o de algún candidato cuando se hayan incumplido las regulaciones estableci-das en esta ley y disponer la celebración de nuevas elecciones; l) hacer público el resultado preliminar y final de las elecciones, así como consolidar la información a nivel nacional en los casos de consultas populares que correspon-da, referendos y plebiscitos; m) organizar y dirigir la sesión constitutiva de la Asamblea Nacional del Poder Popu-lar, así como la elección de su presidente, vicepresidente, secretario y demás miem-bros del Consejo de Estado; n) responder por el cumplimiento de sus funciones ante la Asamblea Nacional del Poder Popular y presentar informe de los resultados de cada proceso dentro de los treinta (30) días siguientes a su terminación; ñ) diseñar las boletas a utilizar en las elecciones, referendos y plebiscitos;
 
-19 de agosto de 2019 o) aprobar el número de integrantes de los consejos electorales provinciales y munici-pales; y p) cualquier otra que le sea atribuida por esta Ley, la Asamblea Nacional del Poder Popular o el Consejo de Estado.
+o) aprobar el número de integrantes de los consejos electorales provinciales y munici-pales; y p) cualquier otra que le sea atribuida por esta Ley, la Asamblea Nacional del Poder Popular o el Consejo de Estado.
 
 ###### Artículo 36
 
@@ -239,7 +235,7 @@ Son atribuciones de los vocales del Consejo Electoral Nacional: a) Asistir con v
 
 El Consejo Electoral Nacional aprueba excepcionalmente representantes para los órganos electorales, los que cumplen las funciones que les son asignadas por este.
 
-19 de agosto de 2019 Sección Segunda Del Consejo Electoral Provincial
+Sección Segunda Del Consejo Electoral Provincial
 
 ###### Artículo 42
 
@@ -261,8 +257,6 @@ Son atribuciones del presidente del Consejo Electoral Provincial las si-guientes
 
 El vicepresidente del Consejo Electoral Provincial cumple las atribucio-nes que le asigna el presidente y lo sustituye en caso de su ausencia temporal o definitiva, hasta tanto no se elija al titular del cargo.
 
-19 de agosto de 2019
-
 ###### Artículo 47
 
 Son atribuciones del secretario del Consejo Electoral Provincial las si-guientes: a) Elaborar, tramitar y custodiar la documentación electoral de su competencia; b) certificar las actas y documentos oficiales del Consejo Electoral Provincial; y c) cualquier otra que le asigne el Consejo Electoral Provincial o su presidente.
@@ -283,7 +277,7 @@ El Consejo Electoral Municipal es la máxima autoridad electoral del mu-nicipio,
 
 El Consejo Electoral Municipal, además de las funciones comunes esta-blecidas en esta ley, tiene las siguientes: a) Presentar al Consejo Electoral Provincial las propuestas de creación de las circuns-cripciones electorales, de acuerdo con el estudio realizado y de conformidad con lo establecido por el Consejo Electoral Nacional; b) designar o decidir sobre el cese en función de los integrantes de las comisiones electorales de distrito, especiales, de circunscripción, miembros de las mesas de los colegios electorales y de los grupos auxiliares de procesamiento de la infor-mación correspondientes a su territorio, expedir sus credenciales, controlar su constitución y funcionamiento; c) garantizar la publicación de las listas de electores de cada circunscripción electoral; d) supervisar la organización y dirección de las asambleas de nominación de los candi-datos a delegados a las asambleas municipales del Poder Popular de su demarcación; e) verificar que los candidatos a delegados a las asambleas municipales del Poder Po-pular reúnan los requisitos establecidos; f) aprobar o modificar las propuestas que hagan las comisiones electorales de circunscripción sobre las áreas de nominación de candidatos a delegados a las asambleas municipales del Poder Popular, las que no pueden exceder de ocho (8) en cada cir-cunscripción, así como determinar la cantidad de colegios electorales y su ubicación; g) confeccionar, imprimir y publicar las biografías y fotos de los candidatos a delega-dos a las asambleas municipales del Poder Popular, en el caso de las elecciones de diputados a la Asamblea Nacional del Poder Popular, publicar sus biografías y fotos; h) garantizar a las comisiones electorales de circunscripción los símbolos nacionales, las urnas, las boletas, listas de electores, modelos y demás documentos necesarios para efectuar los procesos que se convoquen; i) validar la elección de los delegados a las asambleas municipales del Poder Popular;
 
-19 de agosto de 2019 j) realizar en los municipios que no se dividen en distritos, el cómputo de los votos obtenidos por cada candidato a diputado a la Asamblea Nacional del Poder Popular; k) proclamar la elección de los delegados a las asambleas municipales del Poder Po-pular y expedir el certificado de su elección; l) proclamar la elección de los diputados a la Asamblea Nacional del Poder Popular, a los que, una vez validados por el Consejo Electoral Nacional, le expiden el certifi-cado de su elección; m) organizar y dirigir la sesión de constitución de la Asamblea Municipal del Poder Popular y la elección de su presidente y vicepresidente; n) organizar y realizar el escrutinio de los votos en los procesos de elección de gober-nadores y vicegobernadores provinciales e informar al Consejo Electoral Provincial correspondiente para su cómputo; ñ) realizar el cómputo municipal en caso de referendos y plebiscitos e informar el re-sultado de la votación a los consejos electorales correspondientes; y o) rendir informe de los resultados de cada proceso celebrado en su municipio al Con-sejo Electoral Provincial correspondiente, dentro de los diez (10) días siguientes a su terminación.
+j) realizar en los municipios que no se dividen en distritos, el cómputo de los votos obtenidos por cada candidato a diputado a la Asamblea Nacional del Poder Popular; k) proclamar la elección de los delegados a las asambleas municipales del Poder Po-pular y expedir el certificado de su elección; l) proclamar la elección de los diputados a la Asamblea Nacional del Poder Popular, a los que, una vez validados por el Consejo Electoral Nacional, le expiden el certifi-cado de su elección; m) organizar y dirigir la sesión de constitución de la Asamblea Municipal del Poder Popular y la elección de su presidente y vicepresidente; n) organizar y realizar el escrutinio de los votos en los procesos de elección de gober-nadores y vicegobernadores provinciales e informar al Consejo Electoral Provincial correspondiente para su cómputo; ñ) realizar el cómputo municipal en caso de referendos y plebiscitos e informar el re-sultado de la votación a los consejos electorales correspondientes; y o) rendir informe de los resultados de cada proceso celebrado en su municipio al Con-sejo Electoral Provincial correspondiente, dentro de los diez (10) días siguientes a su terminación.
 
 ###### Artículo 52
 
@@ -309,7 +303,7 @@ El Consejo Electoral Nacional aprueba las comisiones electorales espe-ciales que
 
 Las comisiones electorales especiales cumplen las funciones siguientes: a) Mantener el control de las comisiones electorales de circunscripción de su demar-cación, con el objetivo de facilitar la realización de los procesos que se convoquen;
 
-19 de agosto de 2019 b) controlar lo establecido para el proceso eleccionario y cumplir las tareas que les asigne el Consejo Electoral Municipal en el proceso de selección, capacitación y evaluación del desempeño de las autoridades electorales de circunscripción y de las mesas de los colegios electorales; c) organizar las vías y medios necesarios que garanticen la recepción, revisión y entre-ga de la información que reciben de las comisiones electorales de circunscripción de su demarcación, el día de las elecciones; y d) realizar el cómputo de los resultados de las votaciones en su demarcación en los casos que se decidan por el Consejo Electoral Nacional. Sección Segunda De las comisiones electorales de circunscripción
+b) controlar lo establecido para el proceso eleccionario y cumplir las tareas que les asigne el Consejo Electoral Municipal en el proceso de selección, capacitación y evaluación del desempeño de las autoridades electorales de circunscripción y de las mesas de los colegios electorales; c) organizar las vías y medios necesarios que garanticen la recepción, revisión y entre-ga de la información que reciben de las comisiones electorales de circunscripción de su demarcación, el día de las elecciones; y d) realizar el cómputo de los resultados de las votaciones en su demarcación en los casos que se decidan por el Consejo Electoral Nacional. Sección Segunda De las comisiones electorales de circunscripción
 
 ###### Artículo 57
 
@@ -323,7 +317,7 @@ Las comisiones electorales de circunscripción ejercen sus funciones en sus resp
 
 Las comisiones electorales de circunscripción tienen las funciones siguientes: a) Establecer en su territorio las áreas de nominación de candidatos a delegados a la Asam-blea Municipal del Poder Popular, conforme a las disposiciones del Consejo Electoral Nacional y someterlas a la aprobación del respectivo Consejo Electoral Municipal; b) organizar, dirigir y presidir las asambleas de nominación de candidatos a delegados a las asambleas municipales del Poder Popular; c) informar al Consejo Electoral Municipal los resultados de la nominación en cada una de las áreas de acuerdo con lo regulado; d) circular y exponer en lugares públicos las biografías y fotos de los candidatos; e) participar en el proceso de exposición y actualización de la Lista de Electores; f) hacer pública la Lista de Electores de cada colegio; g) someter a la aprobación del Consejo Electoral Municipal las cifras de colegios elec-torales y su ubicación; h) garantizar que los colegios electorales se acondicionen adecuadamente, divulgar su localización y que todos los electores en esa área estén registrados; i) designar a los miembros de las mesas de sus colegios electorales de entre los elec-tores de la demarcación y expedir las credenciales correspondientes; j) garantizar la correcta ejecución de los escrutinios en los colegios electorales; k) realizar el cómputo final de la votación cuando exista más de un Colegio Electoral en la circunscripción en los procesos de elección de los delegados a la Asamblea Municipal del Poder Popular; l) realizar el cómputo inicial de los votos en la elección de los diputados a la Asam-blea Nacional del Poder Popular, referendos y plebiscitos cuando exista más de un colegio en su demarcación; m) hacer público el resultado de la votación, según el proceso que se realiza; n) rendir informe final al Consejo Electoral Municipal dentro de los tres (3) días si-guientes a su terminación; ñ) hacer funciones de Mesa del Colegio Electoral cuando solo exista uno en la circuns-cripción; y o) cualquier otra que le sea atribuida por las autoridades electorales.
 
-19 de agosto de 2019 Sección Tercera De las comisiones electorales de distrito
+Sección Tercera De las comisiones electorales de distrito
 
 ###### Artículo 60
 
@@ -361,7 +355,7 @@ Los integrantes de las mesas de los colegios electorales realizan el escru-tinio
 
 El presidente de la Mesa del Colegio Electoral es la máxima autoridad y tiene las atribuciones siguientes: a) Dirigir el desarrollo de la elección en su colegio, de acuerdo con lo establecido en esta Ley y en las disposiciones del Consejo Electoral Nacional;
 
-19 de agosto de 2019 b) distribuir las tareas entre sus miembros; c) tramitar las reclamaciones que se formulen y dar cuenta a los miembros de la Mesa del Colegio Electoral para su decisión; d) realizar, conjuntamente con los demás miembros de la Mesa del Colegio Electoral, el escrutinio de los votos emitidos; e) entregar a la Comisión Electoral de Circunscripción, en unión de los miembros de la Mesa del Colegio Electoral que se designen, el resultado del escrutinio, la documentación, los símbolos nacionales, la urna y el resto de los materiales no utilizados; y f) cualquier otra que le sea atribuida por esta Ley y las autoridades electorales competentes.
+b) distribuir las tareas entre sus miembros; c) tramitar las reclamaciones que se formulen y dar cuenta a los miembros de la Mesa del Colegio Electoral para su decisión; d) realizar, conjuntamente con los demás miembros de la Mesa del Colegio Electoral, el escrutinio de los votos emitidos; e) entregar a la Comisión Electoral de Circunscripción, en unión de los miembros de la Mesa del Colegio Electoral que se designen, el resultado del escrutinio, la documentación, los símbolos nacionales, la urna y el resto de los materiales no utilizados; y f) cualquier otra que le sea atribuida por esta Ley y las autoridades electorales competentes.
 
 ###### Artículo 69
 
@@ -403,7 +397,7 @@ DISPOSICIÓN GENERAL
 
 1. El Registro Electoral constituye un registro central de personas natu-rales, a los fines del ejercicio de sus derechos electorales. Forma parte del Sistema de Registros Públicos y cuenta con unidades de gestión en el territorio nacional. 2. El Registro Electoral está integrado por registradores y funcionarios que actúan de acuerdo con la legislación vigente para el funcionamiento de los Registros Públicos.
 
-19 de agosto de 2019 3. El Registro Electoral expide la Lista de Electores, documento público que contiene los datos de identidad y residencia electoral de los ciudadanos cubanos con derecho al sufragio activo para utilizar en los procesos electorales, referendos y plebiscitos. Sección Primera De los principios que sustentan el Registro Electoral, su actualización y funcionamiento
+3. El Registro Electoral expide la Lista de Electores, documento público que contiene los datos de identidad y residencia electoral de los ciudadanos cubanos con derecho al sufragio activo para utilizar en los procesos electorales, referendos y plebiscitos. Sección Primera De los principios que sustentan el Registro Electoral, su actualización y funcionamiento
 
 ###### Artículo 77
 
@@ -421,7 +415,7 @@ DISPOSICIÓN GENERAL
 
 1. El Registro Electoral, una vez convocados los procesos de elecciones, referendos y plebiscitos que se determinen: a) Certifica y entrega la documentación procedente a los consejos electorales nacional, provinciales y municipales, según corresponda; b) expide las listas de electores y las entrega a los presidentes de los consejos electo-rales municipales y estos a las comisiones electorales de circunscripción, a fin de que se publiquen en un término no menor de treinta (30) días para su verificación y actualización por los electores y las autoridades electorales, de conjunto con las organizaciones de masas que participan, según proceda; c) imprime en el término de hasta quince (15) días y entrega en un plazo de cinco (5) días, previo al día señalado para las votaciones, las listas para su uso por las mesas
 
-19 de agosto de 2019 de los colegios electorales, de lo cual emite la correspondiente certificación de la cantidad de electores con derecho a ejercer el voto que tiene el país. 2. El Registro Electoral atiende y da respuesta a las solicitudes de inclusión, exclusión o modificación que presenten las autoridades electorales después de cumplido lo previsto en el inciso b) del apartado 1 o directamente por los electores interesados, incluyendo aquellos que residen en circunscripciones especiales y son excluidos de la Lista de Elec-tores del lugar donde tienen fijado su domicilio.
+de los colegios electorales, de lo cual emite la correspondiente certificación de la cantidad de electores con derecho a ejercer el voto que tiene el país. 2. El Registro Electoral atiende y da respuesta a las solicitudes de inclusión, exclusión o modificación que presenten las autoridades electorales después de cumplido lo previsto en el inciso b) del apartado 1 o directamente por los electores interesados, incluyendo aquellos que residen en circunscripciones especiales y son excluidos de la Lista de Elec-tores del lugar donde tienen fijado su domicilio.
 
 ###### Artículo 81
 
@@ -451,13 +445,13 @@ FUNDAMENTOS ÉTICOS Sección Primera Disposiciones generales
 
 El Sistema Electoral, por su naturaleza y esencia:
 
-19 de agosto de 2019 a) Es exponente de la democracia socialista cubana; b) permite a todos los ciudadanos con capacidad legal que cumplan los requisitos esta-blecidos, intervenir en la dirección del Estado, directamente o por intermedio de sus representantes elegidos para integrar los órganos del Poder Popular y participar con ese propósito en la forma prevista en la ley, en elecciones, referendos o plebiscitos populares a través del voto libre, igual, directo y secreto; c) permite nominar y ser nominado candidato, así como elegir y ser elegido para ocu-par cargos en los órganos del Poder Popular; d) asegura la igualdad de oportunidades para todos los candidatos, los que reciben el mismo tratamiento y consideración en sus relaciones con las autoridades electo-rales, los electores, organismos e instituciones estatales, medios de comunicación masiva y con la población en general; e) destaca la capacidad, los valores, los méritos y el prestigio de los candidatos como únicos elementos a tomar en cuenta por los electores para emitir su voto, a cuyo fin se divulgan sus biografías en lugares públicos con suficiente antelación al día de las elecciones; f) excluye todo tipo de propaganda electoral individual y cualquier otra acción enca-minada a inclinar la decisión de los electores a favor o en contra de algún candidato; g) garantiza la transparencia en todos los actos del proceso y la veracidad en las infor-maciones; proscribe toda acción que viole la legalidad, el carácter secreto del voto y cualquier otro acto que atente contra la libre y democrática participación de los ciudadanos en el proceso electoral; h) se fundamenta en la más estricta honradez en la actuación de las autoridades electo-rales, para cuya elección o designación se tiene en cuenta su irreprochable conducta ciudadana, su prestigio y capacidad; y i) define como incompatible la condición de candidato con la de autoridad electoral o miembro de comisión de candidaturas. Sección Segunda Fundamentos éticos que rigen la actuación de las autoridades electorales
+a) Es exponente de la democracia socialista cubana; b) permite a todos los ciudadanos con capacidad legal que cumplan los requisitos esta-blecidos, intervenir en la dirección del Estado, directamente o por intermedio de sus representantes elegidos para integrar los órganos del Poder Popular y participar con ese propósito en la forma prevista en la ley, en elecciones, referendos o plebiscitos populares a través del voto libre, igual, directo y secreto; c) permite nominar y ser nominado candidato, así como elegir y ser elegido para ocu-par cargos en los órganos del Poder Popular; d) asegura la igualdad de oportunidades para todos los candidatos, los que reciben el mismo tratamiento y consideración en sus relaciones con las autoridades electo-rales, los electores, organismos e instituciones estatales, medios de comunicación masiva y con la población en general; e) destaca la capacidad, los valores, los méritos y el prestigio de los candidatos como únicos elementos a tomar en cuenta por los electores para emitir su voto, a cuyo fin se divulgan sus biografías en lugares públicos con suficiente antelación al día de las elecciones; f) excluye todo tipo de propaganda electoral individual y cualquier otra acción enca-minada a inclinar la decisión de los electores a favor o en contra de algún candidato; g) garantiza la transparencia en todos los actos del proceso y la veracidad en las infor-maciones; proscribe toda acción que viole la legalidad, el carácter secreto del voto y cualquier otro acto que atente contra la libre y democrática participación de los ciudadanos en el proceso electoral; h) se fundamenta en la más estricta honradez en la actuación de las autoridades electo-rales, para cuya elección o designación se tiene en cuenta su irreprochable conducta ciudadana, su prestigio y capacidad; y i) define como incompatible la condición de candidato con la de autoridad electoral o miembro de comisión de candidaturas. Sección Segunda Fundamentos éticos que rigen la actuación de las autoridades electorales
 
 ###### Artículo 86
 
 Las autoridades electorales, además de cumplir y hacer cumplir los funda-mentos éticos que rigen el sistema electoral, en su actuación deben: a) Hacer patente, en todo momento, su lealtad a la Patria, a la Revolución y al sistema político, económico y social que defendemos; b) guardar obediencia a la Constitución, a la Ley Electoral y demás disposiciones que regulan el sistema electoral dentro de la más estricta legalidad; c) cumplir con el Reglamento y demás disposiciones que aprueba el Consejo Electoral Nacional; d) desempeñar con honestidad y disciplina el cumplimiento de los deberes, funcio-nes y atribuciones del cargo que ostentan, dar muestra de su cabal proceder en las tareas y actividades que les competen o se les asignen por las autoridades facultadas; e) manifestar exigencia consigo mismo y con aquellos que participan en la actividad electoral, para que esta se realice en los plazos y con las reglas y formalidades esta-blecidas; f) proceder con profesionalidad en todos los actos de la actividad electoral, como ge-nuina expresión de la democracia socialista; g) garantizar la veracidad y transparencia en todas las informaciones que se emitan; h) proceder con imparcialidad, especialmente respecto a los candidatos, y dar a todos ellos igualdad de trato y de oportunidades sin que medie favoritismo, enemistad o cualquier interés personal;
 
-19 de agosto de 2019 i) observar discreción respecto a la información que conozcan en el desempeño de su cargo, mientras no sea pública; j) demostrar sencillez en su comportamiento; mantenerse accesible y facilitar la co-municación con todos los ciudadanos; brindarles las informaciones solicitadas para permitir una amplia participación en la actividad electoral; k) ser austeros en el manejo de los recursos que se les asignan para el desarrollo de las elecciones; l) brindar debido respeto a las demás autoridades electorales, los candidatos, los elec-tores y la población en general; m) mantener la integridad en el ejercicio del cargo que desempeñan y en su conducta ciudadana; y n) velar porque no se utilicen en función de la actividad electoral bienes y medios per-tenecientes a los candidatos, sus familiares allegados u otros que comprometan su imparcialidad o que den lugar a inconformidades entre los electores. Sección Tercera Fundamentos éticos que rigen para los candidatos
+i) observar discreción respecto a la información que conozcan en el desempeño de su cargo, mientras no sea pública; j) demostrar sencillez en su comportamiento; mantenerse accesible y facilitar la co-municación con todos los ciudadanos; brindarles las informaciones solicitadas para permitir una amplia participación en la actividad electoral; k) ser austeros en el manejo de los recursos que se les asignan para el desarrollo de las elecciones; l) brindar debido respeto a las demás autoridades electorales, los candidatos, los elec-tores y la población en general; m) mantener la integridad en el ejercicio del cargo que desempeñan y en su conducta ciudadana; y n) velar porque no se utilicen en función de la actividad electoral bienes y medios per-tenecientes a los candidatos, sus familiares allegados u otros que comprometan su imparcialidad o que den lugar a inconformidades entre los electores. Sección Tercera Fundamentos éticos que rigen para los candidatos
 
 ###### Artículo 87
 
@@ -495,7 +489,7 @@ DE LA NOMINACIÓN DE CANDIDATOS A DELEGADOS A LAS ASAMBLEAS MUNICIPALES DEL PODE
 
 1. En todas las áreas de una circunscripción electoral se puede nominar a un mismo candidato; no obstante, de repetirse la propuesta, en la asamblea de la última área tendrá que nominarse, además, un nuevo candidato.
 
-19 de agosto de 2019 2. Cuando se celebra una sola asamblea, por no haberse dividido la circunscripción en áreas, esta debe nominar dos (2) candidatos como mínimo y hasta ocho (8) como máximo.
+2. Cuando se celebra una sola asamblea, por no haberse dividido la circunscripción en áreas, esta debe nominar dos (2) candidatos como mínimo y hasta ocho (8) como máximo.
 
 ###### Artículo 93
 
@@ -516,8 +510,6 @@ DE LA ELECCIÓN DE LOS DELEGADOS A LAS ASAMBLEAS MUNICIPALES Sección Primera Di
 ###### Artículo 96
 
 1. La elección de los delegados a las asambleas municipales del Poder Popular se celebra cada cinco (5) años el mismo día en todo el territorio nacional, en la fecha que convoque el Consejo de Estado. 2. El Consejo Electoral Nacional puede autorizar la elección en día distinto en una o varias circunscripciones o colegios electorales, cuando existan circunstancias excepcio-nales que lo justifiquen.
-
-19 de agosto de 2019
 
 ###### Artículo 97
 
@@ -551,7 +543,7 @@ La preparación de las condiciones para la votación, incluido el jura-mento de 
 
 1. Si el elector no está inscripto en la lista y por su lugar de residen-cia le corresponde votar en ese colegio, se realizan las verificaciones que se consideren
 
-19 de agosto de 2019 oportunas por los miembros de la Mesa del Colegio Electoral, a fin de comprobar que el interesado tiene su residencia en la demarcación y que no existe impedimento legal que le imposibilite votar. 2. Realizadas esas comprobaciones y conforme a sus resultados, se procede a su ins-cripción o no en la Lista de Electores. 3. La inclusión prevista en el apartado anterior procede si de la verificación resulta que el elector reside en la demarcación del colegio, aun cuando no haya oficializado el cambio de dirección.
+oportunas por los miembros de la Mesa del Colegio Electoral, a fin de comprobar que el interesado tiene su residencia en la demarcación y que no existe impedimento legal que le imposibilite votar. 2. Realizadas esas comprobaciones y conforme a sus resultados, se procede a su ins-cripción o no en la Lista de Electores. 3. La inclusión prevista en el apartado anterior procede si de la verificación resulta que el elector reside en la demarcación del colegio, aun cuando no haya oficializado el cambio de dirección.
 
 ###### Artículo 105
 
@@ -581,8 +573,6 @@ En caso de que el elector, por algún impedimento físico, necesite auxi-liarse 
 
 1. Se considera que el elector ha emitido el voto cuando ha depositado la boleta en la urna. 2. Antes de efectuar el voto, el elector firma en la Lista de Electores a la derecha del nombre y en el espacio determinado para ello. 3. Si por alguna razón se ve impedido o renuncia a firmar, se actúa de la manera que se regula en el artículo 109, apartado 3, y el miembro de la Mesa del Colegio Electoral a cargo de esta tarea firma como constancia.
 
-19 de agosto de 2019
-
 ###### Artículo 112
 
 Durante el desarrollo de la votación el presidente de la Mesa del Colegio Electoral emite las informaciones requeridas en los horarios dispuestos por el Consejo Elec-toral Nacional.
@@ -611,8 +601,6 @@ El escrutinio es público y puede ser presenciado por los miembros de los órgan
 
 Los que observen el escrutinio se ubican en el lugar que expresamente les indique el presidente de la Mesa del Colegio Electoral y deben mantener una conducta acorde con la solemnidad del acto, sin interferir en sus funciones.
 
-19 de agosto de 2019
-
 ###### Artículo 119
 
 El presidente de la Mesa del Colegio Electoral, una vez separadas las boletas en blanco de las que aparecen votadas, da lectura al nombre o número de orden del candidato por el que se ha votado en cada una de las boletas válidas.
@@ -637,7 +625,7 @@ En todos los procesos, una vez recibidas las boletas, actas y demás docu-mentos
 
 1. La Comisión Electoral de Circunscripción realiza el cómputo final de la votación, para lo que procede a: a) Sumar los votos obtenidos por cada candidato y determinar si alguno de ellos obtuvo más de la mitad de los votos válidos emitidos, a los efectos de considerarlo elegido; b) informar el resultado por el presidente para conocimiento de los presentes; indica que se utilice una boleta de muestra y se fije en el exterior de los colegios de la
 
-19 de agosto de 2019 demarcación, en los murales de las organizaciones de masas y establecimientos públicos del lugar, el resultado de la elección. También dispone que se mantenga por quince (15) días la biografía y foto del que ha sido electo y se retiren las de los restantes candidatos; c) si ninguno de los candidatos obtiene más de la mitad de los votos válidos emitidos, dispone quienes de ellos deben ir a elección de segunda vuelta; mantiene publicadas las biografías y fotos de esos candidatos, retira las restantes y convoca a los electo-res para su celebración; y d) el presidente de la Comisión Electoral de Circunscripción entrega toda la informa-ción del cómputo efectuado al Consejo Electoral Municipal, para la comprobación del escrutinio y cómputo de los votos. 2. De los actos que se realicen durante el cómputo de la votación en la Comisión Elec-toral de Circunscripción se deja constancia por el secretario en el acta establecida al efecto.
+demarcación, en los murales de las organizaciones de masas y establecimientos públicos del lugar, el resultado de la elección. También dispone que se mantenga por quince (15) días la biografía y foto del que ha sido electo y se retiren las de los restantes candidatos; c) si ninguno de los candidatos obtiene más de la mitad de los votos válidos emitidos, dispone quienes de ellos deben ir a elección de segunda vuelta; mantiene publicadas las biografías y fotos de esos candidatos, retira las restantes y convoca a los electo-res para su celebración; y d) el presidente de la Comisión Electoral de Circunscripción entrega toda la informa-ción del cómputo efectuado al Consejo Electoral Municipal, para la comprobación del escrutinio y cómputo de los votos. 2. De los actos que se realicen durante el cómputo de la votación en la Comisión Elec-toral de Circunscripción se deja constancia por el secretario en el acta establecida al efecto.
 
 ###### Artículo 125
 
@@ -658,8 +646,6 @@ Recibidos por los consejos electorales municipales los resultados de las eleccio
 ###### Artículo 129
 
 1. En el caso de que ninguno de los candidatos haya obtenido más de la mitad del número de votos válidos emitidos en la circunscripción, o queden empatados dos (2) candidatos o más, la Comisión Electoral de Circunscripción dispone una nueva elección dentro de los diez (10) días siguientes a aquel en que se efectuó la primera. 2. En la elección de segunda vuelta, si ninguno de los candidatos obtuviera más de la mitad de los votos válidos emitidos en la primera elección, participan los dos (2) que alcanzaron más votos. Si se trata de un empate, solo participan como candidatos los que quedaron empatados. 3. Si el empate se produce entre los candidatos que, al sumar los votos obtenidos, se ubican en el segundo lugar, estos, conjuntamente con el de mayor votación, participan en la nueva elección.
-
-19 de agosto de 2019
 
 ###### Artículo 130
 
@@ -684,8 +670,6 @@ DE LA CONSTITUCIÓN DE LA ASAMBLEA MUNICIPAL DEL PODER POPULAR
 ###### Artículo 134
 
 1. Declarada la validez de la elección de los delegados, se entonan las notas del Himno Nacional; a continuación, los delegados permanecen de pie mientras uno de ellos, designado por el presidente del Consejo Electoral Municipal, dice: [...] Cada uno de nosotros, delegados a la Asamblea Municipal del Poder Popular de (nombre del municipio) aquí reunidos, al tomar posesión de nuestros cargos, por nuestra propia y libre convicción, JURAMOS – Guardar lealtad a la Patria; – cumplir y hacer cumplir la Constitución, las leyes y demás normas jurídicas; – comportarme como fiel servidor del pueblo y de la comunidad, al control de los cuales me someto; – cumplir de manera cabal las obligaciones que me vienen impuestas por el car-go para el que he sido elegido; y – si de algún modo faltare a este juramento, que los que me eligieron me lo de-manden. 2. A continuación, el presidente del Consejo Electoral Municipal pregunta: Compañeros delegados, ¿ratifica cada uno de ustedes, pública y solemnemente, este juramento?
-
-19 de agosto de 2019
 
 ###### Artículo 135
 
@@ -719,7 +703,7 @@ Una vez constituida la Asamblea Municipal del Poder Popular, nomina los candidat
 
 1. Concluidos estos trámites, el presidente del Consejo Electoral Muni-cipal somete a aprobación el proyecto de candidatura, el que resulta aprobado si obtiene más del cincuenta (50) por ciento de los votos de los delegados presentes, en votación que se realiza a mano alzada. 2. Aprobada la candidatura, el presidente del Consejo Electoral Municipal: a) Explica la forma en que se lleva a cabo la votación;
 
-19 de agosto de 2019 b) indica distribuir las boletas a los delegados presentes; y c) solicita a estos que efectúen la votación secreta dentro de la cabina acondicionada al efecto. 3. El escrutinio se realiza por el Consejo Electoral Municipal, su presidente anuncia el resultado de la votación y declara elegido al presidente y vicepresidente de la Asamblea Municipal del Poder Popular, siempre que hayan obtenido para el cargo más del cin-cuenta (50) por ciento de los votos válidos emitidos.
+b) indica distribuir las boletas a los delegados presentes; y c) solicita a estos que efectúen la votación secreta dentro de la cabina acondicionada al efecto. 3. El escrutinio se realiza por el Consejo Electoral Municipal, su presidente anuncia el resultado de la votación y declara elegido al presidente y vicepresidente de la Asamblea Municipal del Poder Popular, siempre que hayan obtenido para el cargo más del cin-cuenta (50) por ciento de los votos válidos emitidos.
 
 ###### Artículo 142
 
@@ -747,7 +731,7 @@ El cargo de delegado a la Asamblea Municipal del Poder Popular que resulte vacan
 
 1. El Consejo Electoral Municipal designa la Comisión Electoral de Cir-cunscripción para que ejecute, en el plazo señalado, el proceso de elección del nuevo delegado, la que cumple las funciones y aplica el procedimiento que esta Ley establece. 2. El Consejo Electoral Municipal solicita a los responsables del Registro Electoral que en un término no mayor de diez (10) días entregue una relación de los electores resi-dentes en la demarcación de esa circunscripción, según corresponda.
 
-19 de agosto de 2019 3. La Comisión Electoral de Circunscripción publica la relación de electores durante el plazo que se disponga, en el cual se admiten y resuelven las solicitudes de rectificación por errores, inclusiones o exclusiones que presenten los interesados. 4. Efectuada la actualización de la Lista de Electores, la Comisión Electoral de Cir-cunscripción procede a su publicación.
+3. La Comisión Electoral de Circunscripción publica la relación de electores durante el plazo que se disponga, en el cual se admiten y resuelven las solicitudes de rectificación por errores, inclusiones o exclusiones que presenten los interesados. 4. Efectuada la actualización de la Lista de Electores, la Comisión Electoral de Cir-cunscripción procede a su publicación.
 
 ###### Artículo 147
 
@@ -772,8 +756,6 @@ DEL MODO DE PROCEDER PARA CUBRIR EL CARGO VACANTE DE PRESIDENTE O VICEPRESIDENTE
 ###### Artículo 151
 
 1. El Consejo Electoral Municipal, al finalizar la elección, realiza el es-crutinio e informa los nombres de los que resultaron electos con más de la mitad de los votos válidos emitidos, los que toman posesión de sus cargos. 2. El procedimiento para la sustitución de candidatos, aprobación de la candidatura y elección de los propuestos se efectúa en lo atinente de acuerdo con lo establecido al respecto en esta Ley.
-
-19 de agosto de 2019
 
 ## TÍTULO VII
 
@@ -823,8 +805,6 @@ PRINCIPIOS DE ORGANIZACIÓN Y FUNCIONAMIENTO DE LAS COMISIONES DE CANDIDATURAS
 
 1. El presidente de cada Comisión de Candidaturas la representa en sus relaciones con el Consejo Electoral, las organizaciones de masas y sociales y otras insti-tuciones a su nivel; asimismo, es quien convoca sus reuniones y las dirige. 2. Los demás miembros de las comisiones de candidaturas tienen entre sí iguales de-beres y derechos.
 
-19 de agosto de 2019
-
 ###### Artículo 161
 
 Las comisiones de candidaturas, para la realización de sus actividades, cuentan con personal auxiliar, documentación propia y oficinas independientes.
@@ -861,8 +841,6 @@ DE LAS COMISIONES DE CANDIDATURAS PROVINCIALES
 
 Las comisiones de candidaturas provinciales se crean y sus miembros toman posesión de sus cargos ante los consejos electorales correspondientes en la fecha fijada por estos.
 
-19 de agosto de 2019
-
 ###### Artículo 168
 
 Las comisiones de candidaturas provinciales tienen las funciones si-guientes: a) Preparar y remitir a la consideración de la Comisión de Candidaturas Nacional sus proposiciones de precandidatos a diputado; b) mantener control y exigencia sobre el cumplimiento de las responsabilidades de las comisiones de candidaturas municipales; y c) rendir informe por escrito a la Comisión de Candidaturas Nacional del resultado de su trabajo dentro de los quince (15) días siguientes a la conclusión de sus actividades.
@@ -895,7 +873,7 @@ Los plenos de las organizaciones de masas municipales, provinciales y nacionales
 
 La dirección de las organizaciones de masas, al elaborar el procedimien-to que aplican para realizar sus propuestas, destacan la importancia de que se observen los elementos siguientes: a) Velar porque los seleccionados reúnan las condiciones de capacidad, méritos, au-toridad moral, aceptación popular y ser representativos de los distintos sectores y actividades, así como reflejar una adecuada composición social; b) incluir en las propuestas, además de dirigentes y miembros de la propia organización, representantes de otros sectores, a fin de evitar tendencias sectoriales o localistas;
 
-19 de agosto de 2019 c) que los plenos de las organizaciones de masas municipales, al elaborar sus propues-tas consideren, en primer lugar, a los delegados a la respectiva Asamblea Municipal del Poder Popular; y d) que los plenos de las organizaciones de masas provinciales y nacionales realicen la selección principalmente entre las personas destacadas en su ámbito de actuación.
+c) que los plenos de las organizaciones de masas municipales, al elaborar sus propues-tas consideren, en primer lugar, a los delegados a la respectiva Asamblea Municipal del Poder Popular; y d) que los plenos de las organizaciones de masas provinciales y nacionales realicen la selección principalmente entre las personas destacadas en su ámbito de actuación.
 
 ###### Artículo 174
 
@@ -933,7 +911,7 @@ El proyecto de candidatura de diputado se conforma a partir de: a) Los delegados
 
 Las comisiones de candidaturas municipales estudian cada una de las pro-puestas que reciban de la dirección de las organizaciones de masas a su nivel, delegados o
 
-19 de agosto de 2019 no, seleccionan la cantidad de precandidatos a diputado que les correspondan, la que remi-ten a la Comisión de Candidaturas Nacional, conforme con lo establecido en esta Ley.
+no, seleccionan la cantidad de precandidatos a diputado que les correspondan, la que remi-ten a la Comisión de Candidaturas Nacional, conforme con lo establecido en esta Ley.
 
 ###### Artículo 182
 
@@ -983,7 +961,7 @@ DE LA NOMINACIÓN Y ELECCIÓN DE LOS DIPUTADOS Sección Primera De la nominació
 
 De acuerdo con lo establecido por la Asamblea Nacional del Poder Po-pular, la convocatoria a sesión extraordinaria de las asambleas municipales del Poder
 
-19 de agosto de 2019 Popular para que los delegados que la integran efectúen la nominación de los candidatos para cubrir los cargos de diputado, se realiza en fecha no inferior a cuarenta y cinco (45) días de anticipación a la celebración de las elecciones de diputados.
+Popular para que los delegados que la integran efectúen la nominación de los candidatos para cubrir los cargos de diputado, se realiza en fecha no inferior a cuarenta y cinco (45) días de anticipación a la celebración de las elecciones de diputados.
 
 ###### Artículo 191
 
@@ -1025,8 +1003,6 @@ El presidente del Consejo Electoral Municipal dispone lo necesario para la publi
 
 El Consejo Electoral Nacional realiza las coordinaciones necesarias para que los medios de comunicación masiva publiquen las fotografías y una síntesis biográfi-ca de los candidatos a diputado que resultaron nominados.
 
-19 de agosto de 2019
-
 ###### Artículo 201
 
 Las comisiones de candidaturas participan en la organización y realiza-ción de los encuentros que los candidatos a diputado sostendrán con el pueblo, antes de la celebración de las elecciones. Sección Segunda De la elección de los diputados
@@ -1063,7 +1039,7 @@ Se considera elegido diputado a la Asamblea Nacional del Poder Popular el candid
 
 1. Recibidos los resultados de la elección de diputados, los consejos elec-torales municipales realizan el cómputo final de la votación.
 
-19 de agosto de 2019 2. En los municipios divididos en distritos electorales, el cómputo final de la votación lo realizan las comisiones electorales de distrito e informan los resultados al Consejo Electoral Municipal correspondiente. 3. Inmediatamente después de concluidos los cómputos finales de la votación, los consejos electorales municipales remiten la información con los resultados al Consejo Electoral Nacional a fin de que este verifique la validez de la elección de los diputados y disponga la entrega de los correspondientes certificados a los que resultaron electos. Sección Tercera De la verificación de la validez de la elección de los diputados
+2. En los municipios divididos en distritos electorales, el cómputo final de la votación lo realizan las comisiones electorales de distrito e informan los resultados al Consejo Electoral Municipal correspondiente. 3. Inmediatamente después de concluidos los cómputos finales de la votación, los consejos electorales municipales remiten la información con los resultados al Consejo Electoral Nacional a fin de que este verifique la validez de la elección de los diputados y disponga la entrega de los correspondientes certificados a los que resultaron electos. Sección Tercera De la verificación de la validez de la elección de los diputados
 
 ###### Artículo 210
 
@@ -1085,7 +1061,7 @@ DE LA CONSTITUCIÓN DE LA ASAMBLEA NACIONAL
 
 1. En correspondencia con lo establecido por la Asamblea Nacional del Poder Popular para su constitución, dentro del término de cuarenta y cinco (45) días a partir del mo-mento de su elección, los diputados se reúnen por derecho propio para dejarla constituida.
 
-19 de agosto de 2019 2. Esta sesión se inicia bajo la dirección del presidente del Consejo Electoral Nacional y para su celebración se requiere la presencia, como mínimo, de las dos terceras partes del total de diputados que integran la Asamblea Nacional del Poder Popular. 3. Si no asiste el número de diputados señalado, el Consejo de Estado convoca a una nueva sesión para la oportunidad más próxima, dentro de los siete (7) días siguientes a la fecha de suspensión.
+2. Esta sesión se inicia bajo la dirección del presidente del Consejo Electoral Nacional y para su celebración se requiere la presencia, como mínimo, de las dos terceras partes del total de diputados que integran la Asamblea Nacional del Poder Popular. 3. Si no asiste el número de diputados señalado, el Consejo de Estado convoca a una nueva sesión para la oportunidad más próxima, dentro de los siete (7) días siguientes a la fecha de suspensión.
 
 ###### Artículo 213
 
@@ -1111,7 +1087,7 @@ La Comisión de Candidaturas Nacional, previo a la preparación de los proyectos
 
 1. El proyecto de candidatura para ocupar los cargos de presidente, vi-cepresidente y secretario de la Asamblea Nacional del Poder Popular, se presenta por el presidente de la Comisión de Candidaturas Nacional, quien explica los fundamentos que se tuvieron en consideración para elaborarla; sus integrantes son seleccionados entre los diputados a la Asamblea Nacional del Poder Popular. 2. Una vez presentada la candidatura, el presidente del Consejo Electoral Nacional pre-gunta a los diputados si desean excluir alguno o algunos de los propuestos; la exclusión de integrantes de la candidatura solo puede acordarse por el voto favorable de la mayoría de los diputados presentes, en votación pública. 3. Concluidos estos trámites, el presidente del Consejo Electoral Nacional somete a aprobación el proyecto de candidatura, mediante votación pública, el que resulta aproba-do si obtiene más del cincuenta (50) por ciento de los votos de los diputados presentes.
 
-19 de agosto de 2019 Sección Segunda De la nominación de los demás miembros del Consejo de Estado
+Sección Segunda De la nominación de los demás miembros del Consejo de Estado
 
 ###### Artículo 217
 
@@ -1133,7 +1109,7 @@ El proceso de nominación y elección del presidente y el vicepresidente de la R
 
 1. Para la conformación de la candidatura de los cargos de presidente y vicepresidente de la República, la Comisión de Candidaturas Nacional solicita a los dipu-tados que con carácter personal le hagan llegar por escrito sus propuestas, sin identificar la identidad del proponente, luego de lo cual presenta el referido proyecto.
 
-19 de agosto de 2019 2. Los integrantes de esta candidatura son seleccionados entre los diputados y deben cumplir los demás requisitos que establece la Constitución de la República para ocupar estos cargos. 3. Para la aprobación de esta candidatura el presidente de la Asamblea Nacional del Poder Popular actúa, en lo atinente, de conformidad con el procedimiento descrito en el artículo 141 de esta Ley.
+2. Los integrantes de esta candidatura son seleccionados entre los diputados y deben cumplir los demás requisitos que establece la Constitución de la República para ocupar estos cargos. 3. Para la aprobación de esta candidatura el presidente de la Asamblea Nacional del Poder Popular actúa, en lo atinente, de conformidad con el procedimiento descrito en el artículo 141 de esta Ley.
 
 ###### Artículo 222
 
@@ -1167,7 +1143,7 @@ El presidente de la República toma posesión de su cargo ante la Asam-blea Naci
 
 1. Si durante el ejercicio del cargo el presidente, vicepresidente, secreta-rio o alguno de los miembros del Consejo Electoral Nacional cesan en sus funciones de manera definitiva, se procede por la Asamblea Nacional del Poder Popular o el Consejo de Estado, en su caso, a elegir el sustituto a propuesta del presidente de la República o del presidente del Consejo Electoral, según corresponda.
 
-19 de agosto de 2019 2. En lo adelante, se actúa de acuerdo con lo establecido en los artículos 227 y 228 de esta Ley.
+2. En lo adelante, se actúa de acuerdo con lo establecido en los artículos 227 y 228 de esta Ley.
 
 ###### Artículo 230
 
@@ -1208,8 +1184,6 @@ DEL MODO DE PROCEDER PARA CUBRIR LOS CARGOS VACANTES EN LA DIRECCIÓN DE LA ASAM
 ###### Artículo 236
 
 Si durante su mandato el presidente, vicepresidente o secretario de la Asamblea Nacional del Poder Popular cesan en sus funciones de manera definitiva, se procede por este órgano a elegir el sustituto conforme establece esta Ley.
-
-19 de agosto de 2019
 
 ###### Artículo 237
 
@@ -1259,7 +1233,7 @@ El presidente del Consejo Electoral Municipal correspondiente y el dipu-tado que
 
 Las boletas se confeccionan de manera uniforme y se habilitan con el cuño del Consejo Electoral Municipal; los nombres y apellidos de los candidatos apare-
 
-19 de agosto de 2019 cen en esta asignados a los cargos a elegir; para ejercer el voto, el delegado marca una equis (X) en el cuadro que aparece a la derecha del nombre y apellidos del candidato.
+cen en esta asignados a los cargos a elegir; para ejercer el voto, el delegado marca una equis (X) en el cuadro que aparece a la derecha del nombre y apellidos del candidato.
 
 ###### Artículo 246
 
@@ -1301,7 +1275,7 @@ DE LA TOMA DE POSESIÓN Y DEL MODO DE CUBRIR LAS VACANTES Sección Primera De la
 
 1. Los gobernadores y vicegobernadores provinciales elegidos toman po-sesión de sus cargos ante el representante del Consejo de Estado designado al efecto, en la fecha fijada por este, dentro del término de los veintiún (21) días siguientes a su elección. 2. Una vez realizada en cada provincia la toma de posesión del gobernador y vicego-bernador, se constituye el Consejo Provincial del Poder Popular.
 
-19 de agosto de 2019 Sección Segunda Del modo de cubrir el cargo vacante de gobernador o vicegobernador provinciales
+Sección Segunda Del modo de cubrir el cargo vacante de gobernador o vicegobernador provinciales
 
 ###### Artículo 253
 
@@ -1355,7 +1329,7 @@ DE LA VOTACIÓN Y EL ESCRUTINIO EN EL REFERENDO Y EL PLEBISCITO
 
 1. Si el elector desea votar afirmativamente sobre la cuestión que se so-mete a referendo, hace una equis (X) en el espacio en blanco al lado de la palabra “Sí”. 2. Si desea votar negativamente, hace igual señal en el espacio en blanco al lado de la palabra “No”.
 
-19 de agosto de 2019 3. La boleta en que no pueda determinarse la voluntad del elector se declara nula.
+3. La boleta en que no pueda determinarse la voluntad del elector se declara nula.
 
 ###### Artículo 263
 
@@ -1388,8 +1362,6 @@ DE LOS SUPERVISORES
 ###### Artículo 267
 
 1. Los integrantes de los consejos electorales a los diferentes niveles, de las comisiones electorales y de las mesas de los colegios electorales dan a los supervisores elec-torales las facilidades necesarias para el desempeño de sus atribuciones. 2. Una vez terminado el proceso de que se trate, rinden informe al Consejo Electoral que los designó y cesan como tales.
-
-19 de agosto de 2019
 
 ###### Artículo 268
 
@@ -1443,7 +1415,7 @@ DE LAS RECLAMACIONES RELACIONADAS CON EL REGISTRO ELECTORAL
 
 1. Los ciudadanos con capacidad para ejercer el sufragio pueden solicitar, por sí, mediante un representante o un familiar allegado, al funcionario del Registro Electoral
 
-19 de agosto de 2019 de su demarcación, la inclusión, exclusión o subsanación de errores en cualquier momento anterior a la fecha fijada por el Consejo de Estado para la celebración de las elecciones, refe-rendos o plebiscitos, según corresponda. 2. Si la solicitud a que se refiere el apartado anterior la realiza el propio interesado, puede hacerse verbalmente; en los restantes casos, debe presentarse por escrito que cumpla las for-malidades previstas en el artículo 273, apartado 1. 3. Las solicitudes presentadas que sean denegadas pueden ser reclamadas por la parte inte-resada ante el responsable del Registro Electoral, quien en consulta con la autoridad electoral lo resuelve. 4. Las reclamaciones que se formulan durante el desarrollo de las elecciones se resuelven de conformidad con lo previsto en el artículo 68, inciso c) de esta Ley.
+de su demarcación, la inclusión, exclusión o subsanación de errores en cualquier momento anterior a la fecha fijada por el Consejo de Estado para la celebración de las elecciones, refe-rendos o plebiscitos, según corresponda. 2. Si la solicitud a que se refiere el apartado anterior la realiza el propio interesado, puede hacerse verbalmente; en los restantes casos, debe presentarse por escrito que cumpla las for-malidades previstas en el artículo 273, apartado 1. 3. Las solicitudes presentadas que sean denegadas pueden ser reclamadas por la parte inte-resada ante el responsable del Registro Electoral, quien en consulta con la autoridad electoral lo resuelve. 4. Las reclamaciones que se formulan durante el desarrollo de las elecciones se resuelven de conformidad con lo previsto en el artículo 68, inciso c) de esta Ley.
 
 ## TÍTULO XV
 
@@ -1469,7 +1441,7 @@ De la entrega y recepción de los documentos primarios y los materiales utilizad
 
 La confección de los documentos electorales originarios es responsabilidad, en cada caso, de: a) El Consejo Electoral Nacional, las boletas para los procesos de elección de diputados, referendos y plebiscitos; b) los consejos electorales provinciales, las boletas para la elección de los delegados a las asambleas municipales del Poder Popular y los certificados de elección; c) la Comisión de Candidaturas Nacional de conjunto con los candidatos a diputado, sus biografías y fotos; d) los consejos electorales municipales, las biografías y fotos de los candidatos a delega-dos a las asambleas municipales del Poder Popular; e) el Registro Electoral en cada municipio, las listas de electores; f) el Consejo Electoral Nacional, los documentos vinculados al sistema informativo y los partes electorales; y
 
-19 de agosto de 2019 g) el Consejo Electoral Nacional, las credenciales para los integrantes del Consejo, repre-sentantes, supervisores y colaboradores de este nivel.
+g) el Consejo Electoral Nacional, las credenciales para los integrantes del Consejo, repre-sentantes, supervisores y colaboradores de este nivel.
 
 ###### Artículo 281
 
@@ -1503,7 +1475,7 @@ Las autoridades electorales son responsables de la custodia de las bole-tas, las
 
 PRIMERA: Para el cómputo de los plazos y términos a que se refiere esta Ley, los días se entienden como días naturales, salvo que se disponga lo contrario expresamente por autoridad competente. SEGUNDA: El Consejo Electoral Nacional recibe del Presupuesto del Estado y del Plan Anual de la Economía la asignación de los recursos financieros y materiales necesarios para la organización, funcionamiento y desarrollo de los procesos que se convoquen, por lo que hasta el nivel municipal cuentan con una estructura orgánica y administrativa. TERCERA: En un plazo de hasta seis (6) meses contados a partir de la entrada en vigor de esta Ley, el Ministerio del Interior presenta las propuestas que correspondan para garantizar el funcionamiento del Registro de Identificación y del Registro Electoral.
 
-19 de agosto de 2019 CUARTA: En el plazo de noventa (90) días de vigencia de esta Ley, el presidente del Con-sejo Electoral Nacional presenta al Consejo de Estado la propuesta de plantilla, estructura, funciones específicas y su Reglamento Orgánico. QUINTA: En el plazo de seis (6) meses el Consejo Electoral Nacional presenta al Consejo de Estado el proyecto de disposición normativa que establezca las infracciones electorales y sus efectos.
+CUARTA: En el plazo de noventa (90) días de vigencia de esta Ley, el presidente del Con-sejo Electoral Nacional presenta al Consejo de Estado la propuesta de plantilla, estructura, funciones específicas y su Reglamento Orgánico. QUINTA: En el plazo de seis (6) meses el Consejo Electoral Nacional presenta al Consejo de Estado el proyecto de disposición normativa que establezca las infracciones electorales y sus efectos.
 
 #### DISPOSICIONES TRANSITORIAS
 
