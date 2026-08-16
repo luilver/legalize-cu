@@ -13,7 +13,7 @@ journal_issue: "No. 140 Ordinaria de 2021"
 
 HAGO SABER: Que la Asamblea Nacional del Poder Popular, en la sesión del día 28 de octubre de 2021, correspondiente al Séptimo Período Ordinario de Sesiones de la IX Legislatura, ha aprobado lo siguiente: POR CUANTO: La Constitución de la República de Cuba establece y consolida las garantías de acceso a la justicia, el debido proceso y la tutela judicial efectiva de los derechos de las personas, lo que hace necesario adecuar el proceso penal, de manera armónica, a las exigencias constitucionales. POR CUANTO: La Ley No. 5, de 13 de agosto de 1977, “De Procedimiento Penal”, durante su vigencia, ha sido objeto de diversas modificaciones y se han adoptado numerosas instrucciones y acuerdos del Consejo de Gobierno del Tribunal Supremo Popular, en cumplimiento de su misión de establecer una práctica judicial uniforme en la interpretación y aplicación de la ley, por lo cual resulta aconsejable integrar en una nueva disposición normativa toda la experiencia precedente, en correspondencia, además, con los tratados internacionales en vigor para la República de Cuba y las tendencias actuales del Derecho procesal. POR CUANTO: La Disposición Transitoria Décima de la Constitución de la República encomendó al Consejo de Gobierno del Tribunal Supremo Popular la presentación de una nueva ley del procedimiento penal. POR TANTO: La Asamblea Nacional del Poder Popular, en el ejercicio de la facultad que le confiere el Artículo 108, inciso c), de la Constitución de la República, aprueba la siguiente:
 
-7 de diciembre de 2021 LEY No. 143 DEL PROCESO PENAL
+LEY No. 143 DEL PROCESO PENAL
 
 ## LIBRO PRIMERO
 
@@ -59,8 +59,6 @@ Ninguna persona puede ser juzgada penalmente más de una vez por el mismo hecho.
 
 El domicilio es inviolable; no se puede penetrar en morada ajena sin permiso de quien la habita, salvo por resolución expresa de la autoridad competente, con las formalidades legales y por motivo previamente definido en esta Ley.
 
-7 de diciembre de 2021
-
 ###### Artículo 10
 
 La correspondencia y demás formas de comunicación entre las personas son inviolables; solo pueden ser interceptadas o registradas mediante resolución expresa de autoridad competente, en los casos y con las formalidades establecidas en esta Ley.
@@ -93,7 +91,7 @@ En cada fase del proceso penal la autoridad actuante, cuando proceda, determina 
 
 1. Los criterios de oportunidad se aplican cuando se trate de un delito cometido por imprudencia o en los casos de delito intencional cuyo marco sancionador no exceda de cinco años de privación de libertad; siempre que no se trate de un acto de corrupción cometido por un funcionario público en el ejercicio de su cargo; la resolución en la que se disponga la aplicación de un criterio de oportunidad tiene efecto extintivo de la acción penal pública e impide su presentación posterior al tribunal. 2. A las personas beneficiadas con la aplicación de criterios de oportunidad se les puede aplicar, además, el tratamiento administrativo penal que esta Ley prevé en el Capítulo III, del Título VI, del Libro Tercero.
 
-7 de diciembre de 2021 3. En la aplicación de los criterios de oportunidad se tiene en cuenta: a) La escasa lesividad social del hecho, tanto por las consecuencias del delito como por las condiciones personales del interviniente; b) si, a consecuencia del hecho, el imputado ha sufrido daño físico o psicológico grave que así lo aconseje; c) en el caso de los delitos patrimoniales, que no hayan sido cometidos con violencia o intimidación. 4. Los criterios de oportunidad se aplican al imputado que colabore con la investigación, siempre que la sanción que corresponda al hecho punible en que incurra sea menor que la de aquellos cuya persecución facilita, y: a) Brinde información esencial para evitar que continúe cometiéndose el delito o que se perpetren otros; b) ayude a esclarecer el hecho investigado u otros conexos; o c) proporcione información útil para probar la participación de otros imputados. 5. Los criterios de oportunidad se aplican a las personas menores de dieciocho años de edad, en cualquier tipo de delitos, sin sujeción a la extensión de la sanción, excepto cuando: a) Se trate de hechos con una elevada lesividad social; b) el delito se cometa contra la seguridad del Estado o constituya actos de terrorismo; c) para la ejecución del delito, el comisor utilice medios o formas que denoten desprecio por la vida humana o notorio irrespeto a los derechos de los demás; d) resulte una persona reiterativa en la comisión de hechos delictivos.
+3. En la aplicación de los criterios de oportunidad se tiene en cuenta: a) La escasa lesividad social del hecho, tanto por las consecuencias del delito como por las condiciones personales del interviniente; b) si, a consecuencia del hecho, el imputado ha sufrido daño físico o psicológico grave que así lo aconseje; c) en el caso de los delitos patrimoniales, que no hayan sido cometidos con violencia o intimidación. 4. Los criterios de oportunidad se aplican al imputado que colabore con la investigación, siempre que la sanción que corresponda al hecho punible en que incurra sea menor que la de aquellos cuya persecución facilita, y: a) Brinde información esencial para evitar que continúe cometiéndose el delito o que se perpetren otros; b) ayude a esclarecer el hecho investigado u otros conexos; o c) proporcione información útil para probar la participación de otros imputados. 5. Los criterios de oportunidad se aplican a las personas menores de dieciocho años de edad, en cualquier tipo de delitos, sin sujeción a la extensión de la sanción, excepto cuando: a) Se trate de hechos con una elevada lesividad social; b) el delito se cometa contra la seguridad del Estado o constituya actos de terrorismo; c) para la ejecución del delito, el comisor utilice medios o formas que denoten desprecio por la vida humana o notorio irrespeto a los derechos de los demás; d) resulte una persona reiterativa en la comisión de hechos delictivos.
 
 ###### Artículo 18
 
@@ -103,7 +101,7 @@ En cada fase del proceso penal la autoridad actuante, cuando proceda, determina 
 
 1. Los acuerdos a que se arribe en el acto de conciliación a que se refiere el apartado 3 del artículo anterior tienen efecto definitivo. 2. El procedimiento establecido en el artículo que antecede es de aplicación en cualquier fase del proceso, de conformidad con lo dispuesto en esta Ley. 3. En los casos en que no se arribe a un acuerdo entre las partes o se incumpla este dentro del plazo de diez días que dispone esta Ley o del acordado por aquellos, se continúa el proceso penal.
 
-7 de diciembre de 2021 4. Las cuestiones que surjan en los actos conciliatorios para lograr el acuerdo o para cumplimentarlo quedan excluidas a los fines de la imputación.
+4. Las cuestiones que surjan en los actos conciliatorios para lograr el acuerdo o para cumplimentarlo quedan excluidas a los fines de la imputación.
 
 ## TÍTULO II
 
@@ -129,7 +127,7 @@ El magistrado o juez que haya conocido de un caso en primera instancia no puede 
 
 1. El fiscal, el instructor penal y el policía a que se refiere el Artículo 13, apartado 2, de esta Ley, pueden ser recusados cuando se encuentren comprendidos en alguna de las causas previstas en el Artículo 22 de esta Ley, excepto las comprendidas en los incisos c) y f), siempre que la intervención se haya producido en el cumplimiento de sus funciones.
 
-7 de diciembre de 2021 2. La participación del fiscal durante la investigación o la instrucción no constituye impedimento para que este actúe con el mismo carácter en el tribunal de primera instancia o para su participación ulterior en otro examen de la causa.
+2. La participación del fiscal durante la investigación o la instrucción no constituye impedimento para que este actúe con el mismo carácter en el tribunal de primera instancia o para su participación ulterior en otro examen de la causa.
 
 ###### Artículo 25
 
@@ -159,7 +157,7 @@ La recusación del perito durante la investigación y la instrucción se present
 
 1. Si la recusación se presenta ante el tribunal, una vez formada la pieza separada, se escucha a las partes en el plazo común de tres días, dentro del cual pueden proponer las pruebas de que intenten valerse; la incomparecencia de las partes no impide la continuación del proceso. 2. Las pruebas admitidas se practican en un plazo que no exceda de ocho días, transcurrido el cual, el tribunal, dentro de los tres días siguientes, resuelve lo que proceda. 3. La causa continúa su curso hasta el momento del señalamiento a juicio oral; si en esta oportunidad aún no ha sido resuelto el incidente de recusación, se suspende la tramitación de las actuaciones.
 
-7 de diciembre de 2021 4. Contra la resolución dictada en el incidente de recusación que admita o deniegue la práctica de cualquier acción o diligencia de prueba, o que lo decida, no procede recurso alguno, sin perjuicio de alegarlo en apelación o casación, según el caso.
+4. Contra la resolución dictada en el incidente de recusación que admita o deniegue la práctica de cualquier acción o diligencia de prueba, o que lo decida, no procede recurso alguno, sin perjuicio de alegarlo en apelación o casación, según el caso.
 
 ###### Artículo 32
 
@@ -193,7 +191,7 @@ PLAZOS Y TÉRMINOS PROCESALES
 
 1. Son improrrogables los términos y plazos procesales cuando esta Ley no disponga expresamente lo contrario, pero pueden suspenderse por el tiempo necesario o abrirse de nuevo, si es posible, cuando haya causa justa y probada, aunque sin retrotraer las actuaciones del estado en que se hallen. 2. Se considera causa justa la que haya hecho imposible dictar la resolución, evacuar o practicar la diligencia, independientemente de la voluntad de los obligados a cumplimentar dichos trámites.
 
-7 de diciembre de 2021 3. El fiscal durante la fase investigativa y la intermedia a su cargo, y el tribunal en la fase judicial, están facultados para disponer la suspensión de los términos y plazos procesales, en los casos que lo ameriten.
+3. El fiscal durante la fase investigativa y la intermedia a su cargo, y el tribunal en la fase judicial, están facultados para disponer la suspensión de los términos y plazos procesales, en los casos que lo ameriten.
 
 ###### Artículo 39
 
@@ -239,8 +237,6 @@ La Policía, el instructor penal, el fiscal y el tribunal se auxilian mutuamente
 
 Salvo que razones de moral, orden público o seguridad estatal aconsejen lo contrario, los despachos que lo requieran, por su urgencia, pueden librarse por las vías consignadas en el apartado 1 del artículo anterior u otras que ofrezcan las garantías exigidas.
 
-7 de diciembre de 2021
-
 ###### Artículo 49
 
 1. Los órganos, organismos, organizaciones y demás entidades de cualquier naturaleza están en la obligación de suministrar a la Policía, al instructor penal, al fiscal o al tribunal, los informes, datos y antecedentes que estos requieran para la investigación o juzgamiento del delito, dentro del plazo que les sea fijado, que no debe exceder de veinte días, contados a partir de la fecha en que hayan recibido el despacho; este plazo solo es prorrogable por el actuante, en casos justificados. 2. Cuando la solicitud de informes, datos o antecedentes a que se refiere el apartado anterior no se cumpla en el plazo señalado, las mencionadas autoridades, de resultar necesario, pueden dirigirse a los respectivos jefes del órgano, organismo, organización o entidad del incumplidor, para que adopten las medidas oportunas, con independencia de cualquier otra responsabilidad en que pudieran haber incurrido, incluida la penal.
@@ -269,7 +265,7 @@ PROVIDENCIAS, AUTOS Y SENTENCIAS
 
 1. Son sentencias firmes: a) Las dictadas en primera instancia contra las cuales no se haya establecido recurso o la ley no lo autorice; b) las dictadas en primera instancia contra las que, habiéndose establecido recurso, el recurrente desista después, expresa o tácitamente, o se declare su inadmisibilidad;
 
-7 de diciembre de 2021 c) las dictadas en primera instancia contra las que, habiéndose establecido recurso, haya sido declarado sin lugar; d) las sentencias de conformidad; e) las recaídas sobre el fondo del asunto, dictadas por los tribunales superiores al acoger los recursos, salvo que se sancione, por vez primera, a un acusado previamente absuelto; f) la parte de la sentencia del tribunal de instancia que no resulte afectada por el quebrantamiento acogido y que no incida directamente en el recurrente, cuando lo disponga el tribunal que resuelve el recurso de casación; g) las dictadas resolviendo el fondo en proceso de revisión, salvo que se sancione por vez primera a un acusado previamente absuelto. 2. En los casos de los incisos a) y b) se declara la firmeza mediante auto del tribunal que esté conociendo de la causa, excepto cuando se interponga recurso; en los demás casos, la firmeza se produce de pleno derecho en la fecha en que se dicta la sentencia.
+c) las dictadas en primera instancia contra las que, habiéndose establecido recurso, haya sido declarado sin lugar; d) las sentencias de conformidad; e) las recaídas sobre el fondo del asunto, dictadas por los tribunales superiores al acoger los recursos, salvo que se sancione, por vez primera, a un acusado previamente absuelto; f) la parte de la sentencia del tribunal de instancia que no resulte afectada por el quebrantamiento acogido y que no incida directamente en el recurrente, cuando lo disponga el tribunal que resuelve el recurso de casación; g) las dictadas resolviendo el fondo en proceso de revisión, salvo que se sancione por vez primera a un acusado previamente absuelto. 2. En los casos de los incisos a) y b) se declara la firmeza mediante auto del tribunal que esté conociendo de la causa, excepto cuando se interponga recurso; en los demás casos, la firmeza se produce de pleno derecho en la fecha en que se dicta la sentencia.
 
 ### CAPÍTULO II
 
@@ -299,7 +295,7 @@ NULIDADES PROCESALES
 
 1. Pueden ser anulados los actos procesales ejecutados vulnerando las garantías consagradas en la Constitución, en esta Ley y en los tratados internacionales en vigor para la República de Cuba y aquellos que se ejecuten con inobservancia de las formalidades previstas en esta Ley que ocasionen perjuicios a los intervinientes.
 
-7 de diciembre de 2021 2. Las sentencias y demás resoluciones que ponen fin al proceso solo pueden ser subsanadas a través de los recursos y del proceso de revisión previstos en esta Ley.
+2. Las sentencias y demás resoluciones que ponen fin al proceso solo pueden ser subsanadas a través de los recursos y del proceso de revisión previstos en esta Ley.
 
 ###### Artículo 59
 
@@ -324,8 +320,6 @@ En los tipos de nulidad a que hacen referencia los artículos 59 y 60 de esta Le
 ###### Artículo 64
 
 1. En las fases investigativa e intermedia la autoridad a la que corresponda resolver sobre la causa de nulidad interesada, antes de decidir, da traslado a las partes por tres días para que se pronuncien al respecto; cuando la cuestión se suscite en el propio acto procesal, se escucha a los restantes intervinientes. 2. Oídas las partes la autoridad dicta resolución resolviendo la solicitud de nulidad en el plazo de dos días.
-
-7 de diciembre de 2021
 
 ###### Artículo 65
 
@@ -355,7 +349,7 @@ Cuando el acusado se halle privado de libertad, la sentencia se le notifica en e
 
 1. Cuando se requiera la notificación de la sentencia por escrito, una vez declarado el juicio concluso o pronunciado el fallo, el tribunal le comunica al acusado en libertad o a su defensor y a las demás partes, el día en que deben concurrir a ese efecto.
 
-7 de diciembre de 2021 2. Al que no comparezca en la fecha fijada, se le notifica mediante la tablilla de avisos. 3. De acogerse el tribunal a las prórrogas establecidas en esta Ley para la redacción de la sentencia, comunica al acusado en libertad o a su defensor, y a las demás partes, la nueva fecha en la que deben concurrir. 4. Cuando el interesado lo solicite expresamente en el acto del juicio oral, puede notificársele la sentencia en la forma prevista en el Artículo 66, apartado 3, de lo cual se deja constancia en el acta.
+2. Al que no comparezca en la fecha fijada, se le notifica mediante la tablilla de avisos. 3. De acogerse el tribunal a las prórrogas establecidas en esta Ley para la redacción de la sentencia, comunica al acusado en libertad o a su defensor, y a las demás partes, la nueva fecha en la que deben concurrir. 4. Cuando el interesado lo solicite expresamente en el acto del juicio oral, puede notificársele la sentencia en la forma prevista en el Artículo 66, apartado 3, de lo cual se deja constancia en el acta.
 
 ###### Artículo 71
 
@@ -369,7 +363,7 @@ Cuando el acusado se halle privado de libertad, la sentencia se le notifica en e
 
 1. La diligencia de emplazamiento se hace por medio de cédula, que se entrega al interesado o, en su defecto, a un familiar u otra persona mayor de dieciocho años de edad que resida en el mismo domicilio. 2. En caso de no estar presentes ninguna de las personas señaladas, se procede del modo indicado en el artículo anterior. 3. La cédula de emplazamiento contiene los particulares expresados en los incisos a), b) y c) del apartado 1 del artículo anterior y, además:
 
-7 de diciembre de 2021 a) El plazo dentro del cual debe comparecer; b) el lugar donde ha de comparecer y la autoridad ante quien debe hacerlo; c) la prevención de que si no comparece asumirá los perjuicios a que haya lugar en derecho.
+a) El plazo dentro del cual debe comparecer; b) el lugar donde ha de comparecer y la autoridad ante quien debe hacerlo; c) la prevención de que si no comparece asumirá los perjuicios a que haya lugar en derecho.
 
 ###### Artículo 74
 
@@ -403,8 +397,6 @@ Las correcciones disciplinarias pueden imponerse a: a) Los magistrados, jueces, 
 
 Las correcciones disciplinarias se imponen por: a) Los tribunales superiores, a los integrantes de los órganos judiciales de jerarquía inferior; b) los tribunales, a los defensores y sus auxiliares, a los acusadores particulares o privados, a los secretarios, a los asistentes, auxiliares y demás personal de los tribunales respectivos, a los peritos, testigos y a las partes y sus representantes, o cualquier otra persona que asista a las audiencias u otros actos judiciales; c) sus superiores jerárquicos, a los fiscales y sus asistentes, instructores, policías, peritos que pertenecen a los cuerpos armados y militares que asisten a los juicios como custodios o para preservar el orden.
 
-7 de diciembre de 2021
-
 ###### Artículo 81
 
 De toda corrección disciplinaria impuesta a un defensor o sus auxiliares, o acusador particular o privado, una vez firme, se da cuenta al despacho profesional al que esté vinculado el infractor.
@@ -425,7 +417,7 @@ Las correcciones disciplinarias se imponen en las oportunidades siguientes: a) L
 
 1. Las correcciones disciplinarias que pueden imponerse son las siguientes: a) Advertencia; b) amonestación; c) multa que no exceda de cien cuotas; d) expulsión del local.
 
-7 de diciembre de 2021 2. Los que desobedezcan la orden a que se refiere el inciso d) del apartado anterior son arrestados y corregidos, con multa que no exceda de cien cuotas. 3. Pueden ser objeto de cualquiera de las correcciones disciplinarias previstas en el apartado 1, de este artículo, el acusado, tercero civilmente responsable, la víctima o el perjudicado, los acusadores particulares y privados, defensores y sus auxiliares, los representantes legales de las partes, peritos, testigos y las demás personas asistentes a las audiencias u otros actos judiciales. 4. A los magistrados, jueces, fiscales y sus asistentes, los instructores penales, policías, militares que asisten a los juicios como custodios o para preservar el orden, secretarios, asistentes, auxiliares y demás personal de los tribunales les son aplicables las correcciones disciplinarias previstas en los incisos a), b) y c) del apartado 1, de este artículo.
+2. Los que desobedezcan la orden a que se refiere el inciso d) del apartado anterior son arrestados y corregidos, con multa que no exceda de cien cuotas. 3. Pueden ser objeto de cualquiera de las correcciones disciplinarias previstas en el apartado 1, de este artículo, el acusado, tercero civilmente responsable, la víctima o el perjudicado, los acusadores particulares y privados, defensores y sus auxiliares, los representantes legales de las partes, peritos, testigos y las demás personas asistentes a las audiencias u otros actos judiciales. 4. A los magistrados, jueces, fiscales y sus asistentes, los instructores penales, policías, militares que asisten a los juicios como custodios o para preservar el orden, secretarios, asistentes, auxiliares y demás personal de los tribunales les son aplicables las correcciones disciplinarias previstas en los incisos a), b) y c) del apartado 1, de este artículo.
 
 ###### Artículo 86
 
@@ -451,7 +443,7 @@ La imposición de las consecuencias antes mencionadas no exime a la autoridad en
 
 1. Contra la resolución en la que el tribunal imponga una corrección disciplinaria, el interesado puede solicitar, en un plazo de tres días siguientes a su notificación, que se le escuche en justicia por el tribunal que la haya impuesto. 2. Solicitada la audiencia en justicia, el tribunal dispone su celebración dentro de los cinco días posteriores a la fecha de la presentación de la solicitud, y en ella participan el interesado y el fiscal. 3. El tribunal, mediante auto, confirma, atenúa o deja sin efecto la medida impuesta, sin ulterior recurso.
 
-7 de diciembre de 2021 4. Para el conocimiento de la inconformidad, el tribunal puede estar conformado por los mismos miembros que adoptaron la decisión o por otros del propio tribunal.
+4. Para el conocimiento de la inconformidad, el tribunal puede estar conformado por los mismos miembros que adoptaron la decisión o por otros del propio tribunal.
 
 ###### Artículo 92
 
@@ -501,7 +493,7 @@ Se exceptúan del artículo anterior aquellos acusados cuyo juzgamiento correspo
 
 1. El fiscal o el tribunal militar, según la fase en que se encuentre el proceso penal, cuando tenga conocimiento de un hecho punible comprendido en alguno de los casos previstos en el Artículo 96 de esta Ley, puede inhibirse de su conocimiento a favor de la fiscalía o del tribunal popular correspondiente.
 
-7 de diciembre de 2021 2. Si la Fiscalía o los tribunales populares reciben actuaciones donde se encuentre como imputado o acusado un militar o el hecho se haya cometido en zona militar y no conste la resolución del fiscal o del tribunal militar inhibiéndose a favor de la jurisdicción ordinaria, dicta auto remitiendo el asunto al órgano militar de justicia competente.
+2. Si la Fiscalía o los tribunales populares reciben actuaciones donde se encuentre como imputado o acusado un militar o el hecho se haya cometido en zona militar y no conste la resolución del fiscal o del tribunal militar inhibiéndose a favor de la jurisdicción ordinaria, dicta auto remitiendo el asunto al órgano militar de justicia competente.
 
 ###### Artículo 99
 
@@ -531,7 +523,7 @@ El Tribunal Provincial Popular es competente para conocer de los procesos penale
 
 Mientras no conste el lugar donde se haya cometido el delito, son competentes, por su orden, para conocer de la denuncia, atestado, expediente, juicio o causa, la Policía, el instructor penal, el fiscal o tribunal: a) Del territorio en que se hayan descubierto las primeras pruebas materiales del delito; b) del territorio en que el imputado haya sido detenido;
 
-7 de diciembre de 2021 c) de la residencia del imputado o acusado; d) el que primero hubiera tenido noticias del delito.
+c) de la residencia del imputado o acusado; d) el que primero hubiera tenido noticias del delito.
 
 ###### Artículo 106
 
@@ -553,7 +545,7 @@ Cuestiones de competencia
 
 Las cuestiones de competencia que surjan por razón de territorio las resuelve:
 
-7 de diciembre de 2021 a) La sala respectiva de lo penal del Tribunal Provincial Popular cuando sea entre tribunales municipales populares de la misma provincia comprendidos dentro de la demarcación que le ha sido atribuida; b) el Consejo de Gobierno del Tribunal Provincial Popular, cuando sea entre tribunales municipales populares de la misma provincia, comprendidos dentro de la demarcación atribuida a diferentes salas del propio Tribunal Provincial Popular; c) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre tribunales municipales populares radicados en distintas provincias; d) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre salas de lo penal del mismo Tribunal Provincial Popular; e) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre salas de lo penal de dos o más tribunales provinciales populares; f) la Sala de Delitos contra la Seguridad del Estado del Tribunal Supremo Popular, cuando sea entre salas de delitos contra la seguridad del Estado de dos o más tribunales provinciales populares.
+a) La sala respectiva de lo penal del Tribunal Provincial Popular cuando sea entre tribunales municipales populares de la misma provincia comprendidos dentro de la demarcación que le ha sido atribuida; b) el Consejo de Gobierno del Tribunal Provincial Popular, cuando sea entre tribunales municipales populares de la misma provincia, comprendidos dentro de la demarcación atribuida a diferentes salas del propio Tribunal Provincial Popular; c) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre tribunales municipales populares radicados en distintas provincias; d) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre salas de lo penal del mismo Tribunal Provincial Popular; e) la Sala de lo Penal del Tribunal Supremo Popular, cuando sea entre salas de lo penal de dos o más tribunales provinciales populares; f) la Sala de Delitos contra la Seguridad del Estado del Tribunal Supremo Popular, cuando sea entre salas de delitos contra la seguridad del Estado de dos o más tribunales provinciales populares.
 
 ###### Artículo 110
 
@@ -574,8 +566,6 @@ Las cuestiones de competencia que surjan entre los tribunales populares y los mi
 ###### Artículo 114
 
 1. El tribunal que se considere competente debe promover la cuestión de competencia, reclamando la causa del que esté conociendo de ella, a cuyo efecto dicta el auto correspondiente. 2. Si el tribunal requerido accede a la solicitud, remite las actuaciones que cursen ante él al requirente; en caso contrario, se lo participa mediante auto. 3. El que insista en la cuestión de competencia le comunica al otro su resolución de que la cuestión la decida el superior común; en este caso, ambos dictan auto en que así lo disponen y lo elevan con los testimonios de los particulares pertinentes. 4. La sala correspondiente resuelve en un plazo que no exceda de cinco días; contra esta resolución no procede recurso alguno.
-
-7 de diciembre de 2021
 
 ###### Artículo 115
 
@@ -601,7 +591,7 @@ La designación del ponente se realiza cuando: a) Se inicie alguna cuestión de 
 
 1. Son atribuciones del magistrado o juez ponente: a) Realizar el control judicial de la medida cautelar de prisión provisional en el trámite en que se encuentre; b) examinar las actuaciones, a fin de comprobar el cumplimiento de las exigencias establecidas en esta Ley y decidir o proponer sobre su devolución, radicación y tramitación, según proceda; c) informar al resto de los miembros del tribunal de las solicitudes de las partes o decidir estas, según proceda; y redactar las resoluciones que se adopten hasta la terminación y archivo de la causa; d) proponer, en el trámite del Artículo 465 de esta Ley, las pruebas que deban ser admitidas a solicitud de las partes y otras que considere necesarias para el mejor esclarecimiento de los hechos; e) advertir a quien presida de las contradicciones que se produzcan entre las declaraciones de los testigos o los informes de peritos en el juicio oral con las que se hayan ofrecido en las actuaciones, a fin de que adopte las decisiones a que hace referencia el Artículo 510, apartados 2 y 3, de esta Ley; f) alertar al presidente en el acto de juicio oral cuando en el asunto se requiera de la aplicación de lo previsto en el Artículo 536 de esta Ley; g) controlar y garantizar que los acusados sujetos a la medida cautelar de prisión provisional solo permanezcan en esa situación mientras subsistan los motivos que dieron lugar a su imposición;
 
-7 de diciembre de 2021 h) garantizar el cumplimiento de los plazos y términos judiciales, y de las disposiciones adoptadas por el tribunal, sala o sección hasta el archivo de las actuaciones; i) informar y realizar propuestas o decidir, según el caso, sobre la violación de principios, derechos y garantías que pueden dar lugar a la nulidad de las actuaciones; j) informar de las presuntas infracciones de la ley advertidas en los asuntos a su cargo, no comprendidas en el objeto de enjuiciamiento, para que se proceda en la forma que establecen la “Ley de los Tribunales de Justicia” y su reglamento; k) evaluar los fundamentos y procedencia de los recursos, examinar las actuaciones, señalar las faltas cometidas que ameriten correcciones disciplinarias y proponer la decisión a adoptar. 2. El magistrado o juez ponente, al que corresponda ejercer en la fase intermedia, tiene como atribuciones específicas las previstas en los incisos a) y b) del apartado anterior, y al que se desempeñe en la fase de juicio oral, las contempladas en los incisos d), e) y f); las restantes, son comunes a ambos.
+h) garantizar el cumplimiento de los plazos y términos judiciales, y de las disposiciones adoptadas por el tribunal, sala o sección hasta el archivo de las actuaciones; i) informar y realizar propuestas o decidir, según el caso, sobre la violación de principios, derechos y garantías que pueden dar lugar a la nulidad de las actuaciones; j) informar de las presuntas infracciones de la ley advertidas en los asuntos a su cargo, no comprendidas en el objeto de enjuiciamiento, para que se proceda en la forma que establecen la “Ley de los Tribunales de Justicia” y su reglamento; k) evaluar los fundamentos y procedencia de los recursos, examinar las actuaciones, señalar las faltas cometidas que ameriten correcciones disciplinarias y proponer la decisión a adoptar. 2. El magistrado o juez ponente, al que corresponda ejercer en la fase intermedia, tiene como atribuciones específicas las previstas en los incisos a) y b) del apartado anterior, y al que se desempeñe en la fase de juicio oral, las contempladas en los incisos d), e) y f); las restantes, son comunes a ambos.
 
 ## TÍTULO III
 
@@ -619,13 +609,11 @@ El fiscal, como velador de la legalidad, garantiza que: a) Se realice una invest
 
 1. Durante la investigación de los hechos presuntamente delictivos, la tramitación de la fase preparatoria o en el proceso de establecimiento de medidas de seguridad terapéuticas, el fiscal tiene las facultades que esta Ley confiere a la Policía y al instructor penal y, además, puede: a) Disponer o realizar por sí mismo acciones y diligencias indispensables para la comprobación del delito, la determinación de los responsables y demás circunstancias esenciales; b) reclamar, de los órganos que realizan la investigación, la remisión o entrega de las actuaciones sobre denuncias y hechos delictivos, los procesos para el establecimiento de medidas de seguridad terapéuticas y los expedientes investigativos o de fase preparatoria que se encuentren en tramitación, para examinarlos o disponer la instrucción por la Fiscalía, en los casos que proceda; c) comprobar, periódicamente, el cumplimiento de los derechos y garantías procesales, formalidades, plazos y términos legales en los distintos tipos de procedimientos, y anular las diligencias y acciones de instrucción que no cumplan estos requisitos;
 
-7 de diciembre de 2021 d) revocar las resoluciones ilegales o infundadas dictadas por el fiscal inferior, el instructor penal y la Policía actuantes, adoptar las que correspondan en su lugar y emitir otras resoluciones; e) impartir indicaciones al fiscal inferior, cuando proceda, al instructor penal o a la Policía, respecto a la realización de acciones de instrucción, diligencias investigativas y cualquier otra que tenga por finalidad realizar una investigación multilateral y objetiva, garantizar el cumplimiento de esta Ley o el esclarecimiento de los hechos; f) imponer, modificar o revocar medidas cautelares a personas naturales y jurídicas, de conformidad con lo dispuesto en la presente Ley; g) autorizar o denegar el uso de las técnicas especiales de investigación; h) cumplir las funciones que le correspondan en la fase preparatoria, respecto a los expedientes investigativos; i) autorizar que se tomen al imputado muestras corporales o de fluidos y otras de carácter médico científico, cuando este se niegue; j) aprobar el registro corporal cuando no exista consentimiento de la persona; k) aprobar la entrada y registro domiciliario cuando no exista consentimiento del morador, el acceso a la correspondencia y demás formas de comunicación; l) acceder a las instalaciones y dependencias de los órganos del Estado, a las direcciones subordinadas a los órganos locales del Poder Popular y a las demás entidades económicas y sociales; en el caso de las sujetas a un régimen especial, deben cumplirse previamente los requisitos y formalidades establecidos; m) solicitar para su examen, por razones justificadas, las actuaciones de cualquier proceso que se haya tramitado por los tribunales o personarse en la sede de estos para examinar las correspondientes a los que se encuentren en tramitación; n) conceder o denegar prórrogas durante la tramitación del proceso penal; ñ) suspender los términos y plazos en la fase investigativa; o) imponer, aprobar o denegar la multa penal administrativa, o revocarla en los casos expresamente establecidos en esta Ley; p) aplicar los criterios de oportunidad establecidos en esta Ley; q) decidir sobre la resolución de archivo de la denuncia adoptada por la instrucción penal; r) ejercitar la acción penal ante los tribunales, en los delitos de persecución pública, con las excepciones previstas por esta Ley; s) resolver los recursos que se establezcan ante él, según lo dispuesto en esta Ley; t) las demás que le confieren esta Ley y la Ley de la Fiscalía General de la República. 2. El fiscal ejercita la acción penal cuando: a) La víctima o el perjudicado a quien la ley exige la denuncia para iniciar el proceso, no la formule o desista, y con ello se afecte el interés social o estatal, se trate de una persona especialmente protegida por la ley por su situación de vulnerabilidad; b) la víctima o el perjudicado se halle incapacitado para ejercer su derecho; c) se trate de una persona menor de edad que carezca de representante legal o, aun teniéndolo, existan intereses contrapuestos entre ellos.
+d) revocar las resoluciones ilegales o infundadas dictadas por el fiscal inferior, el instructor penal y la Policía actuantes, adoptar las que correspondan en su lugar y emitir otras resoluciones; e) impartir indicaciones al fiscal inferior, cuando proceda, al instructor penal o a la Policía, respecto a la realización de acciones de instrucción, diligencias investigativas y cualquier otra que tenga por finalidad realizar una investigación multilateral y objetiva, garantizar el cumplimiento de esta Ley o el esclarecimiento de los hechos; f) imponer, modificar o revocar medidas cautelares a personas naturales y jurídicas, de conformidad con lo dispuesto en la presente Ley; g) autorizar o denegar el uso de las técnicas especiales de investigación; h) cumplir las funciones que le correspondan en la fase preparatoria, respecto a los expedientes investigativos; i) autorizar que se tomen al imputado muestras corporales o de fluidos y otras de carácter médico científico, cuando este se niegue; j) aprobar el registro corporal cuando no exista consentimiento de la persona; k) aprobar la entrada y registro domiciliario cuando no exista consentimiento del morador, el acceso a la correspondencia y demás formas de comunicación; l) acceder a las instalaciones y dependencias de los órganos del Estado, a las direcciones subordinadas a los órganos locales del Poder Popular y a las demás entidades económicas y sociales; en el caso de las sujetas a un régimen especial, deben cumplirse previamente los requisitos y formalidades establecidos; m) solicitar para su examen, por razones justificadas, las actuaciones de cualquier proceso que se haya tramitado por los tribunales o personarse en la sede de estos para examinar las correspondientes a los que se encuentren en tramitación; n) conceder o denegar prórrogas durante la tramitación del proceso penal; ñ) suspender los términos y plazos en la fase investigativa; o) imponer, aprobar o denegar la multa penal administrativa, o revocarla en los casos expresamente establecidos en esta Ley; p) aplicar los criterios de oportunidad establecidos en esta Ley; q) decidir sobre la resolución de archivo de la denuncia adoptada por la instrucción penal; r) ejercitar la acción penal ante los tribunales, en los delitos de persecución pública, con las excepciones previstas por esta Ley; s) resolver los recursos que se establezcan ante él, según lo dispuesto en esta Ley; t) las demás que le confieren esta Ley y la Ley de la Fiscalía General de la República. 2. El fiscal ejercita la acción penal cuando: a) La víctima o el perjudicado a quien la ley exige la denuncia para iniciar el proceso, no la formule o desista, y con ello se afecte el interés social o estatal, se trate de una persona especialmente protegida por la ley por su situación de vulnerabilidad; b) la víctima o el perjudicado se halle incapacitado para ejercer su derecho; c) se trate de una persona menor de edad que carezca de representante legal o, aun teniéndolo, existan intereses contrapuestos entre ellos.
 
 ###### Artículo 123
 
 Al comparecer en el acto del juicio oral, el fiscal puede ser asistido por uno o más fiscales.
-
-7 de diciembre de 2021
 
 ## TÍTULO IV
 
@@ -647,7 +635,7 @@ LA POLICÍA
 
 La Policía, a los fines de la investigación de los hechos presuntamente delictivos de los que tenga conocimiento y de los procesos para la imposición de medidas terapéuticas, tiene las facultades siguientes: a) Recibir, comprobar y tramitar las denuncias de los presuntos hechos delictivos, de acuerdo con los requisitos y formalidades que esta Ley establece; b) verificar la ocurrencia del hecho e informar de inmediato a la autoridad competente; c) preservar el lugar del hecho, a fin de conservar los vestigios o rastros del delito y que el estado de cosas no se modifique, e identificar a los posibles testigos; d) realizar las actuaciones y diligencias indispensables para obtener elementos de prueba y determinar los presuntos autores; e) identificar a testigos, víctimas o perjudicados, tercero civilmente responsable u otras personas vinculadas a la investigación, citarlos, entrevistarlos y recibirles declaración; f) identificar al imputado, citarlo, conducirlo, detenerlo, entrevistarlo, informarle de modo claro y comprensible sobre el proceso, instruirlo de cargos y recibirle declaración, en los casos y forma que establece la presente Ley; g) practicar el registro de personas, equipajes, pertenencias y vehículos; realizar las inspecciones necesarias a la investigación, con las formalidades que prescribe esta Ley y solicitar la aprobación a la autoridad competente para practicar el registro de persona, cuando esta se niegue; h) disponer y realizar registros domiciliarios o de lugares públicos, con los requisitos y formalidades que establece esta Ley y ocupar los efectos e instrumentos del delito, los bienes de uso, tenencia o comercio ilícitos y los destinados a garantizar la confiscación o asegurar el cumplimiento de la responsabilidad civil, en los casos en que proceda; i) solicitar a la autoridad competente la aprobación para el acceso a la correspondencia y demás formas de comunicación, excepto en los casos previstos en esta Ley; j) solicitar a la autoridad competente la aprobación para la toma de muestras corporales y otras de carácter médico científico, cuando las personas se nieguen; k) emitir requerimientos relacionados con los intereses de la investigación a cualquier persona natural o jurídica; l) realizar advertencias oficiales; m) imponer las medidas cautelares que le correspondan de las previstas en esta Ley o proponer al fiscal la imposición de la prisión provisional y de cualquier otra de las que le competan que requiera de la autorización de este;
 
-7 de diciembre de 2021 n) aplicar la multa administrativa en los delitos sancionables hasta un año de privación de libertad y proponer al fiscal su aplicación en los delitos con sanciones desde uno hasta tres años de privación de libertad; ñ) proponer al fiscal la aplicación de los criterios de oportunidad previstos en el Artículo 17 de la presente Ley; o) citar al imputado o a su defensor, según el caso, para la práctica de las diligencias a realizar para la comprobación del delito; p) solicitar peritajes; q) las demás que le otorga esta Ley.
+n) aplicar la multa administrativa en los delitos sancionables hasta un año de privación de libertad y proponer al fiscal su aplicación en los delitos con sanciones desde uno hasta tres años de privación de libertad; ñ) proponer al fiscal la aplicación de los criterios de oportunidad previstos en el Artículo 17 de la presente Ley; o) citar al imputado o a su defensor, según el caso, para la práctica de las diligencias a realizar para la comprobación del delito; p) solicitar peritajes; q) las demás que le otorga esta Ley.
 
 ### CAPÍTULO II
 
@@ -673,13 +661,11 @@ EL IMPUTADO Y EL ACUSADO
 
 1. Se considera imputado a toda persona natural o jurídica a la que se le atribuya, mediante instructiva de cargos, por las autoridades con facultades de persecución penal, su presunta intervención en un hecho delictivo, momento a partir del cual, se inicia el proceso en su contra, adquiere la condición de parte y tiene derecho a nombrar defensor.
 
-7 de diciembre de 2021 2. La instructiva de cargos consiste en la información a la persona natural o jurídica, de modo claro y comprensible, sobre los hechos que se le imputan, por quién, los cargos que se le formulan, los elementos que permiten sostener su presunta intervención y los derechos que le asisten en correspondencia con el Artículo 130 de esta Ley. 3. Cuando la persona se encuentre detenida se instruye de cargos dentro de las veinticuatro horas posteriores a la detención; si estuviera en libertad, se hace dentro de los cinco días posteriores a la denuncia. 4. El imputado adquiere la condición de acusado a partir del momento en que el tribunal decide la apertura a juicio oral.
+2. La instructiva de cargos consiste en la información a la persona natural o jurídica, de modo claro y comprensible, sobre los hechos que se le imputan, por quién, los cargos que se le formulan, los elementos que permiten sostener su presunta intervención y los derechos que le asisten en correspondencia con el Artículo 130 de esta Ley. 3. Cuando la persona se encuentre detenida se instruye de cargos dentro de las veinticuatro horas posteriores a la detención; si estuviera en libertad, se hace dentro de los cinco días posteriores a la denuncia. 4. El imputado adquiere la condición de acusado a partir del momento en que el tribunal decide la apertura a juicio oral.
 
 ###### Artículo 130
 
 1. El imputado o acusado, según corresponda, tiene derecho a: a) Recibir durante todo el proceso un trato humano y digno; b) comunicarse con inmediatez y recibir visitas de sus familiares o personas allegadas, en caso de permanecer detenido; si es extranjero, disponer del derecho a la atención consular; c) ser representado por uno o más defensores de su elección; por uno de oficio si está detenido, sujeto a medida cautelar de prisión provisional o preso por otra causa, cuando lo reclame y no designe ninguno; si el proceso se encuentra en fase judicial o desee defenderse por sí mismo, siempre que esté inscrito en el Registro General de Juristas, sin inhabilitaciones; d) comunicarse privadamente con su defensor en cualquier etapa del proceso cuantas veces lo solicite; e) no declarar contra sí mismo, su cónyuge, pareja de hecho y parientes hasta el cuarto grado de consanguinidad o segundo de afinidad; abstenerse de declarar o hacerlo cuantas veces considere que sea conveniente a sus intereses; f) ser asistido por un traductor o intérprete cuando no hable o entienda el idioma español, sea sordomudo o cuando la persona en situación de discapacidad lo requiera; g) aportar los medios de prueba pertinentes y solicitar la exclusión de aquellos que hayan sido obtenidos violando lo establecido; h) acceder a las actuaciones asistido de su defensor o por sí mismo, a partir de que la autoridad facultada lo instruya de cargos; salvo que se haya dispuesto resolución en contrario, por razones de seguridad nacional; i) participar en las acciones y diligencias que prevé esta Ley; j) recurrir las resoluciones que considere lesivas de sus derechos, en las diferentes etapas del proceso. 2. Si el imputado o acusado es menor de dieciocho años de edad, además de los derechos previstos en el apartado anterior, tiene los siguientes: a) Ser representado por uno o más defensores de su elección o por uno de oficio, según el caso, desde el momento en que resulte detenido o instruido de cargos cuando se encuentre en libertad; b) contar, en las diligencias de investigación en las que participe, con la presencia de su defensor, del fiscal y, si así lo considera, de uno o de ambos padres, o de su representante legal; c) asistir al juicio oral acompañado de sus padres o de su representante legal; d) solicitar que el juicio se celebre a puertas cerradas.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO II
 
@@ -700,8 +686,6 @@ EL DEFENSOR
 ###### Artículo 134
 
 1. El abogado designado o nombrado de oficio como defensor, debidamente acreditado, puede solicitar a los órganos, organismos, organizaciones y otras entidades, incluso las de carácter económico de cualquier clase, la emisión de informes o el acceso a documentos relacionados con el interés que representa, solicitud que se responde en el plazo de diez días. 2. En caso de negativa, esta debe ser fundamentada y el defensor puede solicitar el auxilio de la autoridad actuante, en correspondencia con el estado en que se encuentre el proceso.
-
-7 de diciembre de 2021
 
 ###### Artículo 135
 
@@ -735,7 +719,7 @@ A los efectos previstos en el artículo anterior, se considera víctima o perjud
 
 La víctima o el perjudicado, en el momento de prestar declaración, tiene que ser informada de los derechos siguientes: a) Recibir, durante todo el proceso, respeto a su dignidad y protección a su intimidad; b) conocer de los hechos que conforman las circunstancias del delito y ser informado, desde el primer contacto con las autoridades y en los plazos establecidos en esta Ley, de cuanto resulte pertinente para la protección de sus intereses; c) aportar pruebas a las autoridades competentes para el esclarecimiento de los hechos;
 
-7 de diciembre de 2021 d) ser resarcido, en los plazos de esta Ley, por los daños morales y materiales que se le hayan causado e indemnizado por los perjuicios ocasionados, por parte del responsable penalmente del delito o de los terceros llamados a responder, con los cuales podrá establecer acuerdos reparatorios o renunciar a estos derechos; e) recibir en calidad de depósito los bienes o valores de su propiedad o posesión legal que hayan sido ocupados por las autoridades con el propósito de ser utilizados como pruebas en el proceso; f) ser escuchado por la autoridad correspondiente antes de archivar las actuaciones o adoptar otra decisión que ponga fin al proceso o lo suspenda condicionalmente; g) constituirse como parte; h) ejercer la acción penal como acusador particular, cuando el tribunal no acepte el sobreseimiento definitivo, el fiscal retire la acusación o él esté en desacuerdo con la aplicación de los criterios de oportunidad; i) presenciar el desarrollo del juicio oral después de que preste su declaración, o desde el inicio si fuera parte; j) solicitar a la autoridad declarar en privado, con la presencia de los representantes de las partes, y que su declaración sea examinada y filmada por personal calificado que garantice la mayor indemnidad posible, a fin de que se utilice la filmación en el juicio oral, sin necesidad de su presencia física, si el hecho evidencia violencia de género o familiar y la víctima se encuentra en situación de vulnerabilidad; k) ser informado de los resultados del proceso e impugnar las decisiones de la autoridad actuante en la fase investigativa mediante los recursos que la ley autoriza; l) interesar protección cautelar en cualquier estado del proceso.
+d) ser resarcido, en los plazos de esta Ley, por los daños morales y materiales que se le hayan causado e indemnizado por los perjuicios ocasionados, por parte del responsable penalmente del delito o de los terceros llamados a responder, con los cuales podrá establecer acuerdos reparatorios o renunciar a estos derechos; e) recibir en calidad de depósito los bienes o valores de su propiedad o posesión legal que hayan sido ocupados por las autoridades con el propósito de ser utilizados como pruebas en el proceso; f) ser escuchado por la autoridad correspondiente antes de archivar las actuaciones o adoptar otra decisión que ponga fin al proceso o lo suspenda condicionalmente; g) constituirse como parte; h) ejercer la acción penal como acusador particular, cuando el tribunal no acepte el sobreseimiento definitivo, el fiscal retire la acusación o él esté en desacuerdo con la aplicación de los criterios de oportunidad; i) presenciar el desarrollo del juicio oral después de que preste su declaración, o desde el inicio si fuera parte; j) solicitar a la autoridad declarar en privado, con la presencia de los representantes de las partes, y que su declaración sea examinada y filmada por personal calificado que garantice la mayor indemnidad posible, a fin de que se utilice la filmación en el juicio oral, sin necesidad de su presencia física, si el hecho evidencia violencia de género o familiar y la víctima se encuentra en situación de vulnerabilidad; k) ser informado de los resultados del proceso e impugnar las decisiones de la autoridad actuante en la fase investigativa mediante los recursos que la ley autoriza; l) interesar protección cautelar en cualquier estado del proceso.
 
 ###### Artículo 142
 
@@ -748,8 +732,6 @@ TERCERO CIVILMENTE RESPONSABLE
 ###### Artículo 143
 
 La persona natural o jurídica a la que, sin haber intervenido en el delito, le corresponda satisfacer la responsabilidad civil, es considerada como tercero civilmente responsable mediante resolución fundada de la autoridad actuante.
-
-7 de diciembre de 2021
 
 ###### Artículo 144
 
@@ -799,7 +781,7 @@ LA DENUNCIA
 
 1. El denunciante no incurre en otra responsabilidad que la correspondiente a los delitos que hubiera cometido por medio de la denuncia o en ocasión de esta, salvo cuando se trate de un participante en los hechos que se denuncian. 2. El que, por razón de su cargo, profesión u oficio, tenga noticias de la comisión de un delito perseguible de oficio, está obligado a denunciarlo inmediatamente ante la Policía, el instructor penal, fiscal, tribunal o, en su defecto, en la unidad o entidad de las Fuerzas
 
-7 de diciembre de 2021 Armadas Revolucionarias o del Ministerio del Interior más próxima al sitio donde ejerza su cargo, o ante el capitán de la nave o comandante de aeronave cubanas, en su caso. 3. Si alguna de las personas señaladas en el apartado anterior incumple esta obligación, la autoridad que conozca de la omisión lo pone en conocimiento de su superior jerárquico a los efectos que procedan en el orden administrativo o laboral, sin perjuicio de la responsabilidad penal en que pueda incurrir. 4. Similar responsabilidad se exige a quienes tienen a su cargo a personas con discapacidad que, por sí mismas, no puedan realizar la denuncia.
+Armadas Revolucionarias o del Ministerio del Interior más próxima al sitio donde ejerza su cargo, o ante el capitán de la nave o comandante de aeronave cubanas, en su caso. 3. Si alguna de las personas señaladas en el apartado anterior incumple esta obligación, la autoridad que conozca de la omisión lo pone en conocimiento de su superior jerárquico a los efectos que procedan en el orden administrativo o laboral, sin perjuicio de la responsabilidad penal en que pueda incurrir. 4. Similar responsabilidad se exige a quienes tienen a su cargo a personas con discapacidad que, por sí mismas, no puedan realizar la denuncia.
 
 ###### Artículo 152
 
@@ -825,7 +807,7 @@ Actuación de la Policía
 
 1. La Policía, al tener conocimiento de un hecho con caracteres de delito, practica inmediatamente las diligencias indispensables y puede detener al presunto interviniente.
 
-7 de diciembre de 2021 2. Se consideran diligencias indispensables, a los efectos de lo dispuesto en el apartado anterior, la identificación de los presuntos imputados, la ocupación de los objetos e instrumentos del delito, la inspección del lugar del hecho o la reconstrucción de este, la declaración de los imputados, previa instructiva de cargos, de la víctima o el perjudicado y de los testigos, y cualquier otra acción o diligencia prevista en esta Ley, para la comprobación del delito y la determinación de los intervinientes. 3. Si se trata de un hecho que evidencia violencia de género o familiar, la Policía adopta de inmediato las medidas requeridas para proteger a la víctima y toma su declaración en condiciones que garanticen su seguridad e intimidad, para evitar su revictimización.
+2. Se consideran diligencias indispensables, a los efectos de lo dispuesto en el apartado anterior, la identificación de los presuntos imputados, la ocupación de los objetos e instrumentos del delito, la inspección del lugar del hecho o la reconstrucción de este, la declaración de los imputados, previa instructiva de cargos, de la víctima o el perjudicado y de los testigos, y cualquier otra acción o diligencia prevista en esta Ley, para la comprobación del delito y la determinación de los intervinientes. 3. Si se trata de un hecho que evidencia violencia de género o familiar, la Policía adopta de inmediato las medidas requeridas para proteger a la víctima y toma su declaración en condiciones que garanticen su seguridad e intimidad, para evitar su revictimización.
 
 ###### Artículo 156
 
@@ -847,7 +829,7 @@ Cuando la denuncia se formule ante el instructor penal o este reciba las primera
 
 El instructor penal dicta resolución fundada de no haber lugar a proceder y dispone el archivo de la denuncia si: a) El hecho no es constitutivo de delito; b) los hechos denunciados resultan manifiestamente falsos; c) la acción penal ha prescrito; d) se ha decretado amnistía en relación con el hecho cometido; e) el imputado ha fallecido y no resulta necesario determinar si existe responsabilidad penal atribuible a otras personas; f) se ha dictado sentencia firme o auto de sobreseimiento definitivo en un proceso por el mismo hecho, con las mismas personas; g) falta la denuncia de la persona legitimada para formularla, en los casos en que, de acuerdo con la ley, constituya un requisito para proceder, o esta haya desistido y el fiscal no considere necesaria su intervención para garantizar la defensa del interés
 
-7 de diciembre de 2021 social de la víctima o el perjudicado, o de una persona especialmente protegida por la ley por su situación de vulnerabilidad; h) el imputado no es responsable del hecho delictivo; i) falta la autorización para proceder, en los casos de personas sujetas a fuero especial; j) se trata de un hecho para el cual es procedente exigir la responsabilidad material.
+social de la víctima o el perjudicado, o de una persona especialmente protegida por la ley por su situación de vulnerabilidad; h) el imputado no es responsable del hecho delictivo; i) falta la autorización para proceder, en los casos de personas sujetas a fuero especial; j) se trata de un hecho para el cual es procedente exigir la responsabilidad material.
 
 ###### Artículo 160
 
@@ -877,7 +859,7 @@ EL EXPEDIENTE INVESTIGATIVO
 
 1. El expediente investigativo puede mantenerse en curso por un plazo no superior a un año, prorrogable por el fiscal hasta seis meses. 2. El expediente investigativo puede ser archivado provisionalmente por la autoridad actuante, cuando, practicadas las acciones y diligencias investigativas o de instrucción
 
-7 de diciembre de 2021 requeridas, no hayan podido ser determinados o habidos los presuntos responsables; en estos casos, la resolución de archivo provisional se pone en conocimiento del fiscal y se le comunica al denunciante, si lo hubiera. 3. El fiscal y los jefes de los órganos de instrucción penal y de la Policía pueden disponer la puesta en curso de los expedientes investigativos archivados cuando lo consideren procedente. 4. Todas las acciones y diligencias practicadas durante la tramitación del expediente investigativo son válidas para sustanciar el atestado o expediente de fase preparatoria, en su caso y presentar las actuaciones al tribunal competente.
+requeridas, no hayan podido ser determinados o habidos los presuntos responsables; en estos casos, la resolución de archivo provisional se pone en conocimiento del fiscal y se le comunica al denunciante, si lo hubiera. 3. El fiscal y los jefes de los órganos de instrucción penal y de la Policía pueden disponer la puesta en curso de los expedientes investigativos archivados cuando lo consideren procedente. 4. Todas las acciones y diligencias practicadas durante la tramitación del expediente investigativo son válidas para sustanciar el atestado o expediente de fase preparatoria, en su caso y presentar las actuaciones al tribunal competente.
 
 ## TÍTULO III
 
@@ -907,7 +889,7 @@ Se inicia expediente de fase preparatoria en virtud de: a) Denuncia; b) expedien
 
 1. Los instructores penales inician expediente de fase preparatoria mediante auto, que se comunica de inmediato al fiscal, con exposición sucinta de los hechos, sus circunstancias, presuntos responsables y la calificación provisional de los hechos; los expedientes de fase preparatoria se numeran consecutivamente por año.
 
-7 de diciembre de 2021 2. Los instructores penales, durante la sustanciación de la fase preparatoria, cumplen oportunamente las medidas e indicaciones que disponga el fiscal, de acuerdo con lo establecido en esta Ley.
+2. Los instructores penales, durante la sustanciación de la fase preparatoria, cumplen oportunamente las medidas e indicaciones que disponga el fiscal, de acuerdo con lo establecido en esta Ley.
 
 ###### Artículo 170
 
@@ -929,7 +911,7 @@ No procede el archivo de la denuncia cuando se trate de eximentes de la responsa
 
 1. El instructor penal, cuando considere agotada la instrucción del expediente de fase preparatoria, la da por terminada mediante providencia, aun cuando emita informe conclusivo.
 
-7 de diciembre de 2021 2. Antes de dictar la providencia de cierre a que se refiere el apartado anterior, el instructor penal comunica al fiscal que estima agotada la instrucción a los efectos de que este, si lo entiende necesario, dentro de los tres días siguientes si hay detenido, y de los cinco en el resto, examine el expediente y se pronuncie sobre ello.
+2. Antes de dictar la providencia de cierre a que se refiere el apartado anterior, el instructor penal comunica al fiscal que estima agotada la instrucción a los efectos de que este, si lo entiende necesario, dentro de los tres días siguientes si hay detenido, y de los cinco en el resto, examine el expediente y se pronuncie sobre ello.
 
 ###### Artículo 175
 
@@ -967,7 +949,7 @@ Constituyen piezas de convicción los objetos o instrumentos utilizados en la co
 
 1. La Policía, el instructor penal y el fiscal son los encargados de aportar los medios de pruebas y reunir los elementos necesarios para comprobar el delito, los cuales también pueden ser aportados por el imputado, el tercero civilmente responsable, la víctima o el perjudicado y sus representantes legales, o por cualquier persona natural o jurídica.
 
-7 de diciembre de 2021 2. Los elementos de prueba acumulados deben ser verificados en forma multilateral y objetiva.
+2. Los elementos de prueba acumulados deben ser verificados en forma multilateral y objetiva.
 
 ###### Artículo 182
 
@@ -1001,8 +983,6 @@ La denegación de un medio o elemento probatorio durante la fase preparatoria no
 
 1. Las pruebas que no admitan dilación o que, por su índole, no sean susceptibles de ulterior reproducción, se practican con la asistencia del fiscal y de un defensor, en cuyo caso, siempre que sea posible, se hará saber al imputado para que pueda nombrarlo y que concurra a ella. 2. Cuando el imputado no designe defensor, se desconozca la identidad de los presuntos responsables o estos no hayan sido habidos, se designa un defensor de oficio para que asista a la práctica de las pruebas a las que se refiere el apartado anterior. 3. El plazo del imputado para nombrar defensor es el del día hábil siguiente a la notificación.
 
-7 de diciembre de 2021
-
 ###### Artículo 190
 
 1. En los casos que regula esta Ley, si el imputado o acusado, el tercero civilmente responsable, la víctima o el perjudicado, o el testigo no prestan su consentimiento para ejecutar acciones investigativas que afecten los derechos y garantías que recaigan sobre la integridad física del individuo, estas se realizan con la autorización previa del fiscal, mediante resolución motivada y con sujeción a los presupuestos siguientes: a) Que no existan otras acciones menos gravosas para los derechos fundamentales de quien sea objeto de la acción o diligencia; b) que la afectación de los derechos no sea superior al beneficio que resulte de su adopción, para el interés público o de terceros. 2. Si, una vez autorizada por el fiscal la obtención de la prueba, la persona mantiene su negativa, los agentes actuantes pueden obtenerla de forma que garantice su autenticidad y no implique engaño para la persona ni riesgo para su salud; en estos casos, es obligatoria la presencia de un defensor.
@@ -1035,7 +1015,7 @@ INSPECCIÓN DEL LUGAR DE LOS HECHOS
 
 1. Cuando la autoridad actuante tenga conocimiento de la ocurrencia de un hecho presuntamente delictivo, dispone la preservación del lugar y procede a su inspección con la participación de peritos, en caso de considerarlo necesario, para fijar, recoger y conservar los vestigios y pruebas materiales que puedan tener relación con la existencia y naturaleza del hecho; a este fin, se consigna en acta la descripción del lugar en que se hayan descubierto los elementos de prueba y su ubicación, el sitio y estado de los objetos que en él se encuentren, los accidentes del terreno o la situación de las habitaciones y todos los demás detalles que puedan servir para el esclarecimiento del hecho.
 
-7 de diciembre de 2021 2. Salvo que se trate de prestar auxilio o evitar consecuencias materiales irreparables, ninguna persona puede entrar, permanecer ni realizar manipulación o acto de clase alguna que pueda variar las circunstancias del lugar o de los objetos que se hallen en él, hasta tanto acudan las autoridades competentes y los peritos culminen su labor de obtención de las huellas, indicios y vestigios provocados por el suceso. 3. Las personas a cuyo cargo se encuentren los locales en que funcionen entidades estatales cuidan bajo su responsabilidad que esta disposición se observe estrictamente y adoptan, a dicho efecto, las medidas adecuadas.
+2. Salvo que se trate de prestar auxilio o evitar consecuencias materiales irreparables, ninguna persona puede entrar, permanecer ni realizar manipulación o acto de clase alguna que pueda variar las circunstancias del lugar o de los objetos que se hallen en él, hasta tanto acudan las autoridades competentes y los peritos culminen su labor de obtención de las huellas, indicios y vestigios provocados por el suceso. 3. Las personas a cuyo cargo se encuentren los locales en que funcionen entidades estatales cuidan bajo su responsabilidad que esta disposición se observe estrictamente y adoptan, a dicho efecto, las medidas adecuadas.
 
 ###### Artículo 197
 
@@ -1060,8 +1040,6 @@ RECONSTRUCCIÓN DE LOS HECHOS
 ###### Artículo 201
 
 1. La reconstrucción de los hechos se dispone por la autoridad actuante siempre que resulte imprescindible para demostrar estos y consiste en la reproducción de los actos ejecutados y sus circunstancias de la forma más fiel posible. 2. Esta diligencia se realiza en presencia de dos testigos, con la participación del imputado o acusado y del tercero civilmente responsable, si se prestaran a ello, de la víctima o del perjudicado, o de cualquiera de los testigos que hubiera declarado en el expediente, de considerarse necesario. 3. Durante la reconstrucción de los hechos no se realizan actos que puedan menoscabar la dignidad o el honor de las personas que en él participen o redundar en perjuicio de su salud.
-
-7 de diciembre de 2021
 
 ###### Artículo 202
 
@@ -1091,7 +1069,7 @@ La ocupación o el hallazgo de las piezas de convicción y de los demás bienes 
 
 1. La ocupación o el hallazgo de las piezas de convicción y demás bienes u objetos, estén relacionados con el delito o no, procede, según sea el caso, para: a) Servir como medio de prueba; b) asegurar la presencia física del imputado o acusado en las distintas etapas del proceso; c) garantizar la ejecución de las sanciones que correspondan; d) hacer efectivo el cumplimiento de la responsabilidad civil derivada del hecho delictivo. 2. A los fines previstos en los incisos b), c) y d) del apartado anterior, la ocupación de los demás bienes y objetos que no constituyan piezas de convicción se decide y ejecuta por la autoridad actuante de forma objetiva y racional, sin que comprenda o se extienda a bienes y objetos que no estén dirigidos a alcanzar tales fines, ni a los comprendidos en el Artículo 373, incisos b), c) y d) de esta Ley. 3. También procede la ocupación de bienes u objetos que, sin tener vinculación con el delito investigado, sean de uso o tenencia ilícitos y se encuentren en posesión de la persona en el momento de ser practicada la acción o diligencia investigativa, y de los demás que sean hallados de esta naturaleza.
 
-7 de diciembre de 2021 4. Para la ocupación o recepción de las piezas de convicción y de los demás bienes u objetos que lo requieran, la autoridad actuante puede auxiliarse de medios, especialistas o peritos que le permitan determinar las características, calidad, estado técnico y conservación de estos, según el caso.
+4. Para la ocupación o recepción de las piezas de convicción y de los demás bienes u objetos que lo requieran, la autoridad actuante puede auxiliarse de medios, especialistas o peritos que le permitan determinar las características, calidad, estado técnico y conservación de estos, según el caso.
 
 ###### Artículo 206
 
@@ -1109,7 +1087,7 @@ La ocupación o el hallazgo de las piezas de convicción y de los demás bienes 
 
 1. Respecto al dinero, alhajas, objetos de arte, armas y cualquier otro bien cuya ocupación y custodia se regule por disposiciones especiales, estas se tienen en cuenta, sin perjuicio de adoptar las medidas de precaución que se establecen en el presente capítulo. 2. En los casos de ocupación o hallazgo de drogas ilícitas, estupefacientes, sustancias psicotrópicas u otras de efectos similares en que no puedan ser identificadas las personas vinculadas a estos, se dispone su destrucción por la autoridad actuante, lo que se ejecuta
 
-7 de diciembre de 2021 con la participación del fiscal y de dos testigos, y se extiende acta que se firma por los participantes.
+con la participación del fiscal y de dos testigos, y se extiende acta que se firma por los participantes.
 
 ###### Artículo 210
 
@@ -1139,7 +1117,7 @@ Cuando en el acto de describir los lugares, las personas o cosas objeto del deli
 
 1. Antes de realizar la inhumación del cadáver o inmediatamente después de su exhumación, dispuesta por la autoridad actuante, de acuerdo a la etapa en que se encuentra el proceso, se efectúa la descripción correspondiente.
 
-7 de diciembre de 2021 2. Si el estado del cadáver lo permite, se identifica por medio de testigos que den razón satisfactoria de su conocimiento; si no hay testigos de conocimiento o el cadáver es irreconocible, se intenta su identificación por medios científico técnicos.
+2. Si el estado del cadáver lo permite, se identifica por medio de testigos que den razón satisfactoria de su conocimiento; si no hay testigos de conocimiento o el cadáver es irreconocible, se intenta su identificación por medios científico técnicos.
 
 ###### Artículo 216
 
@@ -1164,8 +1142,6 @@ Cadena de guarda y custodia
 ###### Artículo 220
 
 1. La cadena de guarda y custodia se cumple mediante los protocolos o procedimientos que a ese efecto establecen los órganos y organismos rectores, o especializados en la materia de que se trate. 2. Estos procedimientos contienen las actividades y medidas destinadas a: a) Identificar, fijar, clasificar, embalar, sellar y proteger lo ocupado y dejar constancia en acta de cualquier transformación sufrida y los motivos; b) garantizar la autenticidad e inalterabilidad de lo ocupado; c) controlar el acceso al objeto, dejando constancia escrita de la entrega, recepción, empleo o consumo en investigaciones periciales; d) dejar constancia de la remisión de lo ocupado a su destinatario o depositario final.
-
-7 de diciembre de 2021
 
 ###### Artículo 221
 
@@ -1195,7 +1171,7 @@ Depósito y destino
 
 1. Las entidades depositarias reciben los bienes ocupados mediante acta en la que, además de la hora, fecha y el lugar en que se emite, se especifican los datos siguientes:
 
-7 de diciembre de 2021 a) Nombres, apellidos, el número de identidad permanente y la dirección del depositante y del depositario, el cargo del depositario y el órgano, organismo o la entidad a la cual pertenecen con su dirección; b) expresión de la identificación única que, durante todo el proceso hasta su culminación, tiene ese depósito; c) nombres, apellidos y número del documento de identidad de la persona a la que se le ocupó el bien y de la autoridad a disposición de la cual se constituye el depósito; d) descripción de las características del bien, su estado de conservación y funcionamiento. 2. El depositante, cuando corresponda, gestiona la certificación de las autoridades pertinentes para acreditar que los bienes que se van a depositar están aptos para su consumo humano o animal.
+a) Nombres, apellidos, el número de identidad permanente y la dirección del depositante y del depositario, el cargo del depositario y el órgano, organismo o la entidad a la cual pertenecen con su dirección; b) expresión de la identificación única que, durante todo el proceso hasta su culminación, tiene ese depósito; c) nombres, apellidos y número del documento de identidad de la persona a la que se le ocupó el bien y de la autoridad a disposición de la cual se constituye el depósito; d) descripción de las características del bien, su estado de conservación y funcionamiento. 2. El depositante, cuando corresponda, gestiona la certificación de las autoridades pertinentes para acreditar que los bienes que se van a depositar están aptos para su consumo humano o animal.
 
 ###### Artículo 227
 
@@ -1209,7 +1185,7 @@ Depósito y destino
 
 Para decidir el destino de las piezas de convicción y de los demás bienes y objetos en depósito, la autoridad, según el trámite en que se encuentre, aplica las reglas siguientes: a) Las piezas de convicción de uso lícito se devuelven, mediante diligencia, a las personas en poder de quienes se hayan ocupado o, en su defecto, a las que resulten ser sus legítimos dueños; b) si un tercero solicita que los objetos ocupados susceptibles de conservarse continúen en ese estado hasta que se resuelva la acción civil que manifieste se propone entablar, el fiscal o el tribunal fija el plazo dentro del cual deba acreditarse el ejercicio de la acción correspondiente, y si transcurre este sin que se presente justificación de haberlo hecho, procede a devolverlos; c) los efectos que no tengan dueño conocido y que puedan conservarse sin alteración de su sustancia, se retienen y entregan a quienes justifiquen su derecho a poseerlos, si se presentan a reclamarlos dentro del plazo de tres meses a partir de la firmeza de la resolución que contiene la decisión de la autoridad; d) a los que no tengan dueño conocido, o que no se presenten a reclamarlos dentro del plazo a que se refiere el inciso anterior, o los que no sean susceptibles de conservarse, se les da el destino que establecen las disposiciones pertinentes; e) a las piezas de convicción de uso, tenencia o comercio ilícito, se les da el destino que establecen las disposiciones pertinentes;
 
-7 de diciembre de 2021 f) destinar a la reparación del daño material o la indemnización de perjuicios, el importe de la fianza, el embargo o depósito preventivo de bienes, constituidos como medida cautelar para el aseguramiento de la responsabilidad civil procedente del delito.
+f) destinar a la reparación del daño material o la indemnización de perjuicios, el importe de la fianza, el embargo o depósito preventivo de bienes, constituidos como medida cautelar para el aseguramiento de la responsabilidad civil procedente del delito.
 
 ###### Artículo 230
 
@@ -1243,7 +1219,7 @@ Cuando el imputado sea una persona natural, la autoridad correspondiente, según
 
 1. La diligencia de reconocimiento se practica poniendo a la vista de la persona que va a identificar a la que debe ser reconocida en unión de tres o más de aspecto general semejante, en presencia de todas ellas o desde un punto en que no pueda
 
-7 de diciembre de 2021 ser vista; la persona expresa si esta se encuentra en el grupo, y la señala de forma clara y determinada. 2. Para comprobar la veracidad de la identificación, puede repetirse la operación una o más veces, haciendo cambiar de lugar y de vestuario a la persona que ha sido reconocida. 3. Esta diligencia se practica siempre en presencia de dos testigos y de sus resultados se extiende acta, con expresión de las circunstancias del reconocimiento, los nombres, apellidos y la dirección de las personas que hayan formado el grupo. 4. De contar con los medios necesarios, la diligencia puede filmarse y acompañarse la filmación a las actuaciones.
+ser vista; la persona expresa si esta se encuentra en el grupo, y la señala de forma clara y determinada. 2. Para comprobar la veracidad de la identificación, puede repetirse la operación una o más veces, haciendo cambiar de lugar y de vestuario a la persona que ha sido reconocida. 3. Esta diligencia se practica siempre en presencia de dos testigos y de sus resultados se extiende acta, con expresión de las circunstancias del reconocimiento, los nombres, apellidos y la dirección de las personas que hayan formado el grupo. 4. De contar con los medios necesarios, la diligencia puede filmarse y acompañarse la filmación a las actuaciones.
 
 ###### Artículo 237
 
@@ -1269,7 +1245,7 @@ Cuando el imputado sea una persona natural, la autoridad correspondiente, según
 
 1. Si el imputado es una persona jurídica, debe comunicarse por escrito a quien ostente su representación o, en su defecto, a cualquiera de sus directivos, los hechos
 
-7 de diciembre de 2021 presuntamente delictivos que se le imputen a la entidad, al efecto de que sea designada la persona natural que la represente en el proceso penal. 2. En las actuaciones debe constar la comunicación, notificación y el documento acreditativo de la designación, en correspondencia con sus estatutos, el que debe ser otorgado por el representante de la persona jurídica, o por acuerdo de la junta directiva, según corresponda, conforme a las reglas preestablecidas en el acta de constitución de la entidad. 3. En el caso de las sociedades mercantiles extranjeras radicadas en el país, los trámites antes descritos se entienden con el representante designado por estas, para lo cual debe acreditarse en las actuaciones el documento de la designación, en correspondencia con sus estatutos, y de las facultades de la persona natural que actúa como representante.
+presuntamente delictivos que se le imputen a la entidad, al efecto de que sea designada la persona natural que la represente en el proceso penal. 2. En las actuaciones debe constar la comunicación, notificación y el documento acreditativo de la designación, en correspondencia con sus estatutos, el que debe ser otorgado por el representante de la persona jurídica, o por acuerdo de la junta directiva, según corresponda, conforme a las reglas preestablecidas en el acta de constitución de la entidad. 3. En el caso de las sociedades mercantiles extranjeras radicadas en el país, los trámites antes descritos se entienden con el representante designado por estas, para lo cual debe acreditarse en las actuaciones el documento de la designación, en correspondencia con sus estatutos, y de las facultades de la persona natural que actúa como representante.
 
 ###### Artículo 243
 
@@ -1290,8 +1266,6 @@ DECLARACIÓN DEL IMPUTADO Y DEL TERCERO CIVILMENTE RESPONSABLE
 ###### Artículo 246
 
 1. Al comparecer el imputado o el tercero civilmente responsable, muestra su documento de identidad y el actuante consigna su nombre y apellidos, sobrenombre si lo tiene, lugar de nacimiento, ciudadanía, edad, nombre de los padres, profesión, arte u oficio, lugar donde trabaja, grado de escolaridad, estado civil, si tiene hijos, dirección particular y otra donde puede ser localizado, dirección electrónica, teléfono, si ha sido sancionado anteriormente, por qué delito, ante qué tribunal, qué sanción se le impuso y si la cumplió. 2. La autoridad actuante también puede constituirse en el domicilio del imputado o tercero civilmente responsable, o en el lugar en que se encuentre, para recibirle declaración. 3. En el acto de toma de declaración el actuante informa al imputado y tercero civilmente responsable de la obligación que tiene de informar los cambios de domicilio y de dirección electrónica que realice.
-
-7 de diciembre de 2021
 
 ###### Artículo 247
 
@@ -1329,7 +1303,7 @@ Todas las personas que se encuentren en el territorio nacional, que no estén ex
 
 Están exentos de declarar como testigos:
 
-7 de diciembre de 2021 a) Las personas con discapacidad mental que los prive del uso de la razón; b) los funcionarios públicos o los militares, sobre determinado particular o extremo de los hechos que no puedan revelar sin violar el secreto que por razón de sus cargos estén obligados a guardar.
+a) Las personas con discapacidad mental que los prive del uso de la razón; b) los funcionarios públicos o los militares, sobre determinado particular o extremo de los hechos que no puedan revelar sin violar el secreto que por razón de sus cargos estén obligados a guardar.
 
 ###### Artículo 254
 
@@ -1354,8 +1328,6 @@ El testigo debidamente citado que, sin motivo justificado y previamente alegado,
 ###### Artículo 259
 
 Si el testigo reside en lugar distante o de difícil acceso y no es posible su examen por medio de las tecnologías de la información y la comunicación, se libra despacho a la autoridad que corresponda a su domicilio o paradero, para que le tome declaración, a no ser que sea indispensable su presencia para la práctica de algún reconocimiento u otra diligencia en que deba intervenir.
-
-7 de diciembre de 2021
 
 ###### Artículo 260
 
@@ -1393,7 +1365,7 @@ Los testigos prestan declaración en forma oral, sin que les sea permitido leer 
 
 1. La declaración del testigo se consigna en acta y se emplean, en lo posible, las propias palabras usadas por él. 2. Extendida el acta de declaración, el actuante le da lectura en voz alta; el testigo puede, además, leerla por sí mismo cuando así prefiera hacerlo, a cuyo efecto se le instruye del derecho que le asiste para ello, y de realizar las rectificaciones y aclaraciones pertinentes.
 
-7 de diciembre de 2021 3. El acta se firma por todos los intervinientes que no estén impedidos. 4. Sin perjuicio de lo anterior, puede grabarse o filmarse la declaración con la utilización de medios técnicos adecuados, y se hace siempre que sea posible en caso de inminente peligro de muerte del testigo o en otras circunstancias que así lo aconsejen.
+3. El acta se firma por todos los intervinientes que no estén impedidos. 4. Sin perjuicio de lo anterior, puede grabarse o filmarse la declaración con la utilización de medios técnicos adecuados, y se hace siempre que sea posible en caso de inminente peligro de muerte del testigo o en otras circunstancias que así lo aconsejen.
 
 ###### Artículo 269
 
@@ -1423,7 +1395,7 @@ Disposiciones especiales
 
 Están exentos de la obligación de concurrir al llamamiento de autoridad competente, pero no de declarar, las personas siguientes: a) Los miembros del Buró Político del Comité Central del Partido Comunista de Cuba; b) el Presidente y el Vicepresidente de la República; c) el Presidente, Vicepresidente y el Secretario de la Asamblea Nacional del Poder Popular;
 
-7 de diciembre de 2021 d) los demás miembros del Consejo de Estado; e) el Primer Ministro, Viceprimeros ministros, el Secretario y demás miembros del Consejo de Ministros; f) el Contralor General de la República y Vicecontralores Generales; g) el Presidente, Vicepresidente y Secretario del Consejo Electoral Nacional; h) el Presidente y los Vicepresidentes del Tribunal Supremo Popular; i) el Fiscal General de la República y los Vicefiscales Generales; j) los magistrados y jueces y fiscales de categoría superior a los del tribunal al que corresponda conocer de la causa; k) los jefes máximos de los distintos cuerpos de las instituciones armadas del Estado.
+d) los demás miembros del Consejo de Estado; e) el Primer Ministro, Viceprimeros ministros, el Secretario y demás miembros del Consejo de Ministros; f) el Contralor General de la República y Vicecontralores Generales; g) el Presidente, Vicepresidente y Secretario del Consejo Electoral Nacional; h) el Presidente y los Vicepresidentes del Tribunal Supremo Popular; i) el Fiscal General de la República y los Vicefiscales Generales; j) los magistrados y jueces y fiscales de categoría superior a los del tribunal al que corresponda conocer de la causa; k) los jefes máximos de los distintos cuerpos de las instituciones armadas del Estado.
 
 ###### Artículo 275
 
@@ -1440,8 +1412,6 @@ Están exentos de la obligación de concurrir al llamamiento de autoridad compet
 ###### Artículo 278
 
 1. Si al hacerle la prevención de que debe comunicar los cambios de residencia o paradero, el testigo manifiesta la posibilidad de hallarse ausente del país en la fecha probable en que habrá de celebrarse el juicio oral, se hace saber al imputado, al tercero civilmente responsable, y a la víctima o el perjudicado que, si no lo han hecho aún, pueden, en el plazo de veinticuatro horas, nombrar defensor o, en su defecto, se le designa de oficio, para que intervenga en la práctica de la declaración. 2. Igual proceder al apartado anterior se sigue si existe motivo racional para temer la muerte o incapacidad física o mental del testigo, o cuando la autoridad decida la declaración en privado de la víctima o el perjudicado, o del testigo en situación de vulnerabilidad. 3. En estos casos, se cita al defensor y a la parte acusadora para dicho acto, permitiéndoseles hacer cuantas preguntas consideren conveniente, excepto aquellas que se declaren sugestivas, capciosas o impertinentes; en la diligencia se consignan las respuestas ajustándose en lo demás a lo dispuesto en el Artículo 268. 4. Si al practicarse esta diligencia no se conoce la identidad de la persona que cometió el hecho delictivo o no es habida, se requiere la presencia de un defensor designado de oficio para que asista a dicho acto.
-
-7 de diciembre de 2021
 
 ###### Artículo 279
 
@@ -1475,8 +1445,6 @@ DICTAMEN PERICIAL
 
 1. Se dispone el dictamen pericial cuando para conocer, verificar, apreciar o lograr la explicación de un hecho, sus circunstancias, o el examen de personas, objetos o cualquier elemento de prueba de importancia para el proceso, se requieran conocimientos científicos, artísticos, técnicos o prácticos. 2. Cuando los conocimientos que se requieran sean comunes no es necesaria la práctica del peritaje.
 
-7 de diciembre de 2021
-
 ###### Artículo 285
 
 En los casos en que sea necesario, los peritos actuantes pueden convocar a otros especialistas de su misma rama o de cualquier otra área científica, técnica, artística o de cualquier otra práctica para obtener sus criterios o dictámenes.
@@ -1509,7 +1477,7 @@ La citación de los peritos se hace con las formalidades establecidas para los t
 
 Es inhábil para prestar servicio como perito la persona en quien concurra alguna de las circunstancias siguientes: a) Ser ascendiente o descendiente, cónyuge, pareja de hecho, pariente hasta el cuarto grado de consanguinidad o segundo de afinidad del imputado o del tercero civilmente responsable, o de la víctima o el perjudicado, o tener relación de adopción, tutela o guarda legal con alguna de las personas anteriormente señaladas; b) la amistad íntima o enemistad manifiesta con esas propias personas;
 
-7 de diciembre de 2021 c) el interés directo o indirecto en el proceso respecto al objeto o circunstancia sobre los que ha de versar el peritaje, o en otro semejante, o que guarde relación con ellos; d) ser o haber sido denunciante de alguno de los imputados o acusados, o del tercero civilmente responsable; e) hallarse sujeto a un proceso penal por haber sido denunciado por alguna de las personas relacionadas en el inciso a).
+c) el interés directo o indirecto en el proceso respecto al objeto o circunstancia sobre los que ha de versar el peritaje, o en otro semejante, o que guarde relación con ellos; d) ser o haber sido denunciante de alguno de los imputados o acusados, o del tercero civilmente responsable; e) hallarse sujeto a un proceso penal por haber sido denunciado por alguna de las personas relacionadas en el inciso a).
 
 ###### Artículo 293
 
@@ -1535,7 +1503,7 @@ Al dar comienzo al acto, se le advierte al perito de la obligación de proceder 
 
 1. A los efectos investigativos del hecho punible el facultativo, técnico o perito, según el caso, puede tomar muestras corporales o de fluidos y otros procederes de carácter médico científico, tanto del imputado como de la víctima o del perjudicado para realizar dictámenes periciales, con la utilización, en lo posible, de los métodos menos invasivos para lograrlo y siempre que no se ponga en peligro su salud.
 
-7 de diciembre de 2021 2. De negarse los requeridos, se solicita autorización del fiscal para su realización y, de persistir en la negación, se procede en concordancia con lo dispuesto en el Artículo 190, apartado 2, de esta Ley.
+2. De negarse los requeridos, se solicita autorización del fiscal para su realización y, de persistir en la negación, se procede en concordancia con lo dispuesto en el Artículo 190, apartado 2, de esta Ley.
 
 ###### Artículo 299
 
@@ -1573,7 +1541,7 @@ La Policía, el instructor penal o el fiscal pueden decretar la entrada y regist
 
 Se consideran edificios o lugares públicos para la observancia de lo dispuesto en este capítulo: a) Los que están destinados a cualquier servicio oficial, civil o militar del Estado, de la provincia o del municipio, aunque habiten en ellos los encargados del servicio o de la conservación y custodia del edificio o lugar;
 
-7 de diciembre de 2021 b) los que están destinados a cualquier establecimiento de reunión o recreo; c) cualquier otro edificio o lugar cerrado que no constituya domicilio de una persona; d) las naves marítimas y aéreas cubanas. 2. Si se trata de edificios o lugares públicos destinados al servicio oficial de carácter civil, en el acto de practicarlo, se le notifica el registro al funcionario de rango superior que desempeñe su cargo en el local. 3. En los casos, de edificios o instalaciones militares, se requiere el auxilio de su jefe a fin de que lleve a efecto la diligencia o autorice su práctica.
+b) los que están destinados a cualquier establecimiento de reunión o recreo; c) cualquier otro edificio o lugar cerrado que no constituya domicilio de una persona; d) las naves marítimas y aéreas cubanas. 2. Si se trata de edificios o lugares públicos destinados al servicio oficial de carácter civil, en el acto de practicarlo, se le notifica el registro al funcionario de rango superior que desempeñe su cargo en el local. 3. En los casos, de edificios o instalaciones militares, se requiere el auxilio de su jefe a fin de que lleve a efecto la diligencia o autorice su práctica.
 
 ###### Artículo 306
 
@@ -1607,7 +1575,7 @@ Los bares, bodegas, restaurantes y cualesquiera otros establecimientos comercial
 
 1. Los locales de las misiones diplomáticas acreditadas en la República de Cuba son inviolables; no se puede entrar en ellos sin el consentimiento del jefe de la misión.
 
-7 de diciembre de 2021 2. Gozan de la misma inviolabilidad las residencias particulares de los agentes diplomáticos de las misiones acreditadas en la República de Cuba. 3. Las misiones especiales, las consulares y las de organismos internacionales acreditados en el país gozan de la inviolabilidad que les reconozcan los tratados internacionales en vigor para la República de Cuba.
+2. Gozan de la misma inviolabilidad las residencias particulares de los agentes diplomáticos de las misiones acreditadas en la República de Cuba. 3. Las misiones especiales, las consulares y las de organismos internacionales acreditados en el país gozan de la inviolabilidad que les reconozcan los tratados internacionales en vigor para la República de Cuba.
 
 ###### Artículo 314
 
@@ -1637,7 +1605,7 @@ La autoridad competente puede ordenar el registro de documentos y correspondenci
 
 1. El examen de documentos que por su carácter público u oficial no deban ser extraídos del lugar donde se encuentren, se practica con arreglo a lo que disponga la legislación que a ellos se refiera.
 
-7 de diciembre de 2021 2. En estos casos, cuando proceda y sea necesario, se hace copia fiel de ellos obtenida fotográficamente o por otros medios técnicos que ofrezcan igual garantía de autenticidad o en pliegos mecanografiados o impresos.
+2. En estos casos, cuando proceda y sea necesario, se hace copia fiel de ellos obtenida fotográficamente o por otros medios técnicos que ofrezcan igual garantía de autenticidad o en pliegos mecanografiados o impresos.
 
 ###### Artículo 320
 
@@ -1667,7 +1635,7 @@ CAPTACIÓN Y GRABACIÓN DE COMUNICACIONES ORALES Y DE LA IMAGEN MEDIANTE LA UTIL
 
 1. Los resultados de la aplicación de los medios técnicos e informáticos que posibilitan las grabaciones de audio, video e imágenes encaminadas a probar la existencia del delito, la participación de los intervinientes o cualquier otra circunstancia con trascendencia jurídico penal, pueden ser incorporados al proceso como prueba documental, teniendo como presupuesto su legalidad y como límite, el respeto a los valores relacionados con la dignidad humana regulados en la Constitución de la República. 2. La información captada por cámaras públicas de video vigilancia puede incorporarse al proceso penal y la que se capte en lugares o establecimientos privados abiertos al público; en este último caso, siempre que se anuncie la instalación de sistemas de video vigilancia o las cámaras estén colocadas en lugares visibles; también pueden incorporarse las imágenes captadas en domicilios por cámaras colocadas por su dueño. 3. La persona requerida al efecto está obligada a entregar la información que pueda tener relación con la comprobación de un hecho delictivo; si se niega, se le advierte de la responsabilidad en que puede incurrir según la ley penal, y si a pesar de ello mantiene
 
-7 de diciembre de 2021 su negativa, se procede a su ocupación, sin perjuicio de deducir testimonio por la responsabilidad penal en que haya incurrido.
+su negativa, se procede a su ocupación, sin perjuicio de deducir testimonio por la responsabilidad penal en que haya incurrido.
 
 ###### Artículo 326
 
@@ -1705,7 +1673,7 @@ La solicitud de aplicación de las técnicas especiales y la aprobación del fis
 
 Se entiende como investigación encubierta la realización de operaciones mediante el empleo de agentes encubiertos, entrenados por los encargados de la
 
-7 de diciembre de 2021 investigación y la instrucción penal para penetrar y mantener el control de las actividades delictivas de que se trate, con la utilización o no de otros recursos técnicos.
+investigación y la instrucción penal para penetrar y mantener el control de las actividades delictivas de que se trate, con la utilización o no de otros recursos técnicos.
 
 ###### Artículo 334
 
@@ -1735,7 +1703,7 @@ Se considera vigilancia electrónica o de otro tipo aquella en la que se utiliza
 
 1. Las entregas vigiladas consisten en permitir que mercancías, cargas, bultos postales u otras remesas ilícitas o sospechosas salgan del territorio de uno o más Estados, lo atraviesen o entren en él con el conocimiento y bajo la supervisión de sus autoridades competentes o con su intervención, con el fin de investigar delitos e identificar a las personas involucradas en la comisión de estos. 2. Igualmente es aplicable el uso de esta técnica a operaciones ilegales realizadas dentro del territorio nacional, sin involucrar a otros países.
 
-7 de diciembre de 2021 3. Las remesas ilícitas cuya entrega vigilada se haya acordado podrán ser interceptadas y autorizadas a proseguir intactas o sustituirse total o parcialmente, con el consentimiento de las autoridades que intervienen.
+3. Las remesas ilícitas cuya entrega vigilada se haya acordado podrán ser interceptadas y autorizadas a proseguir intactas o sustituirse total o parcialmente, con el consentimiento de las autoridades que intervienen.
 
 ## TÍTULO V
 
@@ -1773,7 +1741,7 @@ El que detenga a una persona en virtud de lo dispuesto en los artículos 343 y 3
 
 1. La Policía o la autoridad informa al detenido los motivos de su detención. 2. Dentro de las referidas veinticuatro horas, le facilita la comunicación con un familiar, persona o entidad para informar sobre su situación legal y debe instruirlo de los hechos delictivos que se le imputen y por quién, y de los derechos que se le conceden en esta Ley; si es extranjero se procede a la notificación consular.
 
-7 de diciembre de 2021 3. En el caso de un menor de dieciocho años de edad, la autoridad actuante comunica, de inmediato, la detención a sus padres o representante legal. 4. De este acto se deja constancia en acta que firman los intervinientes.
+3. En el caso de un menor de dieciocho años de edad, la autoridad actuante comunica, de inmediato, la detención a sus padres o representante legal. 4. De este acto se deja constancia en acta que firman los intervinientes.
 
 ### CAPÍTULO II
 
@@ -1799,7 +1767,7 @@ Si el imputado o su defensor muestran inconformidad con la resolución del fisca
 
 1. El instructor penal, el fiscal o el tribunal, según el estado del proceso y conforme a las facultades conferidas en esta Ley, dispone de oficio la modificación o revocación de cualquier medida cautelar que le fue impuesta al imputado o acusado, cuando hayan variado o cesado los motivos que originaron su imposición. 2. El imputado, acusado, tercero civilmente responsable o su defensor y la víctima, o el perjudicado en delitos de violencia de género o familiar pueden solicitar en cualquier
 
-7 de diciembre de 2021 momento, que se modifique o revoque la medida cautelar aplicada; durante la fase preparatoria la solicitud se presenta a la autoridad que la haya dispuesto, y si las actuaciones ya fueron enviadas al tribunal, se le solicita a este. 3. El instructor penal, el fiscal o el tribunal, según sea su facultad, decide respecto a la solicitud formulada, en un plazo que no exceda de cinco días contados a partir de la fecha en que la reciban.
+momento, que se modifique o revoque la medida cautelar aplicada; durante la fase preparatoria la solicitud se presenta a la autoridad que la haya dispuesto, y si las actuaciones ya fueron enviadas al tribunal, se le solicita a este. 3. El instructor penal, el fiscal o el tribunal, según sea su facultad, decide respecto a la solicitud formulada, en un plazo que no exceda de cinco días contados a partir de la fecha en que la reciban.
 
 ###### Artículo 353
 
@@ -1821,7 +1789,7 @@ ASEGURAMIENTO DE LAS PERSONAS NATURALES Y SUS BIENES
 
 1. La medida cautelar de prisión provisional es excepcional; procede siempre que existan motivos suficientes para suponer al imputado o acusado responsable penalmente del delito y concurran algunas de las circunstancias siguientes: a) Gravedad de los hechos;
 
-7 de diciembre de 2021 b) posibilidad de que se sustraiga u obstaculice la investigación, la instrucción, el juzgamiento o la ejecución de la sentencia. 2. Para su imposición se evalúa su necesidad y pertinencia, la edad de la persona, su estado de salud, situación familiar, de vulnerabilidad y cualquier otra circunstancia relevante de su persona o del hecho imputado; cuando se haya adoptado requiere de revisión permanente. 3. En el caso de personas menores de dieciocho años de edad, esta medida cautelar solo puede imponerse en los hechos delictivos graves, que revistan connotación social o económica, o afecten el orden constitucional del país, o cuando para la ejecución del delito utilice medios o formas que denoten desprecio por la vida humana o representen un elevado riesgo social, demuestre notorio irrespeto a los derechos de los demás, o resulte una persona reiterativa en la comisión de hechos delictivos.
+b) posibilidad de que se sustraiga u obstaculice la investigación, la instrucción, el juzgamiento o la ejecución de la sentencia. 2. Para su imposición se evalúa su necesidad y pertinencia, la edad de la persona, su estado de salud, situación familiar, de vulnerabilidad y cualquier otra circunstancia relevante de su persona o del hecho imputado; cuando se haya adoptado requiere de revisión permanente. 3. En el caso de personas menores de dieciocho años de edad, esta medida cautelar solo puede imponerse en los hechos delictivos graves, que revistan connotación social o económica, o afecten el orden constitucional del país, o cuando para la ejecución del delito utilice medios o formas que denoten desprecio por la vida humana o representen un elevado riesgo social, demuestre notorio irrespeto a los derechos de los demás, o resulte una persona reiterativa en la comisión de hechos delictivos.
 
 ###### Artículo 357
 
@@ -1838,8 +1806,6 @@ El instructor penal, una vez recibidas las actuaciones que le remite la Policía
 ###### Artículo 360
 
 1. En cualquier momento de la fase preparatoria, el imputado o su defensor puede solicitar al tribunal competente el control judicial de la medida cautelar de prisión provisional, en correspondencia con lo dispuesto en el Artículo 351 de esta Ley. 2. La solicitud se presenta al fiscal, quien en el plazo de setenta y dos horas la remite al tribunal, acompañada de las actuaciones; con la solicitud se pueden aportar los documentos o cualquier otro elemento material que la motiva. 3. Las partes pueden interesar al tribunal la celebración de audiencia.
-
-7 de diciembre de 2021
 
 ###### Artículo 361
 
@@ -1861,8 +1827,6 @@ El instructor penal, una vez recibidas las actuaciones que le remite la Policía
 
 La fianza moral consiste en el compromiso que contrae la entidad u organización social o sindical a la que sea entregado el imputado o acusado, de asegurar su comparecencia ante el requerimiento de la Policía, del instructor penal, fiscal o tribunal, según sea la fase en que se encuentre el proceso, o de ofrecer datos suficientes que permitan su detención.
 
-7 de diciembre de 2021
-
 ###### Artículo 366
 
 1. La reclusión domiciliaria consiste en la obligación del imputado o acusado de no salir de su domicilio o del lugar donde se encuentre habitando temporalmente sin la autorización del instructor penal, del fiscal o del tribunal, según la fase en que se halle el proceso, a no ser para asistir a su centro de trabajo o estudios, en el horario habitual, o para atender su salud o continuar su superación educacional. 2. Se cumple bajo el control de la Policía Nacional Revolucionaria del domicilio temporal o permanente donde le fue impuesta la medida al imputado o acusado.
@@ -1879,7 +1843,7 @@ La fianza moral consiste en el compromiso que contrae la entidad u organización
 
 1. La medida cautelar de designación provisional de representante o apoyo para personas menores de edad o personas con discapacidad, asignación de la guarda provisional de las personas menores de edad a favor de los padres, abuelos, parientes o allegados con quienes se acredite tener una sólida relación afectiva y establecimiento de disposiciones provisionales referidas a la comunicación con los menores de edad, a favor de uno de los padres, abuelos, parientes o allegados con quienes se acredite tener una sólida relación afectiva, es impuesta por el fiscal o el tribunal, según el trámite en que se encuentre el proceso, y tiene por fin evitar el efecto nocivo del vínculo del imputado o acusado con la víctima o el perjudicado por los hechos y garantizar la manutención de estos; puede ser aplicada para brindar protección a las víctimas de la violencia de género o familiar y en los demás en que resulte necesario. 2. Al imponer esta medida cautelar la autoridad actuante puede: a) Hacer recaer la responsabilidad provisional preferentemente en uno de los padres, abuelos o parientes o allegados con quien se acredite tener una sólida relación afectiva, en el caso de las personas menores de edad; o en el caso de personas discapacitadas, designándole el correspondiente apoyo; b) de no ser posible lo anterior por las circunstancias del hecho o cualquier otra que lo justifique, la asignación de la guarda se puede hacer en favor del representante de una institución estatal encargada de la protección de personas menores de edad o discapacitadas;
 
-7 de diciembre de 2021 c) disponer una pensión alimenticia provisional para las víctimas de estos hechos. 3. Cuando se estime necesaria la imposición de esta medida cautelar, el fiscal o el tribunal escucha a la víctima o al perjudicado, a su representante legal, persona designada como apoyo o defensor de menores, y se tiene en cuenta cualquier antecedente judicial que haya sido dispuesto por los tribunales en este caso.
+c) disponer una pensión alimenticia provisional para las víctimas de estos hechos. 3. Cuando se estime necesaria la imposición de esta medida cautelar, el fiscal o el tribunal escucha a la víctima o al perjudicado, a su representante legal, persona designada como apoyo o defensor de menores, y se tiene en cuenta cualquier antecedente judicial que haya sido dispuesto por los tribunales en este caso.
 
 ###### Artículo 370
 
@@ -1897,7 +1861,7 @@ La fianza moral consiste en el compromiso que contrae la entidad u organización
 
 Pueden ser objeto de embargo y depósito preventivo toda clase de bienes, con excepción de:
 
-7 de diciembre de 2021 a) Los que sean propiedad socialista de todo el pueblo, y los administrados por empresas y entidades estatales, con excepción de los recursos financieros de estas y los demás que así se regulen en esta Ley; b) el inmueble que constituya su vivienda permanente; c) los bienes de su propiedad personal, de uso imprescindible para la vida doméstica; d) las pensiones alimenticias y de seguridad social que reciba; e) los dos tercios de los salarios y de las prestaciones a corto plazo que perciba, salvo que la responsabilidad civil que se exige consista en el pago de pensiones alimenticias y créditos a favor del Estado y las entidades estatales, en cuyo caso puede alcanzar hasta la mitad de su monto; y f) sus tierras, de ser pequeño agricultor.
+a) Los que sean propiedad socialista de todo el pueblo, y los administrados por empresas y entidades estatales, con excepción de los recursos financieros de estas y los demás que así se regulen en esta Ley; b) el inmueble que constituya su vivienda permanente; c) los bienes de su propiedad personal, de uso imprescindible para la vida doméstica; d) las pensiones alimenticias y de seguridad social que reciba; e) los dos tercios de los salarios y de las prestaciones a corto plazo que perciba, salvo que la responsabilidad civil que se exige consista en el pago de pensiones alimenticias y créditos a favor del Estado y las entidades estatales, en cuyo caso puede alcanzar hasta la mitad de su monto; y f) sus tierras, de ser pequeño agricultor.
 
 ###### Artículo 374
 
@@ -1927,7 +1891,7 @@ Si los bienes embargados se dejan en depósito preventivo del imputado, acusado,
 
 1. El embargo de salarios, prestaciones de la seguridad social a corto plazo u otros, dentro del importe autorizado en el inciso e) del Artículo 373 de esta Ley, se ejecuta mediante comunicación al centro de trabajo correspondiente u oficina encargada
 
-7 de diciembre de 2021 de su pago, a fin de que remita periódicamente las cantidades embargadas a la persona, agencia bancaria o institución oficial que la autoridad actuante haya designado como depositario preventivo. 2. El centro de trabajo u oficina a los que se refiere el apartado anterior, están obligados a comunicar de inmediato a la autoridad actuante cualquier incidencia que haga imposible u obstaculice la ejecución del embargo.
+de su pago, a fin de que remita periódicamente las cantidades embargadas a la persona, agencia bancaria o institución oficial que la autoridad actuante haya designado como depositario preventivo. 2. El centro de trabajo u oficina a los que se refiere el apartado anterior, están obligados a comunicar de inmediato a la autoridad actuante cualquier incidencia que haga imposible u obstaculice la ejecución del embargo.
 
 ###### Artículo 381
 
@@ -1957,7 +1921,7 @@ En caso de que el instructor penal considere que resulta necesario adoptar una o
 
 1. El fiscal, mediante resolución fundada, en el plazo de setenta y dos horas después de haber recibido la solicitud del instructor penal, o de oficio en cualquier momento de la fase preparatoria, puede imponer a la persona jurídica imputada una o varias de las medidas cautelares que correspondan.
 
-7 de diciembre de 2021 2. El tribunal, de oficio o a solicitud de parte, puede imponer a la persona jurídica acusada una o varias de las medidas cautelares previstas en esta Ley.
+2. El tribunal, de oficio o a solicitud de parte, puede imponer a la persona jurídica acusada una o varias de las medidas cautelares previstas en esta Ley.
 
 ###### Artículo 387
 
@@ -1978,8 +1942,6 @@ Cuando se aplique a una persona jurídica la medida cautelar de fianza, embargo 
 ###### Artículo 391
 
 1. La designación de interventor consiste en someter a la persona jurídica, mediante una persona fiscalizadora designada a ese efecto por la autoridad competente, al control temporal de sus actividades, ya sea en la totalidad de la entidad o en determinadas instalaciones, secciones, locales o unidades de negocios, con los objetivos de: a) Restablecer la organización de la persona jurídica; b) salvaguardar los derechos de los trabajadores y de los acreedores; c) preservar los bienes de la entidad; y d) garantizar su adecuado funcionamiento. 2. Los requisitos y formalidades para la designación del interventor, y sus facultades y deberes, son los que establecen las disposiciones jurídicas correspondientes, en tanto resulten de aplicación y garanticen los fines para los que fue instituido en el proceso penal. 3. El interventor designado necesita autorización del fiscal o del tribunal, de acuerdo con la fase en que se tramite el proceso, para enajenar bienes que hayan sido inventariados como consecuencia de esta medida cautelar; y, en estos casos, el fiscal o el tribunal puede autorizarla, siempre que ello sea necesario para solventar obligaciones inaplazables de la persona jurídica, o si concurren circunstancias excepcionales que hagan que su conservación pueda provocar un daño o perjuicio grave a los intereses legales de esta, y no se afecte el objeto del proceso. 4. Con igual fin o ante similar circunstancia previstos en el apartado precedente, el interventor designado puede solicitar al fiscal o al tribunal, según corresponda, la modificación o revocación de las medidas cautelares de clausura temporal, total o parcial, de locales o establecimientos, suspensión o abstención de actividades, actos o negocios y prohibición de celebrar actos o contratos sobre determinados bienes, que le hayan sido impuestas simultáneamente a la persona jurídica.
-
-7 de diciembre de 2021
 
 ###### Artículo 392
 
@@ -2015,7 +1977,7 @@ De encontrarse detenido el imputado, y atendiendo a las circunstancias y la natu
 
 1. La autoridad actuante en el proceso, en un plazo de treinta días a partir de recibida la denuncia, concluye las diligencias investigativas y procede de la manera siguiente: a) Traslada el atestado al fiscal; b) aplicar multa administrativa en los delitos sancionables hasta un año de privación de libertad y proponer al fiscal su aplicación en los delitos con sanciones que discurren de un año de privación de libertad a tres años;
 
-7 de diciembre de 2021 c) propone al fiscal la aplicación de algún criterio de oportunidad. 2. A solicitud de la autoridad actuante, el fiscal puede prorrogar hasta treinta días el plazo establecido en el apartado anterior, cuando la complejidad del asunto lo justifique.
+c) propone al fiscal la aplicación de algún criterio de oportunidad. 2. A solicitud de la autoridad actuante, el fiscal puede prorrogar hasta treinta días el plazo establecido en el apartado anterior, cuando la complejidad del asunto lo justifique.
 
 ###### Artículo 398
 
@@ -2037,7 +1999,7 @@ EL ATESTADO ABREVIADO
 
 Se tramitan mediante atestado abreviado las actuaciones radicadas por delitos sancionables hasta un año de privación de libertad o multa de trescientas cuotas o
 
-7 de diciembre de 2021 ambas, siempre que el hecho sea flagrante, resulte evidente la intervención del imputado o este se halle confeso, y las características y circunstancias así lo aconsejen.
+ambas, siempre que el hecho sea flagrante, resulte evidente la intervención del imputado o este se halle confeso, y las características y circunstancias así lo aconsejen.
 
 ###### Artículo 402
 
@@ -2067,7 +2029,7 @@ ARCHIVO DE LAS ACTUACIONES POR APLICACIÓN DE MULTA PENAL ADMINISTRATIVA
 
 1. En aquellos delitos en los que el límite máximo del marco sancionador no exceda de tres años de privación de libertad o multa de hasta mil cuotas o ambas, la Policía, el instructor penal y el fiscal están facultados para, en lugar de remitir el conocimiento del hecho al tribunal, imponer al imputado una multa penal administrativa, siempre que la comisión del hecho posea escasa lesividad social por sus consecuencias y las condiciones personales del interviniente lo ameriten. 2. A los efectos de lo previsto en el apartado anterior, para los delitos cuyo marco sancionador no exceda de un año de privación de libertad o multa de hasta trescientas cuotas o ambas, la multa penal administrativa aplicable no puede ser inferior a quinientos pesos, ni superior a cuatro mil; no obstante, el límite máximo puede extenderse hasta siete mil pesos cuando las circunstancias concurrentes en el hecho o en el infractor así lo aconsejen.
 
-7 de diciembre de 2021 3. La multa penal administrativa correspondiente a los delitos cuyo marco sancionador es superior a un año y hasta tres años de privación de libertad, o multa de hasta mil cuotas o ambas, no puede ser inferior a mil pesos, ni superior a siete mil, aunque en determinados casos, atendiendo a las condiciones personales del imputado y a las circunstancias concurrentes, pueda aumentarse hasta diez mil pesos; la aplicación de esta prerrogativa requiere de la aprobación del fiscal y se solicita por la autoridad actuante fundamentando los motivos que la sustentan, la cuantía de la multa a imponer, lo relativo a la responsabilidad civil y la revocación de la medida cautelar impuesta al imputado, si la hubiera. 4. Respecto a los delitos que tienen previstos marcos sancionadores que superan los tres años de privación de libertad y hasta cinco años de privación de libertad, o multa de quinientas a mil cuotas, o ambas, en los que se decida por el fiscal la aplicación de alguno de los criterios de oportunidad conforme a lo establecido en el Artículo 17, apartado 2 de esta norma, la multa penal administrativa a imponer es de mil quinientos pesos a quince mil pesos, y puede extenderse hasta veinte mil pesos.
+3. La multa penal administrativa correspondiente a los delitos cuyo marco sancionador es superior a un año y hasta tres años de privación de libertad, o multa de hasta mil cuotas o ambas, no puede ser inferior a mil pesos, ni superior a siete mil, aunque en determinados casos, atendiendo a las condiciones personales del imputado y a las circunstancias concurrentes, pueda aumentarse hasta diez mil pesos; la aplicación de esta prerrogativa requiere de la aprobación del fiscal y se solicita por la autoridad actuante fundamentando los motivos que la sustentan, la cuantía de la multa a imponer, lo relativo a la responsabilidad civil y la revocación de la medida cautelar impuesta al imputado, si la hubiera. 4. Respecto a los delitos que tienen previstos marcos sancionadores que superan los tres años de privación de libertad y hasta cinco años de privación de libertad, o multa de quinientas a mil cuotas, o ambas, en los que se decida por el fiscal la aplicación de alguno de los criterios de oportunidad conforme a lo establecido en el Artículo 17, apartado 2 de esta norma, la multa penal administrativa a imponer es de mil quinientos pesos a quince mil pesos, y puede extenderse hasta veinte mil pesos.
 
 ###### Artículo 408
 
@@ -2096,8 +2058,6 @@ DISPOSICIONES PRELIMINARES
 ###### Artículo 412
 
 Presentado el expediente de fase preparatoria terminado por el instructor penal, el fiscal dispone de un plazo de siete días para su examen, si el expediente no tiene imputado asegurado con la medida cautelar de prisión provisional; de existir imputado asegurado con esta, el plazo es de cinco días.
-
-7 de diciembre de 2021
 
 ###### Artículo 413
 
@@ -2131,8 +2091,6 @@ Al disponer el fiscal el sobreseimiento provisional revoca la resolución que se
 
 1. En el auto en que se disponga el sobreseimiento condicionado, provisional o definitivo, el fiscal, magistrado o el juez, según el caso, resuelve sobre lo ocupado como piezas de convicción, de acuerdo con las reglas establecidas en el Artículo 229. 2. En los asuntos en que se acuerde el sobreseimiento provisional del expediente, el fiscal describe detalladamente en acta o fija, cuando lo estime conveniente, por medios fotográficos, fílmicos u otros, las piezas de convicción a que corresponda dar alguno de los destinos a que se refiere el artículo señalado en el apartado que antecede.
 
-7 de diciembre de 2021
-
 ### CAPÍTULO II
 
 SOBRESEIMIENTO CONDICIONADO
@@ -2161,7 +2119,7 @@ SOBRESEIMIENTO PROVISIONAL
 
 1. El sobreseimiento provisional tiene carácter temporal y permite abrir de nuevo el proceso, siempre que surjan nuevos elementos o haya méritos para ello, o
 
-7 de diciembre de 2021 sean identificados los presuntos responsables del delito, reservándose exclusivamente al fiscal la puesta en curso del proceso. 2. Procede el sobreseimiento provisional cuando: a) No resulte suficientemente justificada la perpetración del delito que haya dado motivo a la formación del expediente; b) resulte haberse cometido un delito y no haya motivos suficientes para acusar a determinada o determinadas personas como autores, partícipes o cómplices.
+sean identificados los presuntos responsables del delito, reservándose exclusivamente al fiscal la puesta en curso del proceso. 2. Procede el sobreseimiento provisional cuando: a) No resulte suficientemente justificada la perpetración del delito que haya dado motivo a la formación del expediente; b) resulte haberse cometido un delito y no haya motivos suficientes para acusar a determinada o determinadas personas como autores, partícipes o cómplices.
 
 ### CAPÍTULO IV
 
@@ -2191,7 +2149,7 @@ CAUSAS DE LOS ARTÍCULOS DE PREVIO Y ESPECIAL PRONUNCIAMIENTO
 
 Son causas de los artículos de previo y especial pronunciamiento las siguientes: a) Falta de competencia; b) falta de autorización para procesar o proceder; c) cosa juzgada;
 
-7 de diciembre de 2021 d) prescripción de la acción penal; e) amnistía; f) nulidad de las actuaciones; g) existencia de medios de pruebas obtenidos violando lo establecido; h) cuando de forma separada existan varios procesos pendientes sobre una persona por la comisión de una o varias acciones delictivas constitutivas de un mismo delito o de delitos conexos; i) falta de la denuncia de la persona legitimada para formularla en los casos en que, de acuerdo con la ley, constituye un requisito para proceder.
+d) prescripción de la acción penal; e) amnistía; f) nulidad de las actuaciones; g) existencia de medios de pruebas obtenidos violando lo establecido; h) cuando de forma separada existan varios procesos pendientes sobre una persona por la comisión de una o varias acciones delictivas constitutivas de un mismo delito o de delitos conexos; i) falta de la denuncia de la persona legitimada para formularla en los casos en que, de acuerdo con la ley, constituye un requisito para proceder.
 
 ###### Artículo 429
 
@@ -2217,7 +2175,7 @@ Cuando se admita alguna de las causales de artículos de previo y especial pronu
 
 1. Contra el auto que resuelve la cuestión de falta de competencia se puede interponer recurso ante el órgano que, conforme con lo dispuesto en esta Ley, sea el encargado de dirimir las cuestiones de competencia que se susciten entre los tribunales. 2. Contra el auto que desestime las cuestiones comprendidas en el Artículo 428, incisos b), g) e i) de esta Ley, procede recurso de súplica;
 
-7 de diciembre de 2021 3. Contra el auto que admita las cuestiones comprendidas en el Artículo 428, incisos c), d) y e) se puede interponer el recurso que corresponda; contra el que las desestime, no se da recurso alguno, pero la parte que la propuso puede reproducirla en su escrito de calificación para su decisión en la sentencia definitiva. 4. En caso de desestimarse las nulidades previstas en el Artículo 428, inciso f), la parte que la propuso puede alegarlas en el recurso que establezca contra la sentencia que resuelva el asunto. 5. Desestimadas definitivamente las cuestiones de artículos de previo y especial pronunciamiento, en correspondencia con esta Ley, el tribunal devuelve la causa a la parte que la haya propuesto para que formule conclusiones dentro del resto del plazo concedido para evacuarlas.
+3. Contra el auto que admita las cuestiones comprendidas en el Artículo 428, incisos c), d) y e) se puede interponer el recurso que corresponda; contra el que las desestime, no se da recurso alguno, pero la parte que la propuso puede reproducirla en su escrito de calificación para su decisión en la sentencia definitiva. 4. En caso de desestimarse las nulidades previstas en el Artículo 428, inciso f), la parte que la propuso puede alegarlas en el recurso que establezca contra la sentencia que resuelva el asunto. 5. Desestimadas definitivamente las cuestiones de artículos de previo y especial pronunciamiento, en correspondencia con esta Ley, el tribunal devuelve la causa a la parte que la haya propuesto para que formule conclusiones dentro del resto del plazo concedido para evacuarlas.
 
 ## TÍTULO IV
 
@@ -2255,7 +2213,7 @@ ACCIÓN CIVIL DERIVADA DEL DELITO
 
 1. El fiscal, durante la fase preparatoria e intermedia a su cargo, y el tribunal, durante la fase judicial y antes de dictar sentencia, pueden aprobar acuerdos reparatorios.
 
-7 de diciembre de 2021 2. A tales efectos, el fiscal o el tribunal verifican que quienes concurran al acuerdo hayan prestado su consentimiento en forma libre y con pleno conocimiento de sus derechos. 3. El acuerdo reparatorio se acredita por la autoridad, según la fase, mediante resolución que tendrá fuerza ejecutiva en la vía civil.
+2. A tales efectos, el fiscal o el tribunal verifican que quienes concurran al acuerdo hayan prestado su consentimiento en forma libre y con pleno conocimiento de sus derechos. 3. El acuerdo reparatorio se acredita por la autoridad, según la fase, mediante resolución que tendrá fuerza ejecutiva en la vía civil.
 
 ###### Artículo 441
 
@@ -2289,8 +2247,6 @@ Conclusiones provisionales acusatorias
 
 El fiscal y, en su caso el acusador particular o privado, solicita al tribunal competente que se abra el proceso a juicio oral, mediante escrito en el que formula sus conclusiones provisionales acusatorias.
 
-7 de diciembre de 2021
-
 ###### Artículo 447
 
 Las conclusiones provisionales acusatorias se redactan de forma numerada y en los términos siguientes: Primera: La descripción clara y precisa de los hechos y de todos los aspectos esenciales con trascendencia jurídica al resto del escrito acusatorio. Segunda: La calificación legal de los hechos que se tipifican como delito y las normas no penales aplicables; las cuestiones relativas a la continuidad delictiva, la conexidad, el elemento subjetivo y el grado de realización del delito. Tercera: La calificación legal del concepto de la intervención de los acusados. Cuarta: Las circunstancias atenuantes, agravantes, reglas de adecuación y eximentes de la responsabilidad penal que concurren. Quinta: Las sanciones principales y accesorias que se solicite imponer al acusado y las medidas de seguridad que, en su caso, deban imponerse.
@@ -2311,7 +2267,7 @@ Se pueden formular dos o más conclusiones alternativas sobre cada uno de los pu
 
 1. Cuando alguno de los testigos sea menor de dieciocho años de edad, el fiscal propone su exploración o declaración, según el caso, en el acto del juicio oral, solamente cuando resulte imprescindible, sobre todo si se trata de menores de doce años, optando por proponer como prueba documental la filmación de la exploración realizada durante la fase investigativa o, en su defecto, la lectura del acta que contiene la referida exploración, para lo cual argumenta las razones que fundamentan su solicitud y tiene en cuenta los criterios siguientes: a) No afectar la salud del menor de edad; b) evitar su victimización; c) importancia del testimonio; d) si es suficiente la filmación de la exploración, de existir;
 
-7 de diciembre de 2021 e) opinión del facultativo que atendió al menor de edad; f) propuesta y argumentos de las partes. 2. Iguales previsiones a las consignadas en el apartado que antecede se adoptan de estar en presencia de un hecho de violencia de género o familiar, con el objetivo de preservar la salud psíquica de la víctima o el perjudicado.
+e) opinión del facultativo que atendió al menor de edad; f) propuesta y argumentos de las partes. 2. Iguales previsiones a las consignadas en el apartado que antecede se adoptan de estar en presencia de un hecho de violencia de género o familiar, con el objetivo de preservar la salud psíquica de la víctima o el perjudicado.
 
 ###### Artículo 452
 
@@ -2333,7 +2289,7 @@ Actuación del tribunal
 
 1. Presentado el expediente de fase preparatoria con la solicitud de apertura a juicio oral o de sobreseimiento definitivo, el magistrado o juez dispone de un plazo de siete días para comprobar si se han cumplido las exigencias establecidas en esta Ley y puede disponer la devolución de las actuaciones al fiscal, si del estudio del expediente advierte que: a) Se ha quebrantado en la tramitación de la fase preparatoria alguna de las formalidades del procedimiento, que debe ser causa de nulidad; b) es necesario ampliar las investigaciones; c) los hechos narrados en las conclusiones provisionales acusatorias o en la solicitud de sobreseimiento definitivo no se corresponden con los investigados en el expediente, siempre que pueda tener trascendencia al fallo. 2. En el supuesto previsto en el apartado a), el magistrado o juez devuelve al fiscal el expediente señalándole el quebrantamiento padecido, que debe ser causa de nulidad, con indicación expresa de los preceptos infringidos. 3. En el supuesto previsto en el apartado b), señala, de forma concreta y precisa, las investigaciones que se requieren y las diligencias que deben practicarse. 4. En el supuesto previsto en el apartado c), el magistrado o juez lo devuelve al fiscal, señalándole concretamente los puntos contradictorios y en qué consiste la falta de correspondencia entre lo investigado y el hecho imputado, haciendo referencia a las diligencias o acciones de instrucción que al respecto constan en las actuaciones.
 
-7 de diciembre de 2021 5. En los supuestos previstos en los apartados 3 y 4 de este artículo, el fiscal, por sí mismo o a través del instructor penal, subsana el quebrantamiento o practica las diligencias omitidas y otras que en ese momento estime necesarias, según corresponda.
+5. En los supuestos previstos en los apartados 3 y 4 de este artículo, el fiscal, por sí mismo o a través del instructor penal, subsana el quebrantamiento o practica las diligencias omitidas y otras que en ese momento estime necesarias, según corresponda.
 
 ###### Artículo 456
 
@@ -2350,8 +2306,6 @@ Actuación del tribunal
 ###### Artículo 459
 
 1. Formuladas las conclusiones provisionales acusatorias por el fiscal, el magistrado o juez, de estimar completas las diligencias necesarias para proceder, dispone la radicación de causa y su apertura a juicio oral teniendo por hecha la calificación legal del hecho, y le da traslado a la víctima o al perjudicado, o a su defensor, para que, en un plazo de cinco días, se adhiera a la pretensión resarcitoria presentada por el fiscal, la renuncie, actúe como coadyuvante del fiscal o ejercite la acción civil de forma independiente. 2. Cuando decida ejercitar la acción civil de manera independiente o actuar como coadyuvante del fiscal, en ese propio plazo designa defensor, de no tenerlo nombrado. 3. Si decursado el plazo concedido a la víctima o el perjudicado no contesta, se le tiene por conforme con el pronunciamiento realizado por el fiscal sobre responsabilidad civil. 4. El escrito en que sostenga la acción civil de manera independiente, se ajusta a lo establecido en los artículos 448 y 450 de la presente Ley, incorporando la primera de las conclusiones en relación con los hechos vinculados con la responsabilidad civil, si difiere de lo narrado por el fiscal; cuando se persone como coadyuvante de este, además de los preceptos anteriores, se rige por el Artículo 447 de esta Ley y reafirma la postura asumida por la acusación.
-
-7 de diciembre de 2021
 
 ###### Artículo 460
 
@@ -2377,7 +2331,7 @@ Transcurrido el plazo a que se refiere el artículo anterior sin que el acusado 
 
 1. Presentados los escritos de calificación, el magistrado o juez remite en plazo de dos días, la causa al tribunal que realizará el juicio, el que dentro de los cinco días siguientes de recibidas las actuaciones, admite las pruebas que considere pertinentes, rechaza las demás, dispone de oficio las oportunas y señala el juicio.
 
-7 de diciembre de 2021 2. Contra el auto que admita pruebas o disponga practicar las propuestas en las conclusiones provisionales no procede recurso, sin perjuicio de poder reclamar en la impugnación que se establezca contra la sentencia que se dicte, las que fueron admitidas y no se practiquen en el juicio oral; contra el que las rechace en todo o en parte, puede interponerse recurso de súplica, sin que impida que el motivo sea retomado en el recurso que se establezca para combatir la sentencia que se dicte. 3. En el acto de notificación del auto de admisión o rechazo de pruebas y señalamiento del juicio oral, se entrega a las partes las copias de las conclusiones provisionales de los defensores.
+2. Contra el auto que admita pruebas o disponga practicar las propuestas en las conclusiones provisionales no procede recurso, sin perjuicio de poder reclamar en la impugnación que se establezca contra la sentencia que se dicte, las que fueron admitidas y no se practiquen en el juicio oral; contra el que las rechace en todo o en parte, puede interponerse recurso de súplica, sin que impida que el motivo sea retomado en el recurso que se establezca para combatir la sentencia que se dicte. 3. En el acto de notificación del auto de admisión o rechazo de pruebas y señalamiento del juicio oral, se entrega a las partes las copias de las conclusiones provisionales de los defensores.
 
 ###### Artículo 466
 
@@ -2411,7 +2365,7 @@ FORMALIDADES DEL ACTO DEL JUICIO ORAL
 
 1. Los juicios se inician en la fecha y hora señaladas; cuando no sea posible, el tribunal constituido explica las razones que impiden iniciar la sesión. 2. Cuando el juicio se realice por videoconferencia, en la sala donde no esté presente el tribunal estará un juez de ese territorio y el secretario judicial, a fin de garantizar la identificación de los comparecientes, el cumplimiento de los procedimientos legales, de la disciplina y de las indicaciones del tribunal.
 
-7 de diciembre de 2021 3. Si el acusado y el tercero civilmente responsable o sus defensores se encuentran en sedes diferentes, el tribunal adopta las medidas necesarias para facilitar la comunicación entre ambos cuando lo soliciten.
+3. Si el acusado y el tercero civilmente responsable o sus defensores se encuentran en sedes diferentes, el tribunal adopta las medidas necesarias para facilitar la comunicación entre ambos cuando lo soliciten.
 
 ###### Artículo 471
 
@@ -2445,7 +2399,7 @@ PUBLICIDAD DE LOS DEBATES
 
 1. El juicio oral es público a menos que razones de seguridad nacional, moralidad, orden público o el respeto debido a la víctima o al perjudicado, o a sus familiares, aconsejen celebrarlo a puertas cerradas; si la celebración del juicio fuera por videoconferencia, la publicidad se garantiza en todas las sedes que intervienen en el acto público, creando las condiciones necesarias para el acceso del público. 2. Solo asisten a las sesiones de los juicios celebrados a puertas cerradas, las partes, sus representantes, el personal auxiliar y las personas autorizadas por el tribunal; esta decisión puede ser adoptada de oficio o a instancia de parte, antes de comenzar el acto o en cualquier estado del mismo, haciendo constar en el acta las razones en que apoya esa decisión.
 
-7 de diciembre de 2021 3. Cuando razones de interés público lo aconsejen, se puede autorizar el acceso de los medios de comunicación, con la obligación de respetar la identidad e integridad moral del acusado, la garantía de la presunción de inocencia y el resto de los principios que rigen el debido proceso. 4. Si en el juicio oral participa un acusado menor de dieciocho años, el acto puede hacerse en privado, cuando así lo solicite él, o la persona que lo acompañe, su defensor o el fiscal; este acto se celebra con la presencia de un público previamente autorizado por el tribunal
+3. Cuando razones de interés público lo aconsejen, se puede autorizar el acceso de los medios de comunicación, con la obligación de respetar la identidad e integridad moral del acusado, la garantía de la presunción de inocencia y el resto de los principios que rigen el debido proceso. 4. Si en el juicio oral participa un acusado menor de dieciocho años, el acto puede hacerse en privado, cuando así lo solicite él, o la persona que lo acompañe, su defensor o el fiscal; este acto se celebra con la presencia de un público previamente autorizado por el tribunal
 
 ### CAPÍTULO III
 
@@ -2491,7 +2445,7 @@ ACTOS DE INICIO DEL JUICIO ORAL
 
 1. El secretario auxiliar, a la hora prevista, anuncia la entrada del tribunal y los nombres y apellidos de sus miembros; el presidente declara abierta la sesión y hace las prevenciones y requerimientos sobre la disciplina, que deben prevalecer durante el acto.
 
-7 de diciembre de 2021 2. El secretario auxiliar informa los datos del proceso sobre el que versa el juicio oral y anuncia la ubicación de las piezas de convicción, de ser el caso.
+2. El secretario auxiliar informa los datos del proceso sobre el que versa el juicio oral y anuncia la ubicación de las piezas de convicción, de ser el caso.
 
 ###### Artículo 487
 
@@ -2516,8 +2470,6 @@ CONFORMIDAD CON LA ACUSACIÓN
 ###### Artículo 491
 
 Lo dispuesto en este capítulo no es de aplicación cuando el delito prevea la sanción de privación perpetua de libertad o muerte, o cuando implique un menoscabo de los derechos y garantías constitucionalmente reconocidos para el conforme, o genere graves perjuicios a los intereses estatales, o se lesionen derechos de terceros, con especial énfasis en personas protegidas por su situación de vulnerabilidad.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO VI
 
@@ -2547,7 +2499,7 @@ El presidente, de considerarlo pertinente, puede solicitar al acusado, durante e
 
 1. De atribuirse en la calificación responsabilidad civil, al tercero civilmente responsable le asiste el mismo derecho que al acusado para prestar o no declaración, en los términos expresados en los artículos anteriores.
 
-7 de diciembre de 2021 2. No es obligatoria la comparecencia de la persona a quien solo se atribuya responsabilidad civil, pero es indispensable su citación para dar comienzo al juicio oral; su falta de asistencia injustificada a una de las sesiones dispensa de la necesidad de tal citación para las que sucesivamente hayan de tener lugar. 3. No obstante, es necesario para la celebración del juicio la presencia del defensor designado o, en su defecto, el tribunal le designa, entre los presentes, defensor de oficio.
+2. No es obligatoria la comparecencia de la persona a quien solo se atribuya responsabilidad civil, pero es indispensable su citación para dar comienzo al juicio oral; su falta de asistencia injustificada a una de las sesiones dispensa de la necesidad de tal citación para las que sucesivamente hayan de tener lugar. 3. No obstante, es necesario para la celebración del juicio la presencia del defensor designado o, en su defecto, el tribunal le designa, entre los presentes, defensor de oficio.
 
 #### SECCIÓN SEGUNDA
 
@@ -2589,8 +2541,6 @@ Declaración del testigo, la víctima o el perjudicado
 
 Todos los que con arreglo a esta Ley están obligados a declarar, lo hacen concurriendo ante el tribunal, sin otra excepción que las personas mencionadas en el Artículo 276, a las que se les notifica a través del Ministerio de Relaciones Exteriores la fecha de la celebración del juicio oral, por si desean prestar declaración.
 
-7 de diciembre de 2021
-
 ###### Artículo 505
 
 Una vez instruido el testigo por el presidente de la obligación de decir verdad y de la responsabilidad penal en que incurriría si falta a ella, y se le pregunta por su nombre, apellidos, lugar de nacimiento, edad, estado civil y ocupación u oficio; si conoce al acusado, o no y al acusador particular o privado, en su caso; a la víctima o el perjudicado, al tercero civilmente responsable y si tiene con ellos relaciones de parentesco, amistad, enemistad o de otra índole; si tiene interés personal en el asunto, y en caso afirmativo, en qué consiste; se procede a su interrogatorio por la parte que lo propuso, por las demás partes y por el tribunal, y a ser repreguntado por los que lo soliciten.
@@ -2627,7 +2577,7 @@ Cuando el testigo sea menor de dieciséis años de edad, el tribunal determina s
 
 1. Cuando resulte imprescindible la declaración de los testigos señalados en el artículo anterior, estos se examinan por vía de exploración, en un local con las condiciones necesarias y distinto a la sala de juicio, con la presencia de su representante legal, los defensores de las partes, el fiscal, el tribunal o uno de sus miembros, quienes en
 
-7 de diciembre de 2021 ese momento pueden prescindir de vestir la toga; las preguntas se realizan en un lenguaje sencillo y comprensible, a través del presidente. 2. Al concluir ese momento, se constituye nuevamente el tribunal en la sala de actos y se hace constar en acta lo acontecido.
+ese momento pueden prescindir de vestir la toga; las preguntas se realizan en un lenguaje sencillo y comprensible, a través del presidente. 2. Al concluir ese momento, se constituye nuevamente el tribunal en la sala de actos y se hace constar en acta lo acontecido.
 
 ###### Artículo 514
 
@@ -2665,7 +2615,7 @@ Prueba pericial
 
 1. Concluida la prueba testifical, el presidente anuncia la práctica de la pericial, la que se verifica con la comparecencia de los peritos. 2. No es necesaria la asistencia de los peritos al acto del juicio oral cuando el peritaje practicado y obrante en las actuaciones resulte suficiente e indubitado.
 
-7 de diciembre de 2021 3. Al acto del juicio oral, las partes pueden comparecer asistidas de auxiliares periciales en el tema que se perita, los que serán los encargados de formular el interrogatorio de los peritos, a fin de garantizar la debida contradicción.
+3. Al acto del juicio oral, las partes pueden comparecer asistidas de auxiliares periciales en el tema que se perita, los que serán los encargados de formular el interrogatorio de los peritos, a fin de garantizar la debida contradicción.
 
 ###### Artículo 522
 
@@ -2690,8 +2640,6 @@ Cuando el tribunal haya prescindido del informe oral de los peritos y como resul
 ###### Artículo 527
 
 En todo lo demás, la prueba pericial se ajusta en lo pertinente a lo dispuesto en el Libro Tercero, del Título IV, Capítulo X.
-
-7 de diciembre de 2021
 
 #### SECCIÓN QUINTA
 
@@ -2733,7 +2681,7 @@ Culminación de la práctica de pruebas
 
 1. Las partes pueden renunciar total o parcialmente a la práctica de las pruebas que hayan propuesto, pero en este caso queda al arbitrio del tribunal hacerlas suyas y practicarlas, decisión que se consigna en acta.
 
-7 de diciembre de 2021 2. Al concluirse la práctica de las pruebas en la sesión del juicio, en caso de no haber sido agotado en su totalidad el material probatorio admitido, el presidente solicita a las partes que manifiesten si interesan que se practiquen o no las propuestas pendientes y se consignan en el acta las explicaciones que den sobre el particular, de no renunciar a ellas.
+2. Al concluirse la práctica de las pruebas en la sesión del juicio, en caso de no haber sido agotado en su totalidad el material probatorio admitido, el presidente solicita a las partes que manifiesten si interesan que se practiquen o no las propuestas pendientes y se consignan en el acta las explicaciones que den sobre el particular, de no renunciar a ellas.
 
 ###### Artículo 534
 
@@ -2763,9 +2711,9 @@ SUSPENSIÓN DEL JUICIO ORAL
 
 Las sesiones del juicio oral pueden suspenderse, de oficio o a instancia de parte, cuando: 1. El tribunal deba resolver alguna cuestión incidental directamente relacionada con el hecho objeto del proceso, que le resulte imposible decidir en el acto; en este caso, agota la práctica de las pruebas que por no estar vinculadas con la cuestión incidental puedan llevarse a cabo y señala la continuación de la vista oral para una fecha no superior a diez días.
 
-7 de diciembre de 2021 2. El tribunal o alguno de sus miembros tengan que practicar alguna diligencia fuera del lugar de las sesiones; también en este caso agota la práctica de las pruebas que por no estar vinculadas con la diligencia en cuestión puedan llevarse a cabo y señala la continuación de la vista oral para una fecha no superior a quince días. 3. No comparezcan todos o algunos de los testigos o peritos de cargo y de descargo propuestos por las partes y admitidos; en este caso el tribunal procede del modo siguiente: a) Si la incomparecencia es de todos los testigos y no es aconsejable comenzar el juicio, el tribunal lo suspende y señala nuevamente para dentro de los quince días siguientes; cuando se inicie, se procede como indica el inciso 3.b); b) si la incomparecencia es de alguno o algunos de los testigos, el tribunal da inicio al juicio, procediendo a la práctica de las pruebas, sin perjuicio de la posterior suspensión del acto para continuarlo en la oportunidad que al efecto señale, dentro de los quince días siguientes. 4. Comenzado un juicio algún miembro del tribunal, el fiscal, acusador particular o privado, el defensor del acusado, de la víctima o del perjudicado, el acusado o el tercero civilmente responsable enferman repentinamente hasta el punto de no poder continuar tomando parte en aquel; en estos casos se procede del modo siguiente: a) Si el que enferma repentinamente es algún miembro del tribunal, se suspende el juicio y se señala su continuación para una fecha que no exceda de diez días; no obstante, si por la índole de la enfermedad es presumible que en ese plazo resulta imposible la asistencia del magistrado o juez, se anula la parte del juicio oral en que haya intervenido y se señala la fecha para comenzarlo de nuevo; b) si el que enferma repentinamente es el fiscal y este no puede ser reemplazado de inmediato, el tribunal hace nuevo señalamiento para una fecha que no exceda de diez días siguientes a la suspensión; igual plazo se tendrá en cuenta para el caso del acusador particular o privado; c) si el que enferma repentinamente es el defensor del acusado o del tercero civilmente responsable, el tribunal, si no puede reemplazarlo inmediatamente, con garantía de una defensa efectiva, hace nuevo señalamiento para una fecha que no exceda de diez días y dispone se instruya a un defensor de oficio en aptitud de asumir la defensa en la nueva oportunidad para el caso de que no concurra el designado u otro que pudiera nombrar el acusado en su defecto; d) si el que enferma repentinamente es el acusado, el tercero civilmente responsable, la víctima o el perjudicado erigida como parte, el tribunal suspende el juicio y señala nueva fecha para su continuación, la que no puede exceder de diez días. 5. Habiendo varios defensores, alguno no comparezca al inicio o a la continuación del juicio; en este caso, el acusado privado así de defensor, puede escogerlo entre los presentes o, en su defecto, el tribunal lo designa de entre los demás defensores, siempre que no exista incompatibilidad entre las respectivas defensas y se garantice el derecho a la defensa efectiva; de no poder resolverse de este modo, este se suspende y se señala para una fecha posterior que no exceda de cinco días y se nombra defensor de oficio. 6. Habiendo un solo acusado, este o su defensor no comparezca al inicio del acto del juicio oral o de cualquiera de sus sesiones; de igual modo cuando el incompareciente sea la víctima erigida como parte o su letrado; en estos casos se procede del modo siguiente: a) Si el incompareciente es el acusado, sea persona natural o jurídica, la víctima o el perjudicado se suspende el juicio y se dispone un nuevo señalamiento para la
+2. El tribunal o alguno de sus miembros tengan que practicar alguna diligencia fuera del lugar de las sesiones; también en este caso agota la práctica de las pruebas que por no estar vinculadas con la diligencia en cuestión puedan llevarse a cabo y señala la continuación de la vista oral para una fecha no superior a quince días. 3. No comparezcan todos o algunos de los testigos o peritos de cargo y de descargo propuestos por las partes y admitidos; en este caso el tribunal procede del modo siguiente: a) Si la incomparecencia es de todos los testigos y no es aconsejable comenzar el juicio, el tribunal lo suspende y señala nuevamente para dentro de los quince días siguientes; cuando se inicie, se procede como indica el inciso 3.b); b) si la incomparecencia es de alguno o algunos de los testigos, el tribunal da inicio al juicio, procediendo a la práctica de las pruebas, sin perjuicio de la posterior suspensión del acto para continuarlo en la oportunidad que al efecto señale, dentro de los quince días siguientes. 4. Comenzado un juicio algún miembro del tribunal, el fiscal, acusador particular o privado, el defensor del acusado, de la víctima o del perjudicado, el acusado o el tercero civilmente responsable enferman repentinamente hasta el punto de no poder continuar tomando parte en aquel; en estos casos se procede del modo siguiente: a) Si el que enferma repentinamente es algún miembro del tribunal, se suspende el juicio y se señala su continuación para una fecha que no exceda de diez días; no obstante, si por la índole de la enfermedad es presumible que en ese plazo resulta imposible la asistencia del magistrado o juez, se anula la parte del juicio oral en que haya intervenido y se señala la fecha para comenzarlo de nuevo; b) si el que enferma repentinamente es el fiscal y este no puede ser reemplazado de inmediato, el tribunal hace nuevo señalamiento para una fecha que no exceda de diez días siguientes a la suspensión; igual plazo se tendrá en cuenta para el caso del acusador particular o privado; c) si el que enferma repentinamente es el defensor del acusado o del tercero civilmente responsable, el tribunal, si no puede reemplazarlo inmediatamente, con garantía de una defensa efectiva, hace nuevo señalamiento para una fecha que no exceda de diez días y dispone se instruya a un defensor de oficio en aptitud de asumir la defensa en la nueva oportunidad para el caso de que no concurra el designado u otro que pudiera nombrar el acusado en su defecto; d) si el que enferma repentinamente es el acusado, el tercero civilmente responsable, la víctima o el perjudicado erigida como parte, el tribunal suspende el juicio y señala nueva fecha para su continuación, la que no puede exceder de diez días. 5. Habiendo varios defensores, alguno no comparezca al inicio o a la continuación del juicio; en este caso, el acusado privado así de defensor, puede escogerlo entre los presentes o, en su defecto, el tribunal lo designa de entre los demás defensores, siempre que no exista incompatibilidad entre las respectivas defensas y se garantice el derecho a la defensa efectiva; de no poder resolverse de este modo, este se suspende y se señala para una fecha posterior que no exceda de cinco días y se nombra defensor de oficio. 6. Habiendo un solo acusado, este o su defensor no comparezca al inicio del acto del juicio oral o de cualquiera de sus sesiones; de igual modo cuando el incompareciente sea la víctima erigida como parte o su letrado; en estos casos se procede del modo siguiente: a) Si el incompareciente es el acusado, sea persona natural o jurídica, la víctima o el perjudicado se suspende el juicio y se dispone un nuevo señalamiento para la
 
-7 de diciembre de 2021 celebración o continuación de este que no puede exceder del plazo de veinte días, con independencia de las demás medidas que en el orden procesal pueda adoptar; b) si el incompareciente es el defensor del acusado, sea persona natural o jurídica, o de la víctima o el perjudicado constituida como parte, se suspende el juicio y se dispone un nuevo señalamiento para la celebración o continuación de este dentro de un plazo de cinco días; c) si el acusado es una persona jurídica que comparece con su defensor, y el incompareciente, sin causa justificada, es su representante, se efectúa el acto de juicio oral. 7. Habiendo varios acusados, alguno no comparezca, en cuyo caso: a) Si el tribunal estima que el juicio puede celebrarse sin la presencia del incompareciente, se efectúa respecto a los que hayan concurrido con sus defensores, sin perjuicio de fijar nueva fecha para llevar a cabo el de los que no hayan comparecido; b) si el incompareciente se encuentra imposibilitado de concurrir por más de treinta días, puede disponer que se celebre el juicio, constituyéndose el tribunal en el lugar en que dicho acusado se encuentre, previo aviso al tribunal de la jurisdicción del lugar en que habrá de constituirse, si fuera distinto. 8. Revelaciones o retractaciones inesperadas produzcan alteraciones sustanciales en el juicio, haciendo necesarios nuevos elementos de prueba o alguna sumaria instrucción suplementaria; la información suplementaria tiene como fin único el esclarecimiento de algún hecho nuevo e insospechado, vinculado directamente al hecho que constituye la base de la acusación, de manera que influya en la calificación legal o implique alguna nueva responsabilidad relacionada con el hecho mismo y con la atribuida al acusado. 9. El acusado, durante el ejercicio de su derecho a la defensa por sí mismo, asume una actitud hostil e irrespetuosa, en cuyo caso si el tribunal dispone el cese del ejercicio de esta función, lo requiere para que designe un defensor de su elección entre los demás defensores, y en caso de no resolverse de este modo, este se suspende y se señala para una fecha posterior que no exceda de cinco días y se nombra defensor de oficio.
+celebración o continuación de este que no puede exceder del plazo de veinte días, con independencia de las demás medidas que en el orden procesal pueda adoptar; b) si el incompareciente es el defensor del acusado, sea persona natural o jurídica, o de la víctima o el perjudicado constituida como parte, se suspende el juicio y se dispone un nuevo señalamiento para la celebración o continuación de este dentro de un plazo de cinco días; c) si el acusado es una persona jurídica que comparece con su defensor, y el incompareciente, sin causa justificada, es su representante, se efectúa el acto de juicio oral. 7. Habiendo varios acusados, alguno no comparezca, en cuyo caso: a) Si el tribunal estima que el juicio puede celebrarse sin la presencia del incompareciente, se efectúa respecto a los que hayan concurrido con sus defensores, sin perjuicio de fijar nueva fecha para llevar a cabo el de los que no hayan comparecido; b) si el incompareciente se encuentra imposibilitado de concurrir por más de treinta días, puede disponer que se celebre el juicio, constituyéndose el tribunal en el lugar en que dicho acusado se encuentre, previo aviso al tribunal de la jurisdicción del lugar en que habrá de constituirse, si fuera distinto. 8. Revelaciones o retractaciones inesperadas produzcan alteraciones sustanciales en el juicio, haciendo necesarios nuevos elementos de prueba o alguna sumaria instrucción suplementaria; la información suplementaria tiene como fin único el esclarecimiento de algún hecho nuevo e insospechado, vinculado directamente al hecho que constituye la base de la acusación, de manera que influya en la calificación legal o implique alguna nueva responsabilidad relacionada con el hecho mismo y con la atribuida al acusado. 9. El acusado, durante el ejercicio de su derecho a la defensa por sí mismo, asume una actitud hostil e irrespetuosa, en cuyo caso si el tribunal dispone el cese del ejercicio de esta función, lo requiere para que designe un defensor de su elección entre los demás defensores, y en caso de no resolverse de este modo, este se suspende y se señala para una fecha posterior que no exceda de cinco días y se nombra defensor de oficio.
 
 ###### Artículo 539
 
@@ -2783,7 +2731,7 @@ Si por alguno de los motivos previstos en esta Ley debe prolongarse la suspensi�
 
 1. Cuando el acto del juicio oral se suspenda por las revelaciones o retractaciones inesperadas a las que se refiere el Artículo 538, apartado 8 de esta Ley, el tribunal, de oficio o a instancia de la parte acusadora dispone la práctica de nuevas diligencias de prueba o alguna sumaria instrucción suplementaria, lo que comunica por escrito al fiscal para su práctica. 2. Las nuevas diligencias de prueba o la sumaria instrucción suplementaria se realizan en un plazo que no exceda de veinte días hábiles contados a partir del momento en que el fiscal recibe la correspondiente comunicación del tribunal y hasta el momento en que se concluye la instrucción suplementaria o la práctica de las respectivas pruebas.
 
-7 de diciembre de 2021 3. El presidente hace consignar en el acta lo resuelto y se procede a firmar por los magistrados, jueces, el fiscal y el resto de los representantes de las partes, que disponen de un plazo de dos días para presentar al tribunal las pruebas que proponen para sostener sus pretensiones, el que remite lo dispuesto al fiscal en un plazo que no exceda de tres días.
+3. El presidente hace consignar en el acta lo resuelto y se procede a firmar por los magistrados, jueces, el fiscal y el resto de los representantes de las partes, que disponen de un plazo de dos días para presentar al tribunal las pruebas que proponen para sostener sus pretensiones, el que remite lo dispuesto al fiscal en un plazo que no exceda de tres días.
 
 ###### Artículo 543
 
@@ -2809,7 +2757,7 @@ CONCLUSIONES DEFINITIVAS
 
 1. Formuladas las conclusiones definitivas por las partes y antes de que rindan oralmente sus informes, si el tribunal entiende que, del resultado de las pruebas practicadas y teniendo en cuenta los hechos imputados por la acusación, se ha omitido algún elemento o circunstancia que, sin alterar sustancialmente los hechos, puede afectar la calificación del delito, o se ha incurrido en error en cuanto a esta o en el grado de intervención del acusado, o en la concurrencia de circunstancias agravantes de la responsabilidad penal, o el acusado merece sanción accesoria o incurre en responsabilidad civil o varía la cuantía en su perjuicio, el presidente puede emplear la fórmula siguiente: ¨Sin que sea prejuzgar el fallo sobre lo planteado por la acusación y la defensa en sus conclusiones definitivas, el tribunal invita a las partes a que lo ilustren acerca de los particulares siguientes, si: En el hecho justiciable se ha omitido incluir alguno de los elementos no esenciales siguientes: a) El hecho justiciable constituye el delito de...; b) la intervención del acusado lo ha sido en concepto de...; c) concurre la circunstancia agravante de...; d) procede imponer la sanción accesoria consistente en…; e) es exigible responsabilidad civil o procede variar la cuantía en su perjuicio”. 2. El tribunal, al emplear la fórmula, señala concretamente cuáles de los particulares taxativamente enumerados incluye en ella.
 
-7 de diciembre de 2021 3. También puede emplear dicha fórmula cuando la parte acusadora retire la acusación o cuando entienda que procede imponer una sanción más grave que la solicitada.
+3. También puede emplear dicha fórmula cuando la parte acusadora retire la acusación o cuando entienda que procede imponer una sanción más grave que la solicitada.
 
 ###### Artículo 547
 
@@ -2855,8 +2803,6 @@ CULMINACIÓN DEL JUICIO ORAL
 
 Al concluir de exponer el acusado y el tercero civilmente responsable lo que en su defensa consideren necesario, el presidente declara el juicio concluso para sentencia, si la complejidad del caso lo requiere, instruye a los acusados y demás partes acerca de la forma en que se les notificará la sentencia, declara concluida la sesión y dispone la firma del acta conforme a lo establecido en el Artículo 473 de esta Ley.
 
-7 de diciembre de 2021
-
 ###### Artículo 555
 
 El tribunal, sin declarar el proceso concluso para sentencia, puede deliberar, cuando el caso lo permita, y dar a conocer el fallo acordado, sin que ello implique la notificación de la sentencia, que se realiza por escrito; luego de lo que declara el juicio concluido y se procede conforme al Artículo 473 de esta Ley.
@@ -2889,7 +2835,7 @@ En el acta que se extiende de la deliberación se consigna de modo sucinto cada 
 
 1. Las sentencias se acuerdan por mayoría de votos de los magistrados y jueces que hayan juzgado el caso.
 
-7 de diciembre de 2021 2. Cuando en la votación no resulte mayoría suficiente sobre los pronunciamientos que debe contener la decisión que haya de adoptarse, se procede a una segunda discusión y votación; y en el supuesto de que no se logre de esta manera la mayoría, se realiza una tercera votación sobre los dos criterios más favorables al acusado; en caso de duda, la determinación de cuáles son los dos criterios más favorables al acusado se decide por mayoría.
+2. Cuando en la votación no resulte mayoría suficiente sobre los pronunciamientos que debe contener la decisión que haya de adoptarse, se procede a una segunda discusión y votación; y en el supuesto de que no se logre de esta manera la mayoría, se realiza una tercera votación sobre los dos criterios más favorables al acusado; en caso de duda, la determinación de cuáles son los dos criterios más favorables al acusado se decide por mayoría.
 
 ###### Artículo 561
 
@@ -2915,7 +2861,7 @@ LAS SENTENCIAS
 
 1. En el momento de dictar sentencia, al tribunal le está prohibido: a) Sancionar por un delito más grave que el que haya sido calificado por la acusación; b) apreciar circunstancias agravantes no comprendidas en ella o reglas adecuativas agravatorias no solicitadas; c) modificar la calificación de la intervención de un acusado en concepto que conlleve mayor gravedad que el que la imputación haya sostenido; d) agravar el concepto de la acusación en cuanto al grado de realización del delito; e) imponer sanción más grave que la solicitada por el acusador; f) dictar sanción accesoria no solicitada por la acusación, a menos que sea preceptiva; y g) declarar responsabilidad civil no imputada o variar la cuantía en perjuicio.
 
-7 de diciembre de 2021 2. No obstante, si el tribunal hizo uso de la fórmula a que se refiere el Artículo 546, puede dictar sentencia conforme con su contenido.
+2. No obstante, si el tribunal hizo uso de la fórmula a que se refiere el Artículo 546, puede dictar sentencia conforme con su contenido.
 
 ###### Artículo 566
 
@@ -2929,9 +2875,9 @@ Cuando, después de celebrado el juicio oral, el tribunal entienda que el hecho 
 
 La sentencia que se dicta en primera instancia en el procedimiento ordinario se redacta con sujeción a las reglas siguientes: 1. En el encabezamiento se expresa: a) La identificación del tribunal actuante, magistrados, en su caso, y jueces que lo integran, el lugar y la fecha en que se dicta, número y año de la causa y del expediente de fase preparatoria, y el delito o delitos que hayan dado lugar a la formación de la causa; b) cuando los acusados sean personas naturales, sus nombres, apellidos, sobrenombres y apodos con que son conocidos, lugar de nacimiento, ciudadanía, edad al momento del juicio, número de identidad o pasaporte, nombres de los padres, estado civil, nivel de escolaridad, ocupación y domicilio o paradero, y en su defecto, las circunstancias con que hayan figurado en la causa; asimismo, se consignan los nombres y apellidos del defensor y la medida cautelar a que se encuentra sujeto cada acusado al momento del juicio; c) si es una persona jurídica la que comparece como acusada, se identifica por el nombre o denominación con que aparece inscripta en el registro oficial correspondiente, su código y domicilio social; se consignan los datos de la escritura pública mediante la cual fue constituida y los del registro mercantil correspondiente, su capital social, cuentas bancarias y cualquier otro dato que resulte necesario; además, se identifica con similares datos a los del párrafo anterior, a la persona natural que ostenta su representación legal en el proceso; los nombres y apellidos del defensor y la medida cautelar a que se encuentra sujeta al momento del juicio, si la hay; d) si los acusados fueron juzgados en ausencia, así se consigna en esta parte de la sentencia;
 
-7 de diciembre de 2021 e) los nombres y apellidos del fiscal actuante, o del acusador particular o del querellante; en cuanto a los dos últimos, además, se describen las restantes generales referidas con anterioridad, con precisión del letrado designado; f) el nombre y demás datos del tercero civilmente responsable, de la víctima o el perjudicado y de sus representantes; y g) el nombre y los apellidos del magistrado o juez ponente. 2. Se exponen: a) La síntesis de las conclusiones definitivas del fiscal, del acusador particular, del querellante o del actor civil, que comprenden los extremos polémicos alegados por estos y los que hubieran sido modificados durante el juicio oral; b) la síntesis de las conclusiones del defensor; de ser varios defensores, acusadores particulares, querellantes o actores civiles, se emplean párrafos separados para cada uno de ellos; c) el modo en que se aplicó por el tribunal la fórmula del Artículo 546 de esta Ley; d) los hechos que están enlazados con las cuestiones que se han de resolver en el fallo, con declaración expresa y terminante de los que se consideren probados relatados con claridad y concreción; esta disposición se observa, aunque la sentencia fuere absolutoria, si la parte acusadora hubiera mantenido la imputación; e) la valoración de las pruebas que sustentan el hecho declarado probado, argumentando la convicción y exponiendo los motivos por los cuales el juzgador acoge unas y rechaza otras y los fundamentos que la sostienen, sin referencia alguna a las que no fueron admitidas o practicadas en el juicio oral; 3. Los fundamentos de derecho aplicables, en cuanto a: a) La calificación legal de los hechos probados y los relativos al elemento subjetivo del delito, al grado de consumación y al concurso o conexidad delictiva; b) la calificación de la intervención de cada acusado en cada uno de los delitos cometidos; c) la calificación de las circunstancias agravantes, atenuantes o eximentes de la responsabilidad penal que concurran; d) la responsabilidad civil en que hubieran incurrido los acusados o el tercero civilmente responsable, su fundamento legal y el de la forma de resarcimiento; e) la fundamentación legal de la adecuación de la sanción principal a imponer, con señalamiento de las circunstancias de aplicación personal que concurran y cualesquiera otros elementos que el tribunal haya tomado en cuenta para acordarla; f) los fundamentos de derecho de las sanciones accesorias que se determinen y, en su caso, de la adecuación de su medida y de las restricciones migratorias. 4. En relación al apartado anterior, cuando existan aspectos polémicos para la formación de convicción, la decisión se argumenta. 5. En la parte dispositiva: a) Se identifica al acusado o los acusados por sus nombres y apellidos, se menciona el delito o delitos de modo específico por el título oficial del tipo, su grado de consumación, en caso de actos preparatorios o tentativa; si es cometido por imprudencia, cuando la tipicidad pueda ejecutarse también intencionalmente y viceversa, y el concepto en que el acusado intervino en este; se individualiza en párrafos separados con relación a cada uno de los acusados las sanciones principales y la conjunta, en su caso, y las accesorias impuestas por cada delito, y
+e) los nombres y apellidos del fiscal actuante, o del acusador particular o del querellante; en cuanto a los dos últimos, además, se describen las restantes generales referidas con anterioridad, con precisión del letrado designado; f) el nombre y demás datos del tercero civilmente responsable, de la víctima o el perjudicado y de sus representantes; y g) el nombre y los apellidos del magistrado o juez ponente. 2. Se exponen: a) La síntesis de las conclusiones definitivas del fiscal, del acusador particular, del querellante o del actor civil, que comprenden los extremos polémicos alegados por estos y los que hubieran sido modificados durante el juicio oral; b) la síntesis de las conclusiones del defensor; de ser varios defensores, acusadores particulares, querellantes o actores civiles, se emplean párrafos separados para cada uno de ellos; c) el modo en que se aplicó por el tribunal la fórmula del Artículo 546 de esta Ley; d) los hechos que están enlazados con las cuestiones que se han de resolver en el fallo, con declaración expresa y terminante de los que se consideren probados relatados con claridad y concreción; esta disposición se observa, aunque la sentencia fuere absolutoria, si la parte acusadora hubiera mantenido la imputación; e) la valoración de las pruebas que sustentan el hecho declarado probado, argumentando la convicción y exponiendo los motivos por los cuales el juzgador acoge unas y rechaza otras y los fundamentos que la sostienen, sin referencia alguna a las que no fueron admitidas o practicadas en el juicio oral; 3. Los fundamentos de derecho aplicables, en cuanto a: a) La calificación legal de los hechos probados y los relativos al elemento subjetivo del delito, al grado de consumación y al concurso o conexidad delictiva; b) la calificación de la intervención de cada acusado en cada uno de los delitos cometidos; c) la calificación de las circunstancias agravantes, atenuantes o eximentes de la responsabilidad penal que concurran; d) la responsabilidad civil en que hubieran incurrido los acusados o el tercero civilmente responsable, su fundamento legal y el de la forma de resarcimiento; e) la fundamentación legal de la adecuación de la sanción principal a imponer, con señalamiento de las circunstancias de aplicación personal que concurran y cualesquiera otros elementos que el tribunal haya tomado en cuenta para acordarla; f) los fundamentos de derecho de las sanciones accesorias que se determinen y, en su caso, de la adecuación de su medida y de las restricciones migratorias. 4. En relación al apartado anterior, cuando existan aspectos polémicos para la formación de convicción, la decisión se argumenta. 5. En la parte dispositiva: a) Se identifica al acusado o los acusados por sus nombres y apellidos, se menciona el delito o delitos de modo específico por el título oficial del tipo, su grado de consumación, en caso de actos preparatorios o tentativa; si es cometido por imprudencia, cuando la tipicidad pueda ejecutarse también intencionalmente y viceversa, y el concepto en que el acusado intervino en este; se individualiza en párrafos separados con relación a cada uno de los acusados las sanciones principales y la conjunta, en su caso, y las accesorias impuestas por cada delito, y
 
-7 de diciembre de 2021 se hacen los pronunciamientos relativos a la forma de cumplimiento de la sanción fijada, a la responsabilidad civil, sobre los bienes ocupados en el proceso y su destino; también sobre las medidas cautelares y los apercibimientos correspondientes a la posibilidad de recurrir la sentencia; b) en cuanto a la responsabilidad civil, se consignan los nombres y apellidos de los deudores y acreedores; en el caso de estos últimos, si fueran personas naturales se identifican por sus números de identidad y direcciones particulares; y si fueran personas jurídicas, por su denominación correcta y domicilio legal; la dirección de la oficina donde el obligado debe hacer efectivo el pago, las consecuencias jurídicas de su incumplimiento, las cuantías y modos de satisfacerlas; c) cuando sean varios deudores de un mismo acreedor, se precisan las cuotas a que están obligados cada uno, el carácter solidario de la obligación, y si se trata de varios acreedores de un mismo deudor, las que tienen derecho a percibir cada uno; también se indica si la responsabilidad civil ha sido dispuesta como condicionante para la salida del territorio nacional del sancionado; d) cuando proceda, se consigna, a los efectos de la ejecución de la sanción, que se considera al sancionado como reincidente o multirreincidente, según el caso; e) en los casos que se sancione al acusado por delitos de falsedades documentales, se dispone la nulidad del documento y se notifica al registro público correspondiente.
+se hacen los pronunciamientos relativos a la forma de cumplimiento de la sanción fijada, a la responsabilidad civil, sobre los bienes ocupados en el proceso y su destino; también sobre las medidas cautelares y los apercibimientos correspondientes a la posibilidad de recurrir la sentencia; b) en cuanto a la responsabilidad civil, se consignan los nombres y apellidos de los deudores y acreedores; en el caso de estos últimos, si fueran personas naturales se identifican por sus números de identidad y direcciones particulares; y si fueran personas jurídicas, por su denominación correcta y domicilio legal; la dirección de la oficina donde el obligado debe hacer efectivo el pago, las consecuencias jurídicas de su incumplimiento, las cuantías y modos de satisfacerlas; c) cuando sean varios deudores de un mismo acreedor, se precisan las cuotas a que están obligados cada uno, el carácter solidario de la obligación, y si se trata de varios acreedores de un mismo deudor, las que tienen derecho a percibir cada uno; también se indica si la responsabilidad civil ha sido dispuesta como condicionante para la salida del territorio nacional del sancionado; d) cuando proceda, se consigna, a los efectos de la ejecución de la sanción, que se considera al sancionado como reincidente o multirreincidente, según el caso; e) en los casos que se sancione al acusado por delitos de falsedades documentales, se dispone la nulidad del documento y se notifica al registro público correspondiente.
 
 ###### Artículo 569
 
@@ -2957,7 +2903,7 @@ DELITOS SANCIONABLES HASTA TRES AÑOS DE PRIVACIÓN DE LIBERTAD O MULTA DE HASTA
 
 1. Si del estudio del atestado remitido por el fiscal, el juez advierte que no están completas las investigaciones o existen causas de nulidad, devuelve las actuaciones a la Policía por medio del fiscal en los cinco días siguientes, excepto que el acusado se encuentre en prisión provisional, en el que lo realiza dentro de los tres días. 2. El fiscal puede adicionar a las solicitadas por el tribunal otras diligencias que considere procedente y las remite a la Policía, en el plazo de dos días, contados a partir
 
-7 de diciembre de 2021 de que las haya recibido, para que en el plazo de siete días las practique y devuelva; si este las halla adecuadas, traslada las actuaciones al tribunal, a más tardar al día siguiente. 3. Si el fiscal, al recibir las actuaciones practicadas por la Policía, no estuviera conforme con lo realizado, puede devolverlas nuevamente con las indicaciones pertinentes, y rigen en este caso los plazos señalados en el párrafo anterior.
+de que las haya recibido, para que en el plazo de siete días las practique y devuelva; si este las halla adecuadas, traslada las actuaciones al tribunal, a más tardar al día siguiente. 3. Si el fiscal, al recibir las actuaciones practicadas por la Policía, no estuviera conforme con lo realizado, puede devolverlas nuevamente con las indicaciones pertinentes, y rigen en este caso los plazos señalados en el párrafo anterior.
 
 ###### Artículo 572
 
@@ -2987,7 +2933,7 @@ La resolución que disponga el archivo de las actuaciones, una vez firme, tiene 
 
 1. El presidente del tribunal, al señalar día y hora para la celebración del juicio, dispone la citación o notificación de las personas que figuren como acusados, denunciantes, víctimas o perjudicados, terceros civilmente responsables y testigos, o con otro carácter que haga necesaria su asistencia.
 
-7 de diciembre de 2021 2. La citación del acusado, del denunciante, de la víctima o el perjudicado o del tercero civilmente responsable se practica con la prevención de que deben concurrir con las pruebas de que intenten valerse; y al acusado, a la víctima o el perjudicado y al tercero civilmente responsable, además, de que pueden hacerlo asistidos del defensor de su elección. 3. Si el acusado se encuentra asegurado con la medida cautelar de prisión provisional, el tribunal le notifica la fecha del señalamiento del juicio oral y en la diligencia de notificación hace constar los derechos y apercibimientos establecidos en el apartado anterior. 4. Si se trata de un delito sancionable de uno a tres años de privación de libertad o multa de hasta 1000 cuotas, además de lo regulado, en los apartados anteriores de este Artículo, se le hace saber al acusado en la citación o notificación que el defensor de su elección tiene que concurrir a personarse en el tribunal, dentro de los tres primeros días de recibida esta; de no hacerlo transcurrido este plazo se le designa de oficio. 5. Al acusado en libertad se le hace saber la obligación en que tiene de informar al tribunal, con anticipación no menor a setenta y dos horas de la fecha del señalamiento, la causa impeditiva de su comparecencia al acto, lo que debe demostrar ante este órgano; la ausencia sin justificación da lugar a su aseguramiento con una medida cautelar o con otra de mayor rigor que la originalmente impuesta.
+2. La citación del acusado, del denunciante, de la víctima o el perjudicado o del tercero civilmente responsable se practica con la prevención de que deben concurrir con las pruebas de que intenten valerse; y al acusado, a la víctima o el perjudicado y al tercero civilmente responsable, además, de que pueden hacerlo asistidos del defensor de su elección. 3. Si el acusado se encuentra asegurado con la medida cautelar de prisión provisional, el tribunal le notifica la fecha del señalamiento del juicio oral y en la diligencia de notificación hace constar los derechos y apercibimientos establecidos en el apartado anterior. 4. Si se trata de un delito sancionable de uno a tres años de privación de libertad o multa de hasta 1000 cuotas, además de lo regulado, en los apartados anteriores de este Artículo, se le hace saber al acusado en la citación o notificación que el defensor de su elección tiene que concurrir a personarse en el tribunal, dentro de los tres primeros días de recibida esta; de no hacerlo transcurrido este plazo se le designa de oficio. 5. Al acusado en libertad se le hace saber la obligación en que tiene de informar al tribunal, con anticipación no menor a setenta y dos horas de la fecha del señalamiento, la causa impeditiva de su comparecencia al acto, lo que debe demostrar ante este órgano; la ausencia sin justificación da lugar a su aseguramiento con una medida cautelar o con otra de mayor rigor que la originalmente impuesta.
 
 ###### Artículo 579
 
@@ -3005,7 +2951,7 @@ Si el tribunal, antes de dictar sentencia, advierte que el hecho de que conoce e
 
 El juicio oral se desarrolla en la forma siguiente: a) El presidente pregunta al acusado, al denunciante, a la víctima o al perjudicado y al tercero civilmente responsable o sus representantes, si tienen algún motivo legal para recusar a algún miembro del tribunal o al fiscal, de comparecer al juicio este último; seguidamente pregunta al fiscal en relación con la existencia de algún motivo de recusación contra algún miembro del tribunal; la decisión sobre la recusación se adopta sumariamente antes de dar comienzo al juicio; b) el secretario da cuenta con una síntesis de los hechos que lo motiven y de las personas que aparezcan como acusado, denunciante, víctima o perjudicado y tercero civilmente responsable; c) el denunciante, el acusado, la víctima o el perjudicado, y el tercero civilmente responsable, se ubican en una posición cercana y de frente a los estrados; d) el presidente requiere al denunciante, a la víctima o el perjudicado, al tercero civilmente responsable, sus defensores o representantes legales y al fiscal, si comparece, para que informen las pruebas de que intenten valerse; e) asimismo, dispone la ubicación de los testigos propuestos en el lugar habilitado para ello, fuera de la sala, para ser llamados en su oportunidad, y advierte al público que si alguien conoce de los hechos debe manifestarlo, a fin de que se sitúe conjuntamente con el resto de los testigos;
 
-7 de diciembre de 2021 f) se toma declaración al denunciante, a la víctima o el perjudicado, y a continuación, al acusado y al tercero civilmente responsable; g) seguidamente se practican las pruebas documental, testifical y pericial, si las hubiera; el tribunal puede disponer, además, la práctica de cualquier otra prueba de las autorizadas en esta Ley, siempre que la estime necesaria; h) practicadas las pruebas se concede la palabra, por su orden, al fiscal si comparece y al defensor de la víctima o el perjudicado si lo tuviera, del acusado y del tercero civilmente responsable; y por último al acusado y al tercero civilmente responsable, por si tienen algo que exponer en su defensa; i) el tribunal se retira de los estrados por el tiempo indispensable para acordar sentencia, realizado esto reanuda el acto y pronuncia la que haya acordado; j) excepcionalmente, en los casos que lo requieran, el tiempo indispensable para dictar sentencia puede extenderse hasta el día siguiente.
+f) se toma declaración al denunciante, a la víctima o el perjudicado, y a continuación, al acusado y al tercero civilmente responsable; g) seguidamente se practican las pruebas documental, testifical y pericial, si las hubiera; el tribunal puede disponer, además, la práctica de cualquier otra prueba de las autorizadas en esta Ley, siempre que la estime necesaria; h) practicadas las pruebas se concede la palabra, por su orden, al fiscal si comparece y al defensor de la víctima o el perjudicado si lo tuviera, del acusado y del tercero civilmente responsable; y por último al acusado y al tercero civilmente responsable, por si tienen algo que exponer en su defensa; i) el tribunal se retira de los estrados por el tiempo indispensable para acordar sentencia, realizado esto reanuda el acto y pronuncia la que haya acordado; j) excepcionalmente, en los casos que lo requieran, el tiempo indispensable para dictar sentencia puede extenderse hasta el día siguiente.
 
 ###### Artículo 583
 
@@ -3019,7 +2965,7 @@ El juicio oral se desarrolla en la forma siguiente: a) El presidente pregunta al
 
 De todo juicio se redacta acta, que se inicia con la identificación del tribunal, la fecha y hora de comienzo del acto, el juez o los jueces y secretario que lo integran, el número de la causa, y se consigna, además: a) El nombre y apellidos del acusado, sobrenombre, si lo tuviera, edad, estado civil, ocupación, lugar de nacimiento, ciudadanía y domicilio; de qué delito y por quién se le acusa; nombres y apellidos del denunciante, la víctima o el perjudicado y del tercero civilmente responsable; el lugar y la fecha del hecho; b) los nombres y apellidos de los defensores, representantes legales y del fiscal, si comparecen, de los testigos y peritos; c) todo cuanto acontece en el juicio; d) se consigna la calificación del delito por el que se sanciona o absuelve y la sanción impuesta, en su caso; y se le hace saber al acusado, al tercero civilmente responsable, a la víctima o el perjudicado, y a sus defensores, representantes legales y al fiscal, si compareció, el derecho que les asiste de recurrir la sentencia pronunciada y el plazo para hacerlo;
 
-7 de diciembre de 2021 e) la firma de los miembros del tribunal, el secretario, el acusado, tercero civilmente responsable, la víctima, los representantes legales y el fiscal, si compareció.
+e) la firma de los miembros del tribunal, el secretario, el acusado, tercero civilmente responsable, la víctima, los representantes legales y el fiscal, si compareció.
 
 ###### Artículo 586
 
@@ -3056,8 +3002,6 @@ En casos excepcionales y por causas no atribuibles al recurrente, el fiscal y el
 ###### Artículo 592
 
 En todos los recursos previstos en la presente ley los recurrentes u oponentes pueden acompañar documentos acreditativos de la falta denunciada; el fiscal y el tribunal que resuelven el recurso los admiten y acogen en la resolución, siempre que sean necesarios para resolver el asunto.
-
-7 de diciembre de 2021
 
 ## TÍTULO II
 
@@ -3111,7 +3055,7 @@ Los recursos de apelación y casación producen siempre efectos suspensivos.
 
 Los tribunales al resolver los recursos no pueden adoptar decisiones que impliquen perjuicio o agravamiento de la situación legal del acusado ni del tercero
 
-7 de diciembre de 2021 civilmente responsable, cuando estos sean los únicos recurrentes o de aquellos contra los que no recurra el fiscal o el acusador particular o privado.
+civilmente responsable, cuando estos sean los únicos recurrentes o de aquellos contra los que no recurra el fiscal o el acusador particular o privado.
 
 ###### Artículo 603
 
@@ -3149,7 +3093,7 @@ Disposiciones generales
 
 Procede el recurso de apelación contra: 1. Las sentencias dictadas por los tribunales municipales populares, y por cualquier otro tribunal resolviendo los procesos penales correspondientes a delitos cuyo marco sancionador se extiende hasta ocho años de privación de libertad. 2. Los autos dictados por una sala del Tribunal Supremo Popular y por los tribunales provinciales populares que deniegan o rechazan de plano las solicitudes de Habeas Corpus. 3. Las sentencias que impongan la sanción de privación perpetua de la libertad o de muerte. 4. Las sentencias dictadas en causas en que, habiendo solicitado el fiscal la sanción de muerte o privación perpetua de la libertad, el tribunal absuelve o sanciona a otra distinta y el fiscal insiste en su solicitud de pena. 5. Los autos que resuelven la solicitud de extradición. 6. Los autos que resuelven las causales de artículos de previo y especial pronunciamiento tramitadas por los tribunales municipales populares, de la forma a que se refiere el Artículo 434 de esta Ley. 7. Los autos de no admisión de querella.
 
-7 de diciembre de 2021 8. Los autos dictados por el tribunal competente que ordenen el cumplimiento de las ejecutorias dictadas por tribunales extranjeros contra ciudadanos cubanos, que son entregados para la extinción, en todo o en parte, de la sanción privativa de libertad impuesta, con arreglo a los tratados en vigor para la República de Cuba. 9. Los autos de tribunales municipales populares aplicando o denegando la retroactividad de la ley. 10. Los autos denegando la nulidad de la sentencia firme dictada contra el acusado ausente. 11. Los autos dictados por los tribunales municipales populares que resuelvan el sobreseimiento definitivo y el condicionado. 12. Los autos dictados por los tribunales municipales populares resolviendo el incidente sobre responsabilidad civil. 13. Las sentencias en que se sancione por primera vez a un acusado en proceso de revisión, en delitos con marco sancionador hasta ocho años de privación de libertad.
+8. Los autos dictados por el tribunal competente que ordenen el cumplimiento de las ejecutorias dictadas por tribunales extranjeros contra ciudadanos cubanos, que son entregados para la extinción, en todo o en parte, de la sanción privativa de libertad impuesta, con arreglo a los tratados en vigor para la República de Cuba. 9. Los autos de tribunales municipales populares aplicando o denegando la retroactividad de la ley. 10. Los autos denegando la nulidad de la sentencia firme dictada contra el acusado ausente. 11. Los autos dictados por los tribunales municipales populares que resuelvan el sobreseimiento definitivo y el condicionado. 12. Los autos dictados por los tribunales municipales populares resolviendo el incidente sobre responsabilidad civil. 13. Las sentencias en que se sancione por primera vez a un acusado en proceso de revisión, en delitos con marco sancionador hasta ocho años de privación de libertad.
 
 ###### Artículo 609
 
@@ -3179,7 +3123,7 @@ Recurso de apelación contra sentencias que resuelven sobre sanciones de privaci
 
 1. Interpuesto el recurso, el tribunal se lo hará saber a la parte que pudiera resultar afectada por el recurso, para que, dentro del plazo de cinco días, pueda presentar escrito de oposición si lo estima procedente.
 
-7 de diciembre de 2021 2. En el escrito de oposición, se proponen también la reproducción de las pruebas que le interese, expresando brevemente las razones en que fundan su solicitud.
+2. En el escrito de oposición, se proponen también la reproducción de las pruebas que le interese, expresando brevemente las razones en que fundan su solicitud.
 
 ###### Artículo 615
 
@@ -3213,7 +3157,7 @@ Recurso de apelación contra las sentencias de los tribunales municipales popula
 
 1. Recibidas las actuaciones, el tribunal de apelación, de oficio o a instancia de parte, señala la fecha para la celebración de la vista y dispone la práctica total o parcial de la prueba, según el caso; no obstante, puede decidir no celebrarla cuando el recurso solo
 
-7 de diciembre de 2021 verse sobre cuestiones de derecho o esté dirigido únicamente a combatir la adecuación de la sanción impuesta. 2. Contra el auto que deniegue la vista solicitada por las partes, el afectado puede recurrir en súplica. 3. El apelante se cita para la vista del recurso, con la prevención de que, si no comparece injustificadamente, se le tendrá por desistido el recurso y decaído en su derecho; de igual forma se procede cuando el apelante no sea habido después de agotadas las diligencias necesarias para su localización.
+verse sobre cuestiones de derecho o esté dirigido únicamente a combatir la adecuación de la sanción impuesta. 2. Contra el auto que deniegue la vista solicitada por las partes, el afectado puede recurrir en súplica. 3. El apelante se cita para la vista del recurso, con la prevención de que, si no comparece injustificadamente, se le tendrá por desistido el recurso y decaído en su derecho; de igual forma se procede cuando el apelante no sea habido después de agotadas las diligencias necesarias para su localización.
 
 ###### Artículo 622
 
@@ -3242,8 +3186,6 @@ La vista concluye con el pronunciamiento del fallo y en casos necesarios, a más
 ###### Artículo 628
 
 El tribunal al dictar sentencia resolutoria del recurso de apelación se ajusta a las reglas siguientes: a) Expresa los datos que obran en el encabezamiento de la sentencia dictada en el procedimiento ordinario de esta Ley, además del tribunal o sala de donde procede el recurso y del número de radicación del asunto en el tribunal que resuelve la impugnación; b) la calificación del delito hecha por el tribunal de instancia, el concepto de la intervención que atribuyó a los acusados, si apreció o no circunstancias modificativas de la responsabilidad penal y los términos del fallo que dictó; c) exposición sucinta de las alegaciones del recurrente; d) los hechos que declaró probados si se practicaron pruebas; e) la valoración de los elementos probatorios que fundamentan su convicción, siempre que se practique la prueba; f) los fundamentos de derecho en que apoya su decisión de acoger o desestimar el recurso y, en caso de admitirse, los demás pronunciamientos de derecho que se deriven; g) el fallo, confirmando o revocando la sentencia apelada, que se redacta, en este último caso, conforme a las reglas establecidas para las sentencias de primera instancia del procedimiento ordinario.
-
-7 de diciembre de 2021
 
 ###### Artículo 629
 
@@ -3281,8 +3223,6 @@ El tribunal dicta sentencia en el plazo de cinco días siguientes a la fecha de 
 
 1. En los casos en que el fiscal haya recurrido, si del análisis de las actuaciones o de la práctica de la prueba en la vista, el tribunal advierte que los hechos que se juzgan constituyen un delito que se tramita por procedimiento ordinario, le remite las actuaciones. 2. Si el fiscal estima que debe ejercer la acción penal, lo comunica al tribunal, quien declara nulas las actuaciones; en caso contrario, las devuelve para que continúe el proceso.
 
-7 de diciembre de 2021
-
 ### CAPÍTULO IV
 
 RECURSO DE CASACIÓN
@@ -3299,7 +3239,7 @@ La anulación o revocación de una sentencia, en virtud de este recurso, supone 
 
 Procede recurso de casación por: 1. El quebrantamiento de formalidades procesales y de garantías individuales de las partes, en tanto influyan directamente en la decisión. 2. Cuando en la valoración de la prueba: a) No se expongan los motivos por los cuales se acogen unas o rechazan otras, con importancia sustancial para el fallo; b) se omitan los fundamentos de la convicción o exista manifiesta contradicción o no se hayan seguido criterios lógicos y racionales en su motivación; c) el hecho no se sustente en prueba alguna o estas no sean suficientes a ese fin, o recaigan sobre pruebas obtenidas con vulneración de preceptos constitucionales o a través de medios o procedimientos no autorizados por esta Ley. 3. Cuando se infrinjan normas legales con trascendencia a: a) La existencia o no de delito; b) la calificación; c) la intervención en el delito;
 
-7 de diciembre de 2021 d) atenuantes, agravantes y eximentes de la responsabilidad penal; e) adecuación de las sanciones; f) la responsabilidad civil; o g) la admisión o desestimación de las cuestiones previas reproducidas en el juicio.
+d) atenuantes, agravantes y eximentes de la responsabilidad penal; e) adecuación de las sanciones; f) la responsabilidad civil; o g) la admisión o desestimación de las cuestiones previas reproducidas en el juicio.
 
 ###### Artículo 640
 
@@ -3345,7 +3285,7 @@ La vista de casación se limita al informe oral que brindan las partes en defens
 
 1. Al comienzo de la vista se anuncia la entrada del tribunal y los nombres de los magistrados y jueces que lo conforman.
 
-7 de diciembre de 2021 2. Declarada abierta la sesión por el presidente, se da cuenta con la identificación del número del rollo, conformado para conocer de la vista oral; el número de la causa y el tribunal de instancia al que corresponde; los delitos por los que fueron sancionados y quiénes están presentes en el acto y seguidamente se informan los preceptos autorizantes de los recursos y si fueron presentados escritos de oposición. 3. El presidente de la sala concede la palabra a las partes para sus informes técnicos, que se inicia por el recurrente; si son varios, quien preside decide el orden en que lo hace. 4. Escuchados los informes. el tribunal declara concluso el proceso para resolver los recursos interpuestos.
+2. Declarada abierta la sesión por el presidente, se da cuenta con la identificación del número del rollo, conformado para conocer de la vista oral; el número de la causa y el tribunal de instancia al que corresponde; los delitos por los que fueron sancionados y quiénes están presentes en el acto y seguidamente se informan los preceptos autorizantes de los recursos y si fueron presentados escritos de oposición. 3. El presidente de la sala concede la palabra a las partes para sus informes técnicos, que se inicia por el recurrente; si son varios, quien preside decide el orden en que lo hace. 4. Escuchados los informes. el tribunal declara concluso el proceso para resolver los recursos interpuestos.
 
 ###### Artículo 651
 
@@ -3367,8 +3307,6 @@ En la sentencia que resuelva el recurso de casación el tribunal se pronuncia so
 
 Cuando se retrotraigan las actuaciones a nuevo juicio oral el tribunal se integra por jueces distintos a los que intervinieron en el primero, si así lo dispone la sentencia revocatoria.
 
-7 de diciembre de 2021
-
 ###### Artículo 656
 
 1. Si del examen de las actuaciones de que conozca a través de este recurso, el tribunal advierte que por el órgano judicial de instancia no se ha hecho uso oportunamente de las facultades que le conceden los artículos 455 y 538, apartado 8 de esta Ley, o se han infringido las formas y garantías esenciales o los principios del debido proceso, de manera que pueda resultar trascendente al fallo, declara de oficio la falta que corresponda, anula la sentencia, ordena al tribunal de instancia que proceda conforme a los preceptos anteriormente citados y señala las diligencias o medidas que debe indicar. 2. En este supuesto el tribunal puede aplicar lo dispuesto en los artículos 654 y 655. 3. Cuando en virtud del examen de las actuaciones el tribunal advierte errores esenciales por su trascendencia al fallo, de los previstos en el apartado 3 del Artículo 639 de esta Ley, revoca la sentencia y dicta la pertinente. 4. En el apartado anterior, el tribunal solo puede agravar la situación del acusado cuando el recurso haya sido establecido por el fiscal o el acusador particular.
@@ -3389,7 +3327,7 @@ MODO DE PROCEDER PARA EXIGIR RESPONSABILIDAD PENAL A PERSONAS CON FUERO ESPECIAL
 
 Son sujetos de fuero especial las personas siguientes: 1. Los miembros del Buró Político del Partido Comunista de Cuba. 2. El Presidente y Vicepresidente de la República, el Presidente, Vicepresidente y Secretario de la Asamblea Nacional del Poder Popular y demás diputados. 3. Los miembros del Consejo de Estado. 4. El Primer Ministro y los miembros del Consejo de Ministros. 5. El Contralor General de la República y los vicecontralores generales. 6. El Presidente y demás integrantes del Consejo Electoral Nacional. 7. El Presidente, los vicepresidentes y los magistrados y jueces legos del Tribunal Supremo Popular, estos últimos mientras se hallen en el desempeño efectivo de la función judicial.
 
-7 de diciembre de 2021 8. El Fiscal General de la República, los vicefiscales generales y fiscales de la Fiscalía General y de la Fiscalía Militar Principal.
+8. El Fiscal General de la República, los vicefiscales generales y fiscales de la Fiscalía General y de la Fiscalía Militar Principal.
 
 ###### Artículo 659
 
@@ -3414,8 +3352,6 @@ Si accede a la solicitud, se remite el expediente al fiscal y quedan sujetas a �
 ###### Artículo 664
 
 1. La Sala Especial del Tribunal Supremo Popular, conformada de la forma que establece la "Ley de los Tribunales de Justicia", es la competente para juzgar a las personas señaladas en el Artículo 658 de esta Ley, excepto que se trate del Presidente de la República, el Presidente de la Asamblea Nacional del Poder Popular y el Primer Secretario del Comité Central del Partido Comunista de Cuba, cuyo juzgamiento corresponde al Pleno del Tribunal Supremo Popular. 2. Esta competencia se extiende a los delitos conexos en los que aparezcan acusadas otras personas conjuntamente con aquellas. 3. En los casos en que el Pleno del Tribunal Supremo Popular resuelva en única instancia, el recurso procedente es el de súplica.
-
-7 de diciembre de 2021
 
 ###### Artículo 665
 
@@ -3444,8 +3380,6 @@ El procedimiento se ajusta en su sustanciación a las normas correspondientes al
 ###### Artículo 670
 
 Lo dispuesto en los artículos que anteceden no obsta la facultad que le asiste al Tribunal Supremo Popular de reclamar el conocimiento de determinados delitos, según lo establecido en el título siguiente.
-
-7 de diciembre de 2021
 
 ###### Artículo 671
 
@@ -3491,7 +3425,7 @@ PROCEDIMIENTO PARA APLICAR MEDIDAS DE SEGURIDAD POSDELICTIVAS TERAPÉUTICAS
 
 1. Cuando la autoridad encargada de un proceso seguido por un delito advierte en el imputado, acusado o sancionado signos de enfermedad mental o adicción al consumo del alcohol, u otras drogas o sustancias de efectos similares que puedan trascender a su imputabilidad o al régimen de cumplimiento de la sanción, de inmediato informa al fiscal y acompaña los antecedentes que tenga. 2. Igual se procede cuando el representante legal, tutor o familiar bajo cuyo cuidado se encuentre el pretenso asegurado, o representante de organizaciones sociales o de masas u
 
-7 de diciembre de 2021 otros, le comunique a la Policía o al fiscal un hecho con características de delito cometido por persona con los signos señalados en el apartado anterior. 3. Si la situación del enfermo mental o adicto requiere de su tratamiento urgente, la autoridad que conoce del caso dispone su traslado inmediato a un centro hospitalario 4. La decisión adoptada se notifica sin dilación al afectado o en su caso a su abogado, representante legal, tutor o familiar a cargo; momento a partir del cual tiene derecho a nombrar defensor si no lo tuviera, acceder a las actuaciones y proponer medios de prueba.
+otros, le comunique a la Policía o al fiscal un hecho con características de delito cometido por persona con los signos señalados en el apartado anterior. 3. Si la situación del enfermo mental o adicto requiere de su tratamiento urgente, la autoridad que conoce del caso dispone su traslado inmediato a un centro hospitalario 4. La decisión adoptada se notifica sin dilación al afectado o en su caso a su abogado, representante legal, tutor o familiar a cargo; momento a partir del cual tiene derecho a nombrar defensor si no lo tuviera, acceder a las actuaciones y proponer medios de prueba.
 
 ###### Artículo 680
 
@@ -3517,7 +3451,7 @@ Formulada la solicitud, el tribunal competente dispone la evaluación psiquiátr
 
 1. Recibido el informe médico sobre la peritación mental del imputado, acusado o sancionado internado para su evaluación psiquiátrica, recomendando su aseguramiento terapéutico, el tribunal se pronuncia sobre la permanencia del ingreso hospitalario hasta la culminación del procedimiento de aseguramiento.
 
-7 de diciembre de 2021 2. Cuando se le imponga a una persona una medida de seguridad terapéutica de cumplimiento externo, el fiscal puede solicitar que quede a la sujeción de la vigilancia de los órganos de la Policía Nacional Revolucionaria durante el tiempo en que se encuentre cumpliendo aquella y, si fuera necesario, hasta el término que establece la ley penal sustantiva, a los efectos de garantizar el refuerzo de la medida.
+2. Cuando se le imponga a una persona una medida de seguridad terapéutica de cumplimiento externo, el fiscal puede solicitar que quede a la sujeción de la vigilancia de los órganos de la Policía Nacional Revolucionaria durante el tiempo en que se encuentre cumpliendo aquella y, si fuera necesario, hasta el término que establece la ley penal sustantiva, a los efectos de garantizar el refuerzo de la medida.
 
 ###### Artículo 686
 
@@ -3535,7 +3469,7 @@ Formulada la solicitud, el tribunal competente dispone la evaluación psiquiátr
 
 1. Para la celebración de la audiencia en la fecha señalada, el tribunal se constituye con la presencia del fiscal, el pretenso asegurado, si procede, su representante legal, tutor o familiar a cargo y el defensor designado o de oficio. 2. La audiencia se realiza de forma privada, siguiendo las reglas que en esta Ley regulan el acto del juicio oral para el procedimiento de los delitos hasta tres años de privación de libertad o multas hasta mil cuotas o ambas, en lo que resulte procedente.
 
-7 de diciembre de 2021 3. En este acto judicial se evalúan los informes médicos, se practica la pericial médica en caso necesario y cualquier otro medio de prueba propuesto o dispuesto de oficio.
+3. En este acto judicial se evalúan los informes médicos, se practica la pericial médica en caso necesario y cualquier otro medio de prueba propuesto o dispuesto de oficio.
 
 ###### Artículo 690
 
@@ -3569,7 +3503,7 @@ Cuando el delito por el que está siendo investigado corresponde al procedimient
 
 1. Recibida la solicitud del fiscal, el tribunal examina las actuaciones en el plazo de cinco días y de estimarlas completas, radica la causa, dispone la notificación de la resolución de radicación al pretenso asegurado, si procede, o a su defensor o persona a cargo, de no ser posible; y le concede un plazo de tres días para nombrarlo, en caso de no tenerlo designado; decursado el cual lo nombra de oficio si esa parte no hizo uso de ese derecho.
 
-7 de diciembre de 2021 2. Designado el defensor o nombrado de oficio, se le notifica el escrito del fiscal y dentro del plazo de los cinco días siguientes a la notificación, el defensor examina las actuaciones y propone los medios de prueba que estime pertinentes.
+2. Designado el defensor o nombrado de oficio, se le notifica el escrito del fiscal y dentro del plazo de los cinco días siguientes a la notificación, el defensor examina las actuaciones y propone los medios de prueba que estime pertinentes.
 
 ###### Artículo 698
 
@@ -3598,8 +3532,6 @@ La querella requiere la dirección y firma de abogado, y en ella se expresa: a) 
 ###### Artículo 703
 
 El querellante, cualquiera que sea su fuero, queda sometido, para todos los efectos del juicio, al tribunal competente para conocer del delito objeto de la querella interpuesta.
-
-7 de diciembre de 2021
 
 ###### Artículo 704
 
@@ -3633,7 +3565,7 @@ Si el tribunal admite la querella, dispone que se requiera al querellado, con en
 
 1. Designado el defensor, se le da traslado de la querella por plazo de diez días para que exponga lo que al derecho de su defendido convenga y proponga al mismo tiempo las pruebas que estime necesarias. 2. En los tres primeros días del plazo concedido, el defensor puede oponer, como cuestión previa, la inadmisibilidad de la querella por alguno de los motivos contenidos en el Artículo 708, acompañando, si le es posible, las pruebas que apoyen la pretensión; de esta oposición se da traslado al querellante por igual plazo de tres días, y en los tres siguientes el tribunal resuelve lo que estime procedente, con los efectos previstos en el precepto citado.
 
-7 de diciembre de 2021 3. No obstante, el plazo citado queda en suspenso cuando, a instancia de parte, sea necesario solicitar algún documento que deba tenerse a la vista para resolver, y que por no estar a la disposición de los interesados no fue posible presentar antes; una vez que se recibe el documento solicitado comienza a correr nuevamente el plazo de tres días para resolver la cuestión previa planteada.
+3. No obstante, el plazo citado queda en suspenso cuando, a instancia de parte, sea necesario solicitar algún documento que deba tenerse a la vista para resolver, y que por no estar a la disposición de los interesados no fue posible presentar antes; una vez que se recibe el documento solicitado comienza a correr nuevamente el plazo de tres días para resolver la cuestión previa planteada.
 
 ###### Artículo 712
 
@@ -3667,8 +3599,6 @@ LA COOPERACIÓN PENAL INTERNACIONAL
 
 1. Los requerimientos que presenta la autoridad extranjera y demás documentos que se envíen, deben ser acompañados de una traducción al idioma español. 2. La documentación que se remita debe ser legalizada, excepto el caso en que un tratado exonere de ello. 3. La presentación de los documentos, previo cumplimiento de los requisitos y formalidades, presume la veracidad de su contenido y la validez de las actuaciones a que se refieran. 4. Corresponde a cada autoridad competente traducir las solicitudes y la documentación que envíen las autoridades cubanas a las extranjeras.
 
-7 de diciembre de 2021
-
 ###### Artículo 718
 
 1. Las diligencias interesadas en las solicitudes de cooperación penal internacional se tramitan de conformidad con la legislación del país requerido y en la medida en que ello no contravenga, de conformidad con los procedimientos especificados en la solicitud. 2. Como motivo para desestimar la solicitud de cooperación penal internacional, salvo en materias de extradición y de traslado de sancionados para cumplimiento de sentencia, no puede alegarse que el delito no esté tipificado en la legislación penal; los delitos de carácter o naturaleza política y los militares también quedan excluidos de este tipo de asistencia. 3. Si se requiere la práctica de alguna diligencia con arreglo a determinadas exigencias, su ejecución está condicionada a que no se encuentre expresamente prohibido en las leyes nacionales.
@@ -3701,7 +3631,7 @@ La extradición solo puede solicitarse o concederse por delitos previstos en la 
 
 No se concede la extradición en los casos siguientes: 1. Cuando se trate de delitos de carácter o naturaleza política, no considerándose como tales los actos de terrorismo, los crímenes contra la humanidad previstos por los tratados, ni el atentado contra la vida de un Jefe de Estado o de Gobierno, o de un miembro de su familia. 2. Cuando se trate de delitos militares tipificados por la ley penal cubana, excepto los previstos en los tratados. 3. Cuando la persona sea reclamada para ser juzgada por un tribunal especial, creado a esos efectos.
 
-7 de diciembre de 2021 4. Cuando se haya extinguido la responsabilidad penal, conforme a la ley penal cubana o la del Estado requirente. 5. Si se tuvieran razones fundadas para creer que la solicitud de extradición, motivada por un delito de naturaleza común, se ha presentado con el fin de perseguir o sancionar a una persona por consideraciones de sexo, género, orientación sexual, identidad de género, origen étnico, color de la piel, creencia religiosa, condición de discapacidad, origen nacional, filiación u opiniones políticas o cualquier otra circunstancia personal que implique distinción lesiva a la dignidad humana, y que la situación de dicha persona corre el riesgo de verse agravada por tales consideraciones. 6. Cuando la persona reclamada haya sido juzgada o esté siendo procesada en la República de Cuba por los mismos hechos consignados en la solicitud de extradición. 7. Cuando el Estado requirente no dé la garantía de cumplir las normas del debido proceso que la persona reclamada en extradición no sea sometida a sanciones o tratos que atenten contra su integridad corporal o sean inhumanos, crueles o degradantes. 8. Cuando a la persona reclamada le hubiere sido reconocida la condición de asilado.
+4. Cuando se haya extinguido la responsabilidad penal, conforme a la ley penal cubana o la del Estado requirente. 5. Si se tuvieran razones fundadas para creer que la solicitud de extradición, motivada por un delito de naturaleza común, se ha presentado con el fin de perseguir o sancionar a una persona por consideraciones de sexo, género, orientación sexual, identidad de género, origen étnico, color de la piel, creencia religiosa, condición de discapacidad, origen nacional, filiación u opiniones políticas o cualquier otra circunstancia personal que implique distinción lesiva a la dignidad humana, y que la situación de dicha persona corre el riesgo de verse agravada por tales consideraciones. 6. Cuando la persona reclamada haya sido juzgada o esté siendo procesada en la República de Cuba por los mismos hechos consignados en la solicitud de extradición. 7. Cuando el Estado requirente no dé la garantía de cumplir las normas del debido proceso que la persona reclamada en extradición no sea sometida a sanciones o tratos que atenten contra su integridad corporal o sean inhumanos, crueles o degradantes. 8. Cuando a la persona reclamada le hubiere sido reconocida la condición de asilado.
 
 ###### Artículo 724
 
@@ -3719,7 +3649,7 @@ La extradición pasiva
 
 1. El Ministro de Relaciones Exteriores remite al Ministro de Justicia u otra autoridad central de la República de Cuba la solicitud de extradición, con expresión de la fecha en que se hubiera recibido.
 
-7 de diciembre de 2021 2. El Ministro de Justicia o la autoridad central de la República de Cuba que designe el instrumento jurídico internacional que sirva de fundamento a la solicitud, en un plazo máximo de diez días hábiles, contados desde el siguiente al de recibir la solicitud; los justificantes, aclaraciones o traducciones por él reclamados, la remite al Fiscal General de la República para su tramitación, quien en el plazo de cinco días evalúa si procede o no imponer alguna medida cautelar de las previstas en esta Ley.
+2. El Ministro de Justicia o la autoridad central de la República de Cuba que designe el instrumento jurídico internacional que sirva de fundamento a la solicitud, en un plazo máximo de diez días hábiles, contados desde el siguiente al de recibir la solicitud; los justificantes, aclaraciones o traducciones por él reclamados, la remite al Fiscal General de la República para su tramitación, quien en el plazo de cinco días evalúa si procede o no imponer alguna medida cautelar de las previstas en esta Ley.
 
 ###### Artículo 727
 
@@ -3736,8 +3666,6 @@ Si la extradición es solicitada por varios Estados, por el mismo hecho o por he
 ###### Artículo 730
 
 1. El Fiscal General de la República, cuando recibe la solicitud, en el plazo de quince días hábiles, se pronuncia sobre ella mediante resolución fundada. 2. La resolución que disponga la extradición puede ser impugnada por la persona reclamada ante el Fiscal General de la República, mediante escrito que presentará en el plazo de cinco días a partir de su notificación.
-
-7 de diciembre de 2021
 
 ###### Artículo 731
 
@@ -3775,8 +3703,6 @@ El Fiscal General de la República y el Presidente del Tribunal Supremo Popular,
 
 Para que pueda solicitarse la extradición, es requisito necesario que se haya dictado auto o recaído sentencia firme contra los imputados, acusados o sancionados a que se refiera.
 
-7 de diciembre de 2021
-
 ###### Artículo 739
 
 Solo puede solicitarse la extradición: a) De los cubanos que cometieron delito en Cuba y se encuentren en territorio extranjero; b) de los cubanos que hayan atentado en el extranjero contra la seguridad del Estado cubano o cometido delitos contra los intereses fundamentales políticos o económicos c) de los extranjeros que debiendo ser juzgados en Cuba, se encuentren en su país u otro que no sea el suyo; d) de las personas que hayan cometido hechos punibles previstos en los tratados internacionales en vigor para la República de Cuba.
@@ -3788,8 +3714,6 @@ Procede la solicitud de extradición: a) En los casos que se determinen en los t
 ###### Artículo 741
 
 La solicitud que se formalice por intermedio del Ministerio de Relaciones Exteriores se ajusta a lo que determinan los tratados correspondientes y, en su defecto, se redacta observando las reglas siguientes: 1. Declarar que el delito ha sido cometido en el territorio de la República de Cuba o que se encuentra en alguno de los casos a que se refiere el artículo anterior, y que existen elementos para estimar que la persona a quien se le imputa se encuentra en el territorio del país al que va dirigida la solicitud. 2. Consignar el nombre y apellidos del reclamado, sus demás datos personales y cualquier otro que permita su identificación y el delito o delitos por los cuales se solicita su extradición. 3. Si el reclamado no ha sido sancionado y solamente se le imputa la comisión de un delito, la solicitud debe contener: a) Copia debidamente legalizada del auto dictado por la autoridad competente que contenga los elementos del hecho delictivo que motiva la extradición, especificando la fecha en que se cometió; b) copia literal de los elementos y medios de pruebas en los que se funda el auto dictado; c) certificación literal por el Ministerio de Justicia de los preceptos de la ley penal sustantiva que definen el delito y especifican la sanción imponible, y de que dicha ley estaba en vigor en la fecha en que se cometió el delito y que aún lo está en Cuba; d) copia de la orden de detención y de la diligencia extendida por el funcionario encargado de ejecutarlo en la que conste que no se ha cumplido la detención porque el acusado no se encuentra en Cuba. 4. En el caso que el reclamado haya sido sancionado, se acompaña una copia certificada de la sentencia firme del tribunal. 5. Todos los documentos se extienden por duplicado, con sus traducciones, si son necesarias. 6. Las copias de todos los documentos que constituyen las pruebas que se exigen por la presente, incluyendo el auto o sentencia, deben estar debidamente certificados. 7. En los casos en que no exista tratado, se deja constancia de la aplicación del principio de reciprocidad.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO III
 
@@ -3803,7 +3727,7 @@ LA ASISTENCIA PENAL INTERNACIONAL
 
 1. Las solicitudes de asistencia penal internacional se formulan por las autoridades competentes cubanas o extranjeras de conformidad con esta Ley, los tratados internacionales en vigor para la República de Cuba y, en su defecto, por el principio de reciprocidad. 2. Estas se tramitan utilizando la transmisión electrónica o cualquier otro medio seguro, y mediante escrito por vía diplomática, cumpliendo los requisitos siguientes: a) La identificación del órgano que formula la solicitud y de la autoridad competente a cargo de la investigación o juzgamiento; b) el nombre y la dirección del destinatario, cuando así proceda; c) la descripción de los hechos presuntamente constitutivos de delito, su calificación legal, las sanciones previstas, y una relación o un texto de las leyes pertinentes, salvo en el caso que se solicite la entrega de documentos; d) la identidad y la ciudadanía de las personas involucradas y el lugar en que se encuentren; e) el objetivo de la solicitud y una explicación de la asistencia que se pide; f) los fundamentos y pormenores de todo procedimiento o trámite concreto que se interese;
 
-7 de diciembre de 2021 g) indicación del plazo deseado para dar cumplimiento a la solicitud; h) cualquier otra información necesaria para el curso adecuado de la solicitud. 3. Las solicitudes, sus documentos justificativos y demás comunicaciones que se tramiten se acompañan de una traducción en el idioma oficial del Estado requerido; en cualquier caso, se deja constancia de que las informaciones facilitadas cumplen las formalidades legales, y de la legitimidad de los cargos y firmas de los funcionarios que realicen o hayan realizado las actuaciones legales correspondientes. 4. Si la solicitud no se ajusta a lo dispuesto en este artículo o cuando la información suministrada no sea suficiente para su tramitación, se puede pedir al Estado requirente que la modifique o amplíe con información adicional.
+g) indicación del plazo deseado para dar cumplimiento a la solicitud; h) cualquier otra información necesaria para el curso adecuado de la solicitud. 3. Las solicitudes, sus documentos justificativos y demás comunicaciones que se tramiten se acompañan de una traducción en el idioma oficial del Estado requerido; en cualquier caso, se deja constancia de que las informaciones facilitadas cumplen las formalidades legales, y de la legitimidad de los cargos y firmas de los funcionarios que realicen o hayan realizado las actuaciones legales correspondientes. 4. Si la solicitud no se ajusta a lo dispuesto en este artículo o cuando la información suministrada no sea suficiente para su tramitación, se puede pedir al Estado requirente que la modifique o amplíe con información adicional.
 
 ###### Artículo 744
 
@@ -3816,8 +3740,6 @@ Antes de denegar una solicitud o aplazar su cumplimiento, se examina si es posib
 ###### Artículo 746
 
 1. Los documentos, antecedentes, informaciones, elementos, medios de pruebas o pruebas obtenidas en virtud de la asistencia jurídica no pueden divulgarse o utilizarse para propósitos diferentes de aquellos especificados en la solicitud sin previo consentimiento del Estado requerido, salvo cuando sea imprescindible para darle cumplimiento a lo solicitado. 2. Las autoridades competentes nacionales al aceptar la solicitud de asistencia pueden disponer que la información o las pruebas suministradas al Estado requirente se conserven en confidencialidad.
-
-7 de diciembre de 2021
 
 ###### Artículo 747
 
@@ -3838,8 +3760,6 @@ TRASLADO TEMPORAL DE PERSONAS
 ###### Artículo 750
 
 La comparecencia de la persona mencionada en el artículo anterior ante la autoridad extranjera, autorizada por la autoridad competente, está condicionada a que se le conceda un salvoconducto, en virtud del cual, mientras se encuentre en el Estado requirente, no puede: a) Ser detenida o juzgada por delitos anteriores a su salida del territorio nacional; b) ser requerida para declarar o dar testimonio en procedimientos no especificados en la solicitud; c) ser detenida o enjuiciada con base en la declaración que preste, salvo el caso de desacato o falso testimonio.
-
-7 de diciembre de 2021
 
 ###### Artículo 751
 
@@ -3873,7 +3793,7 @@ PROCEDIMIENTO CONTRA IMPUTADOS, ACUSADOS Y SANCIONADOS AUSENTES
 
 Cuando el imputado, acusado o sancionado no comparezca sin razones justificadas o previamente alegadas al ser citado, abandone su lugar de residencia o centro de trabajo, se evada del lugar donde se encuentre detenido o sujeto a prisión provisional, o cumpliendo sanción o medida de seguridad, o por cualquier causa se
 
-7 de diciembre de 2021 desconozca su paradero, previo a haber agotado las vías para su localización, la autoridad actuante expide requisitoria para su llamamiento, búsqueda y captura, con expresión de los datos y circunstancias necesarios y del plazo dentro del cual debe presentarse, bajo apercibimiento de ser declarado en rebeldía si no lo hace.
+desconozca su paradero, previo a haber agotado las vías para su localización, la autoridad actuante expide requisitoria para su llamamiento, búsqueda y captura, con expresión de los datos y circunstancias necesarios y del plazo dentro del cual debe presentarse, bajo apercibimiento de ser declarado en rebeldía si no lo hace.
 
 ###### Artículo 757
 
@@ -3907,7 +3827,7 @@ Si al ser habido el imputado o acusado declarado en rebeldía, el juicio oral ya
 
 1. Cuando el expediente o la causa se archive por estar en rebeldía todos los imputados o acusados, los efectos o instrumentos del delito y las piezas de convicción que hubieren sido recogidas durante la investigación se devuelven a los dueños que no resulten civilmente responsables; el auxiliar o secretario extienden diligencia en la que se describe minuciosamente todo lo que se devuelva.
 
-7 de diciembre de 2021 2. Asimismo, se realiza el reconocimiento pericial correspondiente, en caso que proceda, como si hubiese continuado el expediente o la causa su curso ordinario. 3. Para la devolución de los efectos o instrumentos del delito y piezas de convicción pertenecientes a un tercero no responsable es aplicable lo dispuesto en el Artículo 229. 4. Si no son conocidos los dueños de los objetos o instrumentos del delito y de las piezas de convicción ocupadas se procede de acuerdo con lo dispuesto en el citado Artículo 229.
+2. Asimismo, se realiza el reconocimiento pericial correspondiente, en caso que proceda, como si hubiese continuado el expediente o la causa su curso ordinario. 3. Para la devolución de los efectos o instrumentos del delito y piezas de convicción pertenecientes a un tercero no responsable es aplicable lo dispuesto en el Artículo 229. 4. Si no son conocidos los dueños de los objetos o instrumentos del delito y de las piezas de convicción ocupadas se procede de acuerdo con lo dispuesto en el citado Artículo 229.
 
 ###### Artículo 765
 
@@ -3925,7 +3845,7 @@ Si durante la tramitación del proceso, el imputado o acusado declarado en rebel
 
 1. El sancionado que comparece o es habido después de la firmeza de la sentencia, puede solicitar la anulación de dicha resolución y ser oído en un nuevo juicio oral. 2. En cuanto a lo dispuesto en este numeral se observan las reglas siguientes: a) La solicitud se presenta al tribunal que dictó la sentencia en primera instancia y este adopta la decisión en el plazo de dos días;
 
-7 de diciembre de 2021 b) contra el auto denegando la solicitud, procede el recurso de apelación, que debe ser interpuesto ante el tribunal que la rechazó, en los tres días siguientes a la notificación del auto, el cual lo remite con las actuaciones al tribunal que corresponda, sin necesidad de emplazamiento; c) cumplido el trámite a que se refiere la regla anterior, el tribunal de apelación procede a resolver el recurso en el plazo de cinco días. 3. Si lo declara con lugar dispone la anulación de la sentencia firme sancionadora dictada en rebeldía del acusado recurrente y retrotrae el proceso al trámite que resulte necesario para resolver en justicia la acusación, y deja subsistentes los aspectos de las actuaciones y disposiciones del proceso que no sean afectados por esta decisión.
+b) contra el auto denegando la solicitud, procede el recurso de apelación, que debe ser interpuesto ante el tribunal que la rechazó, en los tres días siguientes a la notificación del auto, el cual lo remite con las actuaciones al tribunal que corresponda, sin necesidad de emplazamiento; c) cumplido el trámite a que se refiere la regla anterior, el tribunal de apelación procede a resolver el recurso en el plazo de cinco días. 3. Si lo declara con lugar dispone la anulación de la sentencia firme sancionadora dictada en rebeldía del acusado recurrente y retrotrae el proceso al trámite que resulte necesario para resolver en justicia la acusación, y deja subsistentes los aspectos de las actuaciones y disposiciones del proceso que no sean afectados por esta decisión.
 
 ###### Artículo 769
 
@@ -3947,7 +3867,7 @@ PROCESO DE REVISIÓN
 
 Son competentes, por su orden, para conocer la revisión: 1. El Pleno del Tribunal Supremo Popular, resolviendo la sentencia dictada en primera instancia por la Sala Especial de ese órgano. 2. La Sala Especial del Tribunal Supremo Popular, cuando la sentencia o auto objeto de revisión haya sido dictado por ese órgano resolviendo recurso. 3. La Sala de lo Penal del Tribunal Supremo Popular, cuando la sentencia o auto objeto de la revisión haya sido dictado por: a) La propia sala; b) la Sala de lo Penal de los tribunales provinciales populares o del Tribunal Especial Popular de Isla de la Juventud; c) los tribunales municipales populares.
 
-7 de diciembre de 2021 4. La Sala de los Delitos contra la Seguridad del Estado del Tribunal Supremo Popular, cuando la sentencia o auto objeto de la revisión haya sido dictado por la propia sala o por la sala homóloga de los tribunales provinciales populares.
+4. La Sala de los Delitos contra la Seguridad del Estado del Tribunal Supremo Popular, cuando la sentencia o auto objeto de la revisión haya sido dictado por la propia sala o por la sala homóloga de los tribunales provinciales populares.
 
 ###### Artículo 773
 
@@ -3961,7 +3881,7 @@ El proceso de revisión procede cuando: 1. Se haya sancionado a una persona que 
 
 1. Cuando se inste el inicio del proceso de revisión y alguna de las autoridades facultadas por esta Ley estime que puede proceder o decida promoverlo de oficio, debe reclamar el envío de las causas y expedientes relacionados; las autoridades mencionadas pueden auxiliarse de los órganos encargados de la investigación para que se realicen las diligencias necesarias, al objeto de determinar si procede la revisión de la sentencia o del auto de sobreseimiento definitivo. 2. Examinadas las actuaciones y, en su caso, practicada la investigación previa, si se determina por la autoridad que existen evidencias suficientes para suponer racionalmente que la revisión pueda prosperar o que no hay fundamentos para promoverla, se le comunica al solicitante, en un plazo no superior a noventa días contados desde el recibo de las actuaciones, con exposición de los argumentos en caso de no aceptación. 3. Si la autoridad decide instar el proceso de revisión, acompaña al escrito de promoción la causa, expediente o atestado y, en su caso, el resultado de la investigación previa
 
-7 de diciembre de 2021 practicada; y puede solicitar al tribunal la suspensión de la ejecución de la sanción, o excepcionalmente no iniciar su ejecución, mientras se tramite el procedimiento, siempre que ocasione perjuicios irreparables al sancionado.
+practicada; y puede solicitar al tribunal la suspensión de la ejecución de la sanción, o excepcionalmente no iniciar su ejecución, mientras se tramite el procedimiento, siempre que ocasione perjuicios irreparables al sancionado.
 
 ###### Artículo 776
 
@@ -3987,7 +3907,7 @@ En el caso que la autoridad promovente no interese la suspensión del cumplimien
 
 1. La vista se realiza siempre que las partes soliciten la práctica de las pruebas y se celebra conforme a las reglas previstas para el juicio oral.
 
-7 de diciembre de 2021 2. No obstante, si las partes no solicitan vista y el tribunal la estima necesaria, señala el día y hora de su celebración, la que tiene lugar en los treinta días siguientes. 3. Si el defensor no asiste a la vista sin causa justificada esta se suspende, se le impone multa de hasta cien cuotas y se señala para nueva fecha.
+2. No obstante, si las partes no solicitan vista y el tribunal la estima necesaria, señala el día y hora de su celebración, la que tiene lugar en los treinta días siguientes. 3. Si el defensor no asiste a la vista sin causa justificada esta se suspende, se le impone multa de hasta cien cuotas y se señala para nueva fecha.
 
 ###### Artículo 782
 
@@ -4008,8 +3928,6 @@ Cuando proceda la devolución de las actuaciones al tribunal de instancia, el tr
 ###### Artículo 786
 
 1. Contra la sentencia condenatoria dictada en revisión, en cuanto a quien resultara inicialmente absuelto, pueden interponerse los recursos que autoriza esta Ley y ser objeto del proceso de revisión, con independencia de las causas por las cuales se revocó la anterior resolución. 2. Cuando la nueva sentencia dictada sea sancionadora, al término de la sanción impuesta se abona de pleno derecho el tiempo de la detención y prisión provisional sufridas y, en su caso, el tiempo de la sanción cumplida por el sancionado por la anterior sentencia. 3. Si la nueva sentencia es absolutoria se decreta al mismo tiempo la restitución de los derechos y honores de los que se le haya privado en virtud de la resolución revisada y la cancelación del antecedente penal.
-
-7 de diciembre de 2021
 
 ## TÍTULO IX
 
@@ -4046,8 +3964,6 @@ Presentada la persona privada de libertad con el informe correspondiente, se cel
 ###### Artículo 794
 
 El fiscal es siempre parte en este proceso, para lo que se le realiza emplazamiento una vez presentada la solicitud.
-
-7 de diciembre de 2021
 
 ###### Artículo 795
 
@@ -4093,7 +4009,7 @@ Se considera que el delito es flagrante, a los efectos de lo dispuesto en el apa
 
 1. No impide la aplicación del procedimiento abreviado los posibles aumentos de la sanción límite de ocho años de privación de libertad, determinados por:
 
-7 de diciembre de 2021 a) La formación de la sanción conjunta; b) el delito de carácter continuado; c) la apreciación de reglas de adecuación de la sanción. 2. En el procedimiento abreviado no es de aplicación lo dispuesto en cuanto a la reserva de las actuaciones hasta que concluya la investigación.
+a) La formación de la sanción conjunta; b) el delito de carácter continuado; c) la apreciación de reglas de adecuación de la sanción. 2. En el procedimiento abreviado no es de aplicación lo dispuesto en cuanto a la reserva de las actuaciones hasta que concluya la investigación.
 
 ###### Artículo 804
 
@@ -4111,7 +4027,7 @@ Si las partes presentan documentos, estos son evaluados y, en caso que proceda, 
 
 1. La tramitación en el tribunal de los procesos ventilados por el procedimiento abreviado se rige por las normas siguientes: a) En los tres días posteriores al recibo del expediente remitido por el fiscal, el tribunal decide si procede o no la continuación del procedimiento abreviado, o la devolución del expediente, en cuyo caso se procede conforme a lo previsto en el procedimiento ordinario; b) de aceptar la tramitación por el procedimiento abreviado, abre la causa a juicio oral y dispone la entrega de las copias de la acusación al resto de las partes y que sean citados de inmediato los defensores para la fecha que fije en los tres días
 
-7 de diciembre de 2021 siguientes, a los efectos de que examinen la causa en la secretaría del tribunal, formulen sus conclusiones y manifiesten su conformidad o no con las conclusiones acusatorias; de estar conforme se dicta sentencia sin celebrar el juicio oral; c) si el acusado no estuviera representado por defensor, se le concede un plazo de dos días para que lo designe y se apercibe de que, de no hacerlo, se le nombra de oficio; d) la defensa dispone de un plazo de tres días para presentar sus conclusiones, y se pronuncia en ellas sobre lo planteado por el fiscal con respecto a la práctica de pruebas en el juicio oral. 2. Presentados los escritos de calificación, el tribunal, en los tres días siguientes, procede conforme a lo dispuesto para el trámite de admisión de pruebas y señalamiento del juicio oral del procedimiento ordinario, con las modificaciones siguientes: a) Señala la fecha del juicio oral en los diez días siguientes; b) puede disponer que en el acto del juicio oral se prescinda de la práctica de pruebas, siempre que las partes hayan consignado esa posibilidad en sus respectivos escritos de conclusiones; c) puede disponer que en el acto del juicio oral solo se practiquen las pruebas imprescindibles, rechazando las demás. 3. Para la vista del juicio oral, en los casos en que se prescinda de la práctica de pruebas, se requiere la presencia de las partes, de las que se recibe la declaración si a ello se prestaran; el presidente del tribunal informa que tendrá en cuenta los medios de prueba acumulados en las actuaciones, pasando directamente a los informes. 4. Cuando el tribunal decida prescindir de la práctica de pruebas en el juicio oral no puede imponer sanción mayor ni más grave que la solicitada originalmente por el fiscal, ni declarar responsabilidad civil que agrave la interesada.
+siguientes, a los efectos de que examinen la causa en la secretaría del tribunal, formulen sus conclusiones y manifiesten su conformidad o no con las conclusiones acusatorias; de estar conforme se dicta sentencia sin celebrar el juicio oral; c) si el acusado no estuviera representado por defensor, se le concede un plazo de dos días para que lo designe y se apercibe de que, de no hacerlo, se le nombra de oficio; d) la defensa dispone de un plazo de tres días para presentar sus conclusiones, y se pronuncia en ellas sobre lo planteado por el fiscal con respecto a la práctica de pruebas en el juicio oral. 2. Presentados los escritos de calificación, el tribunal, en los tres días siguientes, procede conforme a lo dispuesto para el trámite de admisión de pruebas y señalamiento del juicio oral del procedimiento ordinario, con las modificaciones siguientes: a) Señala la fecha del juicio oral en los diez días siguientes; b) puede disponer que en el acto del juicio oral se prescinda de la práctica de pruebas, siempre que las partes hayan consignado esa posibilidad en sus respectivos escritos de conclusiones; c) puede disponer que en el acto del juicio oral solo se practiquen las pruebas imprescindibles, rechazando las demás. 3. Para la vista del juicio oral, en los casos en que se prescinda de la práctica de pruebas, se requiere la presencia de las partes, de las que se recibe la declaración si a ello se prestaran; el presidente del tribunal informa que tendrá en cuenta los medios de prueba acumulados en las actuaciones, pasando directamente a los informes. 4. Cuando el tribunal decida prescindir de la práctica de pruebas en el juicio oral no puede imponer sanción mayor ni más grave que la solicitada originalmente por el fiscal, ni declarar responsabilidad civil que agrave la interesada.
 
 ###### Artículo 808
 
@@ -4120,8 +4036,6 @@ Si las partes presentan documentos, estos son evaluados y, en caso que proceda, 
 ###### Artículo 809
 
 1. En el procedimiento abreviado el acta y la sentencia se redactan conforme a las reglas establecidas para el procedimiento ordinario; no obstante, cuando se manifieste conformidad con la acusación o de las partes con el fallo dictado en juicio oral prescindiendo de la práctica de pruebas, en la sentencia solo se mencionan o relacionan aquellas señaladas en las actuaciones que sirvieron de sustento a los hechos, sin necesidad de motivarlas. 2. Contra la sentencia dictada en juicio seguido por el procedimiento abreviado se autoriza el recurso de apelación ante el tribunal provincial popular competente o la sala correspondiente del Tribunal Supremo Popular, según el caso.
-
-7 de diciembre de 2021
 
 ###### Artículo 810
 
@@ -4150,8 +4064,6 @@ La aplicación retroactiva de la nueva ley penal, cuando resulte más favorable 
 ###### Artículo 815
 
 La aplicación retroactiva de la nueva ley penal se tramita y resuelve por el tribunal competente, del modo que se establece a continuación: a) Al recibir la solicitud por escrito o adoptar la decisión de oficio, ordena traer de inmediato a la vista las actuaciones referidas al caso; b) si estima necesaria cualquier otra información complementaria sobre el sancionado o asegurado, la solicita al órgano u organismo que, sin dilación, debe suministrarla; c) una vez tenidas a la vista las actuaciones y la información complementaria, de haber sido solicitada, el tribunal resuelve en el plazo de cinco días; d) contra el auto que resuelve la aplicación retroactiva de la nueva ley penal, el sancionado o asegurado, el fiscal y el querellante pueden interponer el recurso correspondiente.
-
-7 de diciembre de 2021
 
 ## LIBRO OCTAVO
 
@@ -4193,7 +4105,7 @@ Las sanciones principales y accesorias y las medidas de seguridad se ejecutan de
 
 1. La ejecución de las sanciones de privación de libertad y trabajo correccional con internamiento puede aplazarse por el tribunal que la dicte, a petición del fiscal, la dirección del centro laboral o de estudio, o el propio sancionado, cuando: a) Conforme al dictamen emitido por la comisión médica correspondiente, se determine que presenta una enfermedad o signos de ella que lo hace incompatible con el régimen penitenciario; en este caso el aplazamiento se acuerda por el tiempo necesario para el tratamiento médico; b) la sanción recaiga en una mujer en estado de gestación o con hijos menores de un año, en cuyo caso el aplazamiento se hace hasta que el menor rebase la edad mencionada;
 
-7 de diciembre de 2021 c) concurran circunstancias especiales en el centro laboral o de estudio, la entidad o unidad militar a la que se encuentra vinculado el sancionado, que aconsejen que la sanción no deba ser cumplida en ese momento; en este caso la ejecución de la sanción solo puede aplazarse por una sola vez, sin excederse de tres meses; si el sancionado no se presenta a cumplir la sanción al vencer el aplazamiento, el tribunal libra requisitoria para su búsqueda, captura y presentación; o d) exista otra circunstancia excepcional que amerite en justicia su aplazamiento, el que se concede por el tiempo que el tribunal considere necesario en atención a la causa que lo motiva. 2. Cuando la incompatibilidad sea declarada definitiva en el dictamen médico emitido, en el caso del apartado 1, inciso a) de este artículo, el tribunal puede conceder licencia extrapenal antes de comenzar a cumplir la sanción. 3. Corresponde al Ministerio de Salud Pública regular la creación y funcionamiento de las comisiones médicas a que hace referencia el apartado 1, inciso a) de este artículo.
+c) concurran circunstancias especiales en el centro laboral o de estudio, la entidad o unidad militar a la que se encuentra vinculado el sancionado, que aconsejen que la sanción no deba ser cumplida en ese momento; en este caso la ejecución de la sanción solo puede aplazarse por una sola vez, sin excederse de tres meses; si el sancionado no se presenta a cumplir la sanción al vencer el aplazamiento, el tribunal libra requisitoria para su búsqueda, captura y presentación; o d) exista otra circunstancia excepcional que amerite en justicia su aplazamiento, el que se concede por el tiempo que el tribunal considere necesario en atención a la causa que lo motiva. 2. Cuando la incompatibilidad sea declarada definitiva en el dictamen médico emitido, en el caso del apartado 1, inciso a) de este artículo, el tribunal puede conceder licencia extrapenal antes de comenzar a cumplir la sanción. 3. Corresponde al Ministerio de Salud Pública regular la creación y funcionamiento de las comisiones médicas a que hace referencia el apartado 1, inciso a) de este artículo.
 
 ###### Artículo 823
 
@@ -4219,7 +4131,7 @@ Sobre la responsabilidad civil
 
 Para la ejecutoria de los extremos a los que se refiere la responsabilidad civil dispuesta a favor de personas naturales, en un plazo de diez días, el tribunal libra
 
-7 de diciembre de 2021 los testimonios y facilita los datos y antecedentes necesarios que se requieran por los funcionarios de la Caja de Resarcimiento del Ministerio de Justicia; también notifica al beneficiario para que, dentro del plazo de los noventa días, se persone en la mencionada entidad, a los efectos de reclamar el cobro de lo debido.
+los testimonios y facilita los datos y antecedentes necesarios que se requieran por los funcionarios de la Caja de Resarcimiento del Ministerio de Justicia; también notifica al beneficiario para que, dentro del plazo de los noventa días, se persone en la mencionada entidad, a los efectos de reclamar el cobro de lo debido.
 
 ###### Artículo 827
 
@@ -4228,8 +4140,6 @@ Para la ejecutoria de los extremos a los que se refiere la responsabilidad civil
 ###### Artículo 828
 
 En los casos en que la persona natural o jurídica es beneficiaria de un contrato de seguro, la responsabilidad civil se ejecuta conforme a lo que establecen al respecto las legislaciones penal y civil, las disposiciones específicas que dicte el Consejo de Gobierno del Tribunal Supremo Popular y las normas jurídicas sobre la Caja de Resarcimiento.
-
-7 de diciembre de 2021
 
 #### SECCIÓN SEGUNDA
 
@@ -4259,8 +4169,6 @@ Las disposiciones de la presente sección son aplicables a los casos de personas
 
 El tribunal encargado del cumplimiento de la sentencia absolutoria o del sobreseimiento definitivo, comunica de inmediato lo resuelto al Registro Central de Sancionados y ordena que sean cancelados los antecedentes penales correspondientes, con copia de la resolución dictada y los datos identificativos del sancionado, la sentencia anulada y el proceso de su razón.
 
-7 de diciembre de 2021
-
 ###### Artículo 834
 
 1. Cuando la sentencia anulada en revisión hubiera dispuesto la sanción accesoria de comiso o confiscación de bienes, el tribunal encargado del cumplimiento de la sentencia absolutoria comunica a la entidad depositaria la devolución del bien y cuando ello no sea posible por haber sido comercializado o por otra causa justificada, se procede de conformidad con las disposiciones del Ministerio de Finanzas y Precios; en ningún caso se procede a la devolución o indemnización de bienes cuya procedencia, tenencia o uso sea ilícito, según las regulaciones vigentes. 2. Similar comunicación se expide al Ministerio de la Construcción y al Ministerio de la Agricultura, cuando se trate de inmuebles urbanos o rurales.
@@ -4281,7 +4189,7 @@ Cuando en virtud de la sentencia anulada, el sancionado que resulte absuelto hub
 
 1. Con la información antes descrita el tribunal forma un expediente y lo remite al Ministerio de Trabajo y Seguridad Social, para que proceda a realizar los cálculos del monto total de la indemnización y se efectúe su pago en correspondencia con las disposiciones del Ministerio de Finanzas y Precios. 2. En el caso de los trabajadores de las formas de gestión no estatal, los cálculos de los ingresos dejados de percibir se hacen sobre la base del promedio de las declaraciones sobre ingresos presentadas ante la Oficina de Administración Tributaria en los dos períodos fiscales anteriores a que fuera privado de libertad; de no haberse completado siquiera un período fiscal en cuanto a la actividad desarrollada legalmente, el interesado
 
-7 de diciembre de 2021 debe presentar, debidamente certificado, el estado de cuentas de los meses en que haya operado su actividad antes de ser detenido o preso.
+debe presentar, debidamente certificado, el estado de cuentas de los meses en que haya operado su actividad antes de ser detenido o preso.
 
 ###### Artículo 839
 
@@ -4299,13 +4207,11 @@ Las controversias sobre dominio, posesión o mejor derecho solo pueden ser promo
 
 PRIMERA: Corresponde al Ministerio del Interior acreditar la identidad de las personas imputadas, aseguradas, acusadas y sancionadas, por cuantos medios sean conducentes, ya sea en la tramitación de la fase investigativa como en los trámites posteriores del proceso, incluso en la ejecución de las sentencias. SEGUNDA: En cualquier fase del proceso penal puede ser solicitada la extracción de documentos del atestado, expediente, o causa por quien lo haya presentado; de accederse se confecciona acta en la que se consignan los folios del documento, su clase y demás datos necesarios para su identificación, con expresión del destino que se le haya dado; dicha acta ocupa el lugar del último documento desglosado y debe ser foliada; cuando el documento constituya fundamento del fallo, se deniega dicha pretensión. TERCERA: Las acciones, diligencias y trámites del proceso penal se hacen constar por escrito, debidamente foliadas consecutivamente con sus carátulas correspondientes; de incurrirse en error al enumerar las hojas, se colocan entre paréntesis los números equivocados, se consigna a su lado los que realmente corresponden y se extiende acta de la rectificación, que se une al expediente. No se admiten tachaduras, enmiendas ni se escribe entre líneas en las diligencias que se practiquen; de ocurrir, al final se consignan las equivocaciones en que se haya incurrido y si se advierten errores después de firmada el acta, se hacen constar en diligencia aparte, la que se firma por los que hayan suscrito la anterior. CUARTA: Cuando se extravíe o destruya un atestado, expediente o causa, se reconstruyen las actuaciones, sin perjuicio de exigirse la responsabilidad que corresponda. QUINTA: A los efectos de esta Ley, se entiende por: a) Bienes: los activos de cualquier tipo, corporales o incorporales, muebles o inmuebles, tangibles o intangibles, y los documentos o instrumentos legales que acrediten la propiedad u otros derechos sobre dichos activos; b) domicilio o vivienda habitada: edificio o lugar cerrado o la parte de él que sirve de morada permanente o temporal a cualquier persona, y las azoteas, espacios, patios y jardines cercados, contiguos a ella o con acceso a su interior; c) violencia familiar: maltrato físico, psíquico o patrimonial, ya sea por acción u omisión, en el que agresores y víctimas tuvieron o mantienen relaciones de pareja, y
 
-7 de diciembre de 2021 el que se produce entre parientes consanguíneos o afines. Igual tratamiento se confiere a los hechos de esta naturaleza cometidos entre personas con relaciones de convivencia; d) violencia de género: maltrato físico, psíquico o patrimonial, por acción o por omisión, ocasionado por razón del género; e) acusador particular: a la persona con facultades para sostener la acusación cuando el fiscal renuncie a hacerlo o solicite el sobreseimiento definitivo, y ella la asuma; y f) acusador privado: a la persona que mediante querella sostiene la acusación por tratarse de un delito de persecución privada. SEXTA: Las cuotas a que hace referencia esta Ley están conformadas por montos dinerarios cuyo límite mínimo es de un peso y máximo de diez pesos. SÉPTIMA: A los efectos de esta norma, se entiende por Ley, la Ley del Proceso Penal.
+el que se produce entre parientes consanguíneos o afines. Igual tratamiento se confiere a los hechos de esta naturaleza cometidos entre personas con relaciones de convivencia; d) violencia de género: maltrato físico, psíquico o patrimonial, por acción o por omisión, ocasionado por razón del género; e) acusador particular: a la persona con facultades para sostener la acusación cuando el fiscal renuncie a hacerlo o solicite el sobreseimiento definitivo, y ella la asuma; y f) acusador privado: a la persona que mediante querella sostiene la acusación por tratarse de un delito de persecución privada. SEXTA: Las cuotas a que hace referencia esta Ley están conformadas por montos dinerarios cuyo límite mínimo es de un peso y máximo de diez pesos. SÉPTIMA: A los efectos de esta norma, se entiende por Ley, la Ley del Proceso Penal.
 
 #### DISPOSICIONES TRANSITORIAS
 
 PRIMERA: Las disposiciones contenidas en esta Ley son de aplicación a los actos procesales pendientes de realizar en los procesos que, al tiempo de su entrada en vigor, se encontraban en tramitación, teniendo plena eficacia los realizados con arreglo a las regulaciones anteriores. SEGUNDA: Hasta tanto se dicte y ponga en vigor el nuevo Código Penal, se mantiene vigente el procedimiento que regula la Ley de Procedimiento Penal en el Libro Sexto, del Título IV, Capítulo I, para la aplicación de medidas de seguridad predelictivas; cuyo Artículo 415 es objeto de las modificaciones siguientes: a) Si el pretenso asegurado es detenido por la Policía durante la tramitación del expediente, desde el momento de su detención tiene derecho a nombrar defensor de su elección o reclamar que se le designe uno de oficio, quien puede examinar las actuaciones y proponer los medios de pruebas que estime convenientes a su defensa; b) cuando la Policía concluya el expediente y antes de presentarlo al Fiscal, si el pretenso asegurado se encuentra libre, lo instruye de las imputaciones en su contra, del derecho a nombrar defensor de su elección, examinar las actuaciones y proponer los medios de pruebas que estime pertinentes, por sí mismo o a través de su defensor designado, todo lo que se cumple en un plazo de dos días; c) los medios de prueba que proponga el pretenso asegurado o su defensor y sean admitidos por su pertinencia, se practican de inmediato por la Policía, y sus resultados se incorporan al expediente; d) una vez cumplido lo regulado en los incisos anteriores, la Policía presenta el expediente al Fiscal; e) presentado el expediente al tribunal, si se estima por este órgano que se encuentra completo, se radica y, de inmediato, se le designa defensor de oficio al pretenso asegurado que no lo haya designado; f) el defensor puede examinar las actuaciones y proponer medios de prueba, en cualquier momento anterior a la comparecencia y al comienzo de esta; g) culminado el trámite anterior, el tribunal admite las pruebas pertinentes que hayan sido propuestas por el Fiscal, por el pretenso asegurado y por su defensor, y cualquier otra que se acuerde de oficio y señala la vista a celebrarse en un plazo de diez días.
-
-7 de diciembre de 2021
 
 #### DISPOSICIONES FINALES
 
