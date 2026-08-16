@@ -13,7 +13,7 @@ journal_issue: "No. 139 Ordinaria de 2021"
 
 HAGO SABER: Que la Asamblea Nacional del Poder Popular, en la sesión del día 28 de octubre de 2021, correspondiente al Séptimo Período Ordinario de Sesiones de la IX Legislatura, ha aprobado lo siguiente: POR CUANTO: La Constitución de la República, en sus artículos 1, 92 y 147, define que Cuba es un Estado socialista de derecho y justicia social, reconoce el acceso de las personas a los órganos judiciales a fin de obtener una tutela efectiva de sus derechos e intereses legítimos y determina que el Estado garantiza dicho acceso, de conformidad con la ley; igualmente establece que la función de impartir justicia dimana del pueblo y es ejercida en su nombre por el Tribunal Supremo Popular y los demás tribunales que la ley instituye. POR CUANTO: La realidad de la sociedad y del Estado cubanos requiere atemperar el ordenamiento jurídico y la aplicación del Derecho a los postulados de la Constitución, como norma jurídica suprema, de lo que se deriva el necesario perfeccionamiento de la actividad judicial y del ordenamiento procesal en función de propiciar mayor eficacia en la garantía de los derechos e intereses legítimos de las personas frente al funcionamiento de la Administración pública y en la defensa del interés público. POR CUANTO: Las regulaciones relativas al proceso administrativo, contenidas en la vigente Ley No. 7 “Ley de Procedimiento Civil, Administrativo, Laboral y Económico”, de 19 de agosto de 1977, a la luz del nuevo marco constitucional, no resultan un mecanismo idóneo para asegurar eficazmente la tutela judicial de las personas frente al funcionamiento administrativo, ni la defensa del interés público y la garantía de la buena administración pública, por lo que es necesario desarrollar legislativamente el proceso administrativo, de conformidad con los postulados de la Constitución de la República. POR CUANTO: La Disposición Transitoria Décima de la Constitución de la República encomendó al Consejo de Gobierno del Tribunal Supremo Popular la presentación de esta Ley.
 
-7 de diciembre de 2021 POR TANTO: La Asamblea Nacional del Poder Popular, en el ejercicio de la facultad que le confiere el Artículo 108, inciso c), de la Constitución de la República, aprueba la siguiente: LEY No. 142 DEL PROCESO ADMINISTRATIVO
+POR TANTO: La Asamblea Nacional del Poder Popular, en el ejercicio de la facultad que le confiere el Artículo 108, inciso c), de la Constitución de la República, aprueba la siguiente: LEY No. 142 DEL PROCESO ADMINISTRATIVO
 
 ## TÍTULO I
 
@@ -51,7 +51,7 @@ El ejercicio de la jurisdicción, en materia administrativa, corresponde, exclus
 
 Corresponden a la jurisdicción en materia administrativa las demandas que se establecen en relación con los actos administrativos, las disposiciones reglamentarias, actuaciones materiales y omisiones de: a) El Consejo de Ministros, en el ámbito de sus competencias ejecutivo-administrativas, su Comité Ejecutivo y sus dependencias o las entidades subordinadas o adscritas; b) los organismos de la Administración Central del Estado, sus entidades subordinadas o adscritas y, en lo correspondiente, sus delegaciones o direcciones territoriales; c) las entidades y empresas nacionales, provinciales o municipales que prestan servicios públicos, realizan alguna función pública o ejercen potestades públicas; d) los gobernadores, en el ámbito de sus competencias ejecutivo-administrativas y las estructuras de la Administración provincial, así como sus dependencias y entidades subordinadas o adscritas;
 
-7 de diciembre de 2021 e) los Consejos de la Administración municipal y demás estructuras de la Administración municipal, sus dependencias y entidades subordinadas o adscritas; f) la Contraloría General de la República; g) la Fiscalía General de la República, salvo en lo dispuesto en el Artículo 9, inciso h), de esta Ley; h) las organizaciones y entidades de base asociativa de carácter profesional y con fines públicos.
+e) los Consejos de la Administración municipal y demás estructuras de la Administración municipal, sus dependencias y entidades subordinadas o adscritas; f) la Contraloría General de la República; g) la Fiscalía General de la República, salvo en lo dispuesto en el Artículo 9, inciso h), de esta Ley; h) las organizaciones y entidades de base asociativa de carácter profesional y con fines públicos.
 
 ###### Artículo 7
 
@@ -69,8 +69,6 @@ También se excluyen: a) Los acuerdos de la Asamblea Nacional del Poder Popular 
 
 1. La jurisdicción en materia administrativa conoce, en todo caso, de las cuestiones que se susciten sobre la responsabilidad patrimonial de la Administración pública, aun cuando esta se derive de la ejecución de cualquiera de las disposiciones que se refieren en el artículo anterior. 2. También conoce de la responsabilidad patrimonial derivada de lo dispuesto en el Artículo 6 de esta Ley.
 
-7 de diciembre de 2021
-
 ###### Artículo 11
 
 1. La jurisdicción en materia administrativa se extiende al conocimiento de las cuestiones prejudiciales e incidentales relacionadas con el objeto de la pretensión de materias pertenecientes a otros órdenes jurisdiccionales directamente relacionados con él, con excepción de las de carácter penal y lo dispuesto en los tratados internacionales en vigor para la República de Cuba. 2. La decisión que se pronuncie en el marco del conocimiento de esas cuestiones no produce efectos fuera del proceso en que se dicte y puede ser revisada por la jurisdicción correspondiente.
@@ -87,7 +85,7 @@ COMPETENCIA
 
 1. Corresponde al Tribunal Provincial Popular conocer, en primera instancia, de las demandas: a) En materia de contravenciones, sancionadas por autoridades nacionales; b) contra actos administrativos, disposiciones reglamentarias, actuaciones materiales y omisiones de entidades provinciales o nacionales, en primera instancia, con excepción de las determinadas en el Artículo 16, incisos a) y b), de esta Ley; c) de reparación o indemnización de daños y perjuicios por responsabilidad patrimonial de la Administración pública o derivada de lo dispuesto en el Artículo 7 de esta Ley; d) de contenido económico cuya cuantía sea considerable, inestimable o indeterminable; e) para la expropiación forzosa por razones de utilidad pública o interés social; f) derivadas de confiscación; g) las que surjan con motivo del incumplimiento de las regulaciones sobre protección al medio ambiente y los recursos naturales, o relacionadas con los daños ambientales en el territorio nacional, comprendidas las aguas interiores, el mar territorial, la zona económica exclusiva y la plataforma continental; h) las pretensiones resarcitorias o de cumplimiento para la preservación del medio ambiente y la protección de los recursos naturales; i) en materia de infracciones electorales, cualquiera que sea la autoridad sancionadora; j) los demás asuntos que no estén atribuidos por esta Ley a otro tribunal. 2. También es competente para conocer de los recursos de apelación que se interpongan contra las sentencias y demás resoluciones definitivas del Tribunal Municipal Popular.
 
-7 de diciembre de 2021 3. El Consejo de Gobierno del Tribunal Supremo Popular determina lo que se considera cuantía considerable, inestimable o indeterminable, a efectos de lo dispuesto en este artículo. 4. En el supuesto del inciso a) de este artículo, el tribunal competente es el del territorio donde ocurrió la contravención.
+3. El Consejo de Gobierno del Tribunal Supremo Popular determina lo que se considera cuantía considerable, inestimable o indeterminable, a efectos de lo dispuesto en este artículo. 4. En el supuesto del inciso a) de este artículo, el tribunal competente es el del territorio donde ocurrió la contravención.
 
 ###### Artículo 14
 
@@ -112,8 +110,6 @@ El tribunal competente para conocer de una reclamación lo es también para cono
 ###### Artículo 19
 
 1. La competencia en materia administrativa es improrrogable. 2. El tribunal está obligado a declarar su incompetencia, de oficio o a instancia de parte. 3. Declarada la incompetencia, se remiten las actuaciones al tribunal que se estime competente; si la competencia pudiera corresponder a un tribunal superior, se está a lo que este resuelva.
-
-7 de diciembre de 2021
 
 ## TÍTULO III
 
@@ -150,8 +146,6 @@ Están legitimados para demandar: 1. El que alegue la titularidad de un derecho 
 ###### Artículo 24
 
 No pueden demandar a las entidades administrativas, en relación con sus actos administrativos, disposiciones reglamentarias, actuaciones materiales y omisiones: a) Los órganos de aquellas y los miembros de sus órganos colegiados, salvo que una ley lo autorice; b) las entidades no estatales o los particulares, cuando obren por delegación o como meros agentes o mandatarios de ellas.
-
-7 de diciembre de 2021
 
 ###### Artículo 25
 
@@ -197,7 +191,7 @@ Representación y defensa de las partes y los terceros
 
 1. En el caso de ser varios los actores o los demandados, si el fundamento de la pretensión es similar o se hace uso de iguales alegaciones o excepciones, pueden litigar unidos y bajo una misma asistencia jurídica; si no comparecen de esta forma, el tribunal los instruye de la conveniencia procesal de hacerlo.
 
-7 de diciembre de 2021 2. Si los fundamentos o excepciones son distintas, pueden litigar separadamente. 3. Lo previsto en los apartados anteriores no se aplica a la representación de la Administración pública.
+2. Si los fundamentos o excepciones son distintas, pueden litigar separadamente. 3. Lo previsto en los apartados anteriores no se aplica a la representación de la Administración pública.
 
 ###### Artículo 34
 
@@ -251,8 +245,6 @@ Pretensiones contra los actos administrativos
 
 Pueden deducirse pretensiones en relación con los actos administrativos definitivos y con los de trámite que decidan, directa o indirectamente, el fondo del asunto o determinen la imposibilidad de continuar el proceso.
 
-7 de diciembre de 2021
-
 ###### Artículo 43
 
 1. No son impugnables los actos que sean reproducción de otros anteriores definitivos y firmes, ni los confirmatorios de actos o acuerdos consentidos por no haber sido recurridos oportunamente. 2. Tampoco es impugnable el acto administrativo por quien, después de notificado, lo consienta expresa o tácitamente, salvo que se demuestre que en dicho consentimiento se incurrió en error, de hecho, o de derecho.
@@ -288,8 +280,6 @@ Pueden formularse pretensiones en relación con las omisiones de la Administraci
 ###### Artículo 50
 
 1. En el caso del inciso b) del artículo anterior, el tribunal se limita a evaluar la legitimidad del acto y, en su caso, ordena la ejecución. 2. Si se deduce oposición se le da el tratamiento previsto para los incidentes; de ser infundada se rechaza de plano.
-
-7 de diciembre de 2021
 
 #### SECCIÓN QUINTA
 
@@ -347,8 +337,6 @@ En caso de que no se admita la acumulación o se archive el proceso por esa caus
 
 El demandante puede, previo a la celebración de la audiencia, ampliar la pretensión a cualquier acto, disposición reglamentaria, actuación material u omisión que guarde relación, con la que dio lugar al proceso.
 
-7 de diciembre de 2021
-
 ###### Artículo 60
 
 La acumulación de procesos se rige por lo establecido en el “Código de Procesos”.
@@ -401,8 +389,6 @@ Cualquier persona legitimada para demandar en el proceso administrativo puede so
 
 1. Las medidas cautelares que se adopten deben limitarse a lo necesario para evitar la lesión de los intereses defendidos por el solicitante. 2. El tribunal puede adoptar otra u otras medidas cautelares cuando sea necesario para evitar la lesión de esos intereses o sea menos gravoso para otros intereses, públicos o privados.
 
-7 de diciembre de 2021
-
 #### SECCIÓN SEGUNDA
 
 Tipos de medidas cautelares
@@ -430,8 +416,6 @@ Procedimiento
 ###### Artículo 73
 
 Cuando la medida se solicite antes de la interposición de la demanda, se presenta ante el tribunal competente para conocer del proceso y, en ella, se indica: a) La identificación del solicitante, del futuro demandado y de los terceros interesados, en su caso; b) la pretensión de la que depende el proceso; c) la medida cautelar que se propone y las razones que la justifican.
-
-7 de diciembre de 2021
 
 ###### Artículo 74
 
@@ -477,7 +461,7 @@ DEMANDA
 
 1. El proceso administrativo se inicia con la presentación de la demanda, en la que se consignan, con la debida separación, los hechos, los fundamentos de Derecho
 
-7 de diciembre de 2021 y las pretensiones que se deducen, en justificación de las cuales pueden alegarse cuantas razones procedan, aunque no se expusieran previamente en la vía administrativa. 2. Al escrito de demanda se acompañan los documentos que acrediten la representación y la legitimación, así como la copia o traslado de la disposición o resolución, con expresión de su notificación o, cuando menos, la indicación del expediente en que recayó o el medio oficial en que fue publicada. 3. Al escrito de demanda, se acompañan, también, los medios de prueba para acreditar los hechos.
+y las pretensiones que se deducen, en justificación de las cuales pueden alegarse cuantas razones procedan, aunque no se expusieran previamente en la vía administrativa. 2. Al escrito de demanda se acompañan los documentos que acrediten la representación y la legitimación, así como la copia o traslado de la disposición o resolución, con expresión de su notificación o, cuando menos, la indicación del expediente en que recayó o el medio oficial en que fue publicada. 3. Al escrito de demanda, se acompañan, también, los medios de prueba para acreditar los hechos.
 
 ###### Artículo 82
 
@@ -498,8 +482,6 @@ Si en el escrito de demanda no se cumplen los requisitos señalados en los artí
 ###### Artículo 86
 
 1. Antes de dar traslado de la demanda, el tribunal aprecia, de oficio, la falta de jurisdicción o de competencia. 2. Admitida la demanda, el tribunal reclama los expedientes administrativos directamente relacionados con el acto o disposición impugnados, los cuales deben ser remitidos dentro de los diez días siguientes, contados desde el día siguiente a que se reciba el oficio, bajo la personal y directa responsabilidad de quien se demanda. 3. Si en el plazo señalado no se recibe el expediente o se remite incompleto, el tribunal ordena requerir al funcionario responsable de la entidad para que lo entregue dentro de los tres días, contados desde el día siguiente al requerimiento, con el apercibimiento de que, si no cumple lo ordenado, se procede de conformidad con lo dispuesto en el Artículo 22 de esta Ley, sin perjuicio de otras acciones en correspondencia con la legislación vigente. 4. En el supuesto de que el interesado haya solicitado diligencias preliminares, puede presentar la demanda sin esperar el vencimiento de los plazos señalados en los artículos 62 y 63 de esta Ley, en cuyo caso el tribunal reclama a la Administración pública o entidad demandada los expedientes administrativos para que los remita dentro de los cinco días siguientes; recibido el expediente, se notifica al demandante para que pueda ampliar la demanda, en el plazo de cinco días.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO II
 
@@ -541,8 +523,6 @@ Contestada la demanda o vencido el plazo para hacerlo, el tribunal puede convoca
 
 1. Las partes concurren a la audiencia asistidas por sus representantes procesales. 2. La incomparecencia de estos últimos es causa de suspensión del acto y se dispone un nuevo señalamiento. 3. La ausencia injustificada del representante procesal da lugar a la imposición de una multa que no exceda de trescientas cuotas y comunicación al superior jerárquico.
 
-7 de diciembre de 2021
-
 ###### Artículo 95
 
 1. Si las partes no comparecen, a pesar de constar debidamente citadas, el tribunal puede suspender el acto y realizar un nuevo señalamiento en un plazo que no exceda de diez días. 2. En caso de ausencia de la parte, por motivos justificados, el tribunal puede autorizar la celebración del acto solo con su representante.
@@ -567,7 +547,7 @@ Concluida la práctica de las pruebas o el trámite a que se refieren los aparta
 
 1. Cuando la urgencia del asunto lo amerite, el tribunal puede, de oficio o a instancia de parte, reducir los plazos establecidos en esta Ley hasta la mitad, con el propósito de adoptar una decisión judicial lo más pronta posible. 2. Este proceder es preceptivo en los supuestos siguientes: a) Las actuaciones materiales manifiestamente ilegítimas; b) las prestaciones de dar o hacer de excepcional urgencia; c) las multas por contravenciones;
 
-7 de diciembre de 2021 d) la confiscación; e) los asuntos de limitado valor económico.
+d) la confiscación; e) los asuntos de limitado valor económico.
 
 ###### Artículo 101
 
@@ -604,8 +584,6 @@ La entidad administrativa facultada legalmente para dictar la resolución de dec
 ###### Artículo 107
 
 1. Al escrito de promoción se acompaña la resolución fundada, con el contenido siguiente: a) La declaración de utilidad pública o del interés social que justifique la expropiación; b) la relación de los bienes o derechos objeto de la expropiación, con sus correspondientes descripciones y su situación jurídica; c) la explicación razonada de la necesidad concreta de adquirir y ocupar dichos bienes o derechos por ser indispensables para el fin de la expropiación; d) el avalúo de los bienes objeto de la expropiación, su forma de pago y, en su caso, la descripción y el avalúo de los bienes que se proponga entregar a cambio de los que sean objeto de la expropiación, con expresión de las condiciones y términos de la pretendida operación. 2. Al escrito de promoción se adjunta, también, el expediente administrativo en que consten las negociaciones previas y los detalles sobre la falta de acuerdo.
-
-7 de diciembre de 2021
 
 ###### Artículo 108
 
@@ -651,7 +629,7 @@ Contenido y efectos de la sentencia
 
 1. Las sentencias deben ser claras y motivadas. 2. Al dictar sentencia, el tribunal decide sobre la totalidad de las cuestiones planteadas por las partes y los terceros que hayan intervenido en el proceso y, en
 
-7 de diciembre de 2021 la parte dispositiva, expresa, con precisión, los términos en que debe cumplirse el mandato judicial. 3. Las sentencias se dictan dentro de los veinte días siguientes de haber quedado el proceso concluso para dicha resolución, salvo que un precepto expreso prescriba plazo distinto.
+la parte dispositiva, expresa, con precisión, los términos en que debe cumplirse el mandato judicial. 3. Las sentencias se dictan dentro de los veinte días siguientes de haber quedado el proceso concluso para dicha resolución, salvo que un precepto expreso prescriba plazo distinto.
 
 ###### Artículo 116
 
@@ -685,7 +663,7 @@ Extensión de los efectos de la sentencia
 
 1. La sentencia que reconoce una situación jurídica individualizada produce efectos entre las partes, los que pueden extenderse a quienes demuestren encontrarse en idéntica situación, previa solicitud a la entidad administrativa, dentro del año siguiente a la última notificación de la sentencia.
 
-7 de diciembre de 2021 2. Si la solicitud de la extensión de los efectos de la sentencia se desestima por la entidad administrativa o no es respondida en el plazo de treinta días naturales, el asunto puede promoverse ante el tribunal que la dictó, en trámite de ejecución, por la vía de los incidentes, dentro de los treinta días siguientes, acompañando los documentos que acrediten la identidad jurídica con el contenido de la sentencia.
+2. Si la solicitud de la extensión de los efectos de la sentencia se desestima por la entidad administrativa o no es respondida en el plazo de treinta días naturales, el asunto puede promoverse ante el tribunal que la dictó, en trámite de ejecución, por la vía de los incidentes, dentro de los treinta días siguientes, acompañando los documentos que acrediten la identidad jurídica con el contenido de la sentencia.
 
 #### SECCIÓN TERCERA
 
@@ -718,8 +696,6 @@ Las condenas al pago de cantidades líquidas, dispuestas por resolución firme, 
 ###### Artículo 129
 
 Lo dispuesto en el “Código de Procesos” sobre la ejecución de las resoluciones judiciales, resulta de aplicación en esta materia, en lo pertinente.
-
-7 de diciembre de 2021
 
 ### CAPÍTULO II
 
@@ -781,8 +757,6 @@ Satisfacción extraprocesal de la pretensión
 
 1. Si durante la tramitación del proceso la parte demandada reconoce extraprocesalmente las pretensiones del demandante, cualquiera de las partes o un tercero personado en el asunto puede ponerlo en conocimiento del tribunal. 2. El tribunal escucha a las partes en audiencia y, comprobado lo alegado, dicta auto en el que declara la terminación del proceso, excepto que se infrinja manifiestamente el ordenamiento jurídico o se lesione el interés público, en cuyo caso dicta la sentencia que considere ajustada a Derecho.
 
-7 de diciembre de 2021
-
 ###### Artículo 140
 
 1. Si el demandante desiste del proceso por reconocerse su pretensión en vía administrativa y, después, se revoca ese reconocimiento, total o parcialmente, puede pedir, en el plazo de los cuarenta y cinco días siguientes a la notificación de esa decisión, que continúe el proceso en el estado en que se encontraba en el momento del desistimiento, y se amplía la pretensión a la decisión revocatoria. 2. La reanudación del proceso, deja sin efecto la decisión que aprobó el desistimiento.
@@ -819,4 +793,4 @@ Las resoluciones firmes solo pueden ser examinadas mediante el proceso de revisi
 
 PRIMERA: Se faculta al Consejo de Gobierno del Tribunal Supremo Popular, de conformidad con lo dispuesto en el Artículo 148 de la Constitución de la República, para dictar las disposiciones que resulten necesarias a fin de garantizar la efectiva implementación de esta Ley y su aplicación uniforme por los tribunales de justicia.
 
-7 de diciembre de 2021 SEGUNDA: Se derogan: 1. De la Ley No. 7, de 19 de agosto de 1977, “De Procedimiento Civil, Administrativo, Laboral y Económico”, la segunda parte, referida al procedimiento administrativo, artículos 654 al 695; 2. Las demás disposiciones normativas que se contrapongan a lo establecido por la presente. TERCERA: Esta ley entra en vigor el primero de enero de 2022. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional de Poder Popular, Palacio de Convenciones, en La Habana, a los 28 días del mes de octubre de 2021. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel Mario Díaz-Canel Bermúdez Presidente de la República
+SEGUNDA: Se derogan: 1. De la Ley No. 7, de 19 de agosto de 1977, “De Procedimiento Civil, Administrativo, Laboral y Económico”, la segunda parte, referida al procedimiento administrativo, artículos 654 al 695; 2. Las demás disposiciones normativas que se contrapongan a lo establecido por la presente. TERCERA: Esta ley entra en vigor el primero de enero de 2022. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la sala de sesiones de la Asamblea Nacional de Poder Popular, Palacio de Convenciones, en La Habana, a los 28 días del mes de octubre de 2021. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel Mario Díaz-Canel Bermúdez Presidente de la República
