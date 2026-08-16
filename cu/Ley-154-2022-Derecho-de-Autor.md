@@ -21,7 +21,7 @@ HAGO SABER: Que la Asamblea Nacional del Poder Popular, en su sesión de 16 mayo
 
 1. La presente Ley regula el derecho de las personas sobre su creación literaria y artística, y el ejercicio de este.
 
-5 de diciembre de 2022 2. A los efectos de esta Ley, la expresión creación intelectual literaria y artística comprende los campos de las bellas letras, del arte, el científico, el educacional, el periodístico, el comunicacional y el técnico.
+2. A los efectos de esta Ley, la expresión creación intelectual literaria y artística comprende los campos de las bellas letras, del arte, el científico, el educacional, el periodístico, el comunicacional y el técnico.
 
 ###### Artículo 2
 
@@ -55,8 +55,6 @@ Creaciones protegidas
 
 Esta Ley protege lo siguiente: 1. Las obras originales, expresadas o reproducibles por cualquier medio, comprendidas, entre otras: a) La obra escrita y la oral; b) la obra musical, con letra o sin ella; c) la obra dramática y la dramático-musical, la coreográfica y la pantomímica, u otras de las artes escénicas; d) la obra cinematográfica u otra audiovisual; e) la obra de dibujo, diseño, pintura, grabado, escultura u otras de las artes visuales, así como sus bocetos; f) el performance u otras formas de expresión del arte experimental; g) la obra de arte aplicado, en la medida que la expresión de su contenido artístico pueda ser separado del carácter industrial de los objetos a los cuales estén incorporadas; h) la obra fotográfica y la expresada por procedimiento análogo a la fotografía; i) la obra arquitectónica y de ingeniería y su plano, maqueta, croquis, diseño o proyecto; j) el mapa, gráfico y diseño topográfico y geográfico; y k) el programa y aplicación informática. 2. La actuación, canto, baile u otra forma de interpretación o ejecución de una obra o una manifestación del patrimonio cultural.
 
-5 de diciembre de 2022
-
 ###### Artículo 8
 
 También, se protege en esta Ley las obras derivadas, en cuanto tenga de original y sin perjuicio, en su caso, del derecho del autor de la obra preexistente, tales como las siguientes: a) La traducción, adaptación, versión y demás transformaciones de carácter creativo realizadas a partir de una obra original; b) el arreglo musical; c) el compendio y resumen; y d) la colección de obras, la enciclopedia, la antología u otra compilación que por la selección o disposición de las materias constituya una creación original.
@@ -85,7 +83,7 @@ Si no se identifica claramente al autor, por haberse divulgado la obra en forma 
 
 1. Si dos o más autores crean en colaboración una obra, las facultades de carácter económico sobre el resultado unitario de esta corresponden a todos ellos en la proporción que determinen; a falta de acuerdo entre ellos, se resuelve por métodos alternos de solución de conflictos o por la vía judicial. 2. Para divulgar y modificar la obra se requiere el consentimiento de todos los coautores; a falta de acuerdo entre ellos, se resuelve por métodos alternos de solución de conflictos o por la vía judicial. 3. Para utilizar la obra en forma diferente a la que fue divulgada originalmente se requiere el consentimiento de todos los coautores, pero una vez divulgada, ninguno de ellos puede variar su consentimiento para utilizarla en la forma que se divulgó.
 
-5 de diciembre de 2022 4. Los coautores de la obra pueden explotar separadamente su aporte individual, a menos que ello perjudique la explotación de la obra en común o salvo pacto expreso en contrario.
+4. Los coautores de la obra pueden explotar separadamente su aporte individual, a menos que ello perjudique la explotación de la obra en común o salvo pacto expreso en contrario.
 
 ###### Artículo 14
 
@@ -111,7 +109,7 @@ Corresponden al autor las facultades de carácter moral siguientes: a) Reivindic
 
 Corresponden al artista intérprete o ejecutante las facultades de carácter moral siguientes: a) Reivindicar el reconocimiento de su condición de artista, de modo que se acredite su nombre o seudónimo asociado a la creación, excepto cuando la omisión se justifique por la manera de utilizar la interpretación o ejecución;
 
-5 de diciembre de 2022 b) oponerse a cualquier deformación, modificación, alteración o atentado contra su interpretación o ejecución, que suponga perjuicio a sus legítimos intereses o menoscabo a su reputación; c) oponerse al doblaje de su interpretación en su propia lengua; y d) retirar su creación de la circulación por cambios en sus convicciones, en cuyo caso indemniza al utilizador legítimo por los daños y perjuicios que ocasione; esta facultad no es ejercitable en detrimento de los intereses legítimos de otros creadores; si el creador decidiera reiniciar la explotación de la creación, tiene prioridad para ello el utilizador legítimo al momento de la retirada.
+b) oponerse a cualquier deformación, modificación, alteración o atentado contra su interpretación o ejecución, que suponga perjuicio a sus legítimos intereses o menoscabo a su reputación; c) oponerse al doblaje de su interpretación en su propia lengua; y d) retirar su creación de la circulación por cambios en sus convicciones, en cuyo caso indemniza al utilizador legítimo por los daños y perjuicios que ocasione; esta facultad no es ejercitable en detrimento de los intereses legítimos de otros creadores; si el creador decidiera reiniciar la explotación de la creación, tiene prioridad para ello el utilizador legítimo al momento de la retirada.
 
 ###### Artículo 19
 
@@ -133,7 +131,7 @@ Corresponden al autor las facultades de carácter económico de autorizar o impe
 
 Corresponden al artista intérprete o ejecutante las facultades de carácter económico de impedir, cuando se emprendan sin su autorización, lo siguiente: a) La fijación de su creación no fijada; b) la reproducción, directa o indirecta, mediante la obtención de copias de la fijación o grabación de su creación y su distribución a través de la puesta a disposición del
 
-5 de diciembre de 2022 público, de soportes materiales que contienen dicha creación, mediante venta u otro medio de transmisión de la propiedad o la posesión; c) la comunicación pública de su creación, excepto cuando la interpretación o ejecución es transmitida por la radio o la televisión o se realiza a partir de una fijación previamente autorizada; y d) la puesta a disposición del público de su creación en redes informáticas de forma tal que cualquier persona puede acceder a la creación desde el lugar y en el momento que elija.
+público, de soportes materiales que contienen dicha creación, mediante venta u otro medio de transmisión de la propiedad o la posesión; c) la comunicación pública de su creación, excepto cuando la interpretación o ejecución es transmitida por la radio o la televisión o se realiza a partir de una fijación previamente autorizada; y d) la puesta a disposición del público de su creación en redes informáticas de forma tal que cualquier persona puede acceder a la creación desde el lugar y en el momento que elija.
 
 ###### Artículo 24
 
@@ -166,8 +164,6 @@ El propietario u otra persona que ostente derechos reales sobre el objeto materi
 ###### Artículo 31
 
 El propietario u otra persona que ostente derechos sobre el objeto material que contiene una obra de las artes visuales o de un manuscrito, adquiere, por este título, la facultad de exposición pública de la obra, aunque esta no haya sido divulgada, salvo que el creador la excluya expresamente en el acto de enajenación del original.
-
-5 de diciembre de 2022
 
 ###### Artículo 32
 
@@ -213,7 +209,7 @@ Sin perjuicio de los derechos que corresponden a los autores de las obras preexi
 
 Se presume que el autor o titular de la facultad de transformación de una obra preexistente transmite al productor de la obra audiovisual las facultades de carácter
 
-5 de diciembre de 2022 económico del Artículo 22, cuando autoriza dicha transformación, salvo pacto expreso en contrario.
+económico del Artículo 22, cuando autoriza dicha transformación, salvo pacto expreso en contrario.
 
 ###### Artículo 40
 
@@ -251,7 +247,7 @@ Programa y aplicación informática
 
 1. El productor o aquel que conste como titular de las facultades de carácter económico sobre un programa y aplicación informática adquiridas a través de alguna de las formas de transmisión reconocidas en la Ley, está legitimado para defender la integridad de la obra y decidir sobre su puesta en circulación.
 
-5 de diciembre de 2022 2. El titular de las facultades de carácter económico sobre un programa y aplicación informática, está legitimado para impedir que terceras personas realicen sin su consentimiento versiones sucesivas del programa y la aplicación informática, y de los que se deriven de estos, salvo en los casos expresamente regulados en esta Ley.
+2. El titular de las facultades de carácter económico sobre un programa y aplicación informática, está legitimado para impedir que terceras personas realicen sin su consentimiento versiones sucesivas del programa y la aplicación informática, y de los que se deriven de estos, salvo en los casos expresamente regulados en esta Ley.
 
 ###### Artículo 47
 
@@ -289,7 +285,7 @@ Base de datos
 
 1. Se protege la base o compilación de datos o de otros materiales que, por razón de la originalidad en la selección o disposición de su contenido, tiene carácter creativo. 2. A los efectos de la presente Ley, y sin perjuicio de lo dispuesto en el apartado anterior, se consideran bases de datos las colecciones de obras, de datos o de otros elementos
 
-5 de diciembre de 2022 independientes dispuestos de manera sistemática o metódica y accesibles individualmente por medios electrónicos o de otra forma. 3. Dicha protección, según la presente Ley, no comprende los datos o la información recopilada en la base de datos en sí mismos, y se entiende sin perjuicio de cualquier derecho sobre estos y del derecho a acceder a la información pública que se garantiza por disposición legal.
+independientes dispuestos de manera sistemática o metódica y accesibles individualmente por medios electrónicos o de otra forma. 3. Dicha protección, según la presente Ley, no comprende los datos o la información recopilada en la base de datos en sí mismos, y se entiende sin perjuicio de cualquier derecho sobre estos y del derecho a acceder a la información pública que se garantiza por disposición legal.
 
 ###### Artículo 54
 
@@ -319,7 +315,7 @@ Transmisión de la titularidad de facultades de carácter económico
 
 1. La transmisión otorgada a título oneroso confiere a los titulares de los derechos correspondientes el derecho a obtener una remuneración proporcional a los ingresos económicos resultantes de la utilización de la creación. 2. No obstante el principio anterior, puede estipularse una remuneración de una cantidad fija para el autor en los casos siguientes: a) Exista dificultad para determinar los ingresos, o su comprobación sea imposible o demasiado costosa; b) la obra tenga carácter accesorio respecto de la finalidad o del soporte material a que se destine; c) la obra, utilizada con otras, no constituya un elemento esencial de la creación intelectual en la que se integre;
 
-5 de diciembre de 2022 d) se realice la primera o única edición de las obras no publicadas con anterioridad siguientes: i. Diccionarios, antologías y enciclopedias; ii. prólogos, anotaciones, introducciones y presentaciones; iii. obras de contenido científico; iv. trabajos de ilustración de una obra; y v. ediciones populares a precios módicos; e) las partes así lo acuerden.
+d) se realice la primera o única edición de las obras no publicadas con anterioridad siguientes: i. Diccionarios, antologías y enciclopedias; ii. prólogos, anotaciones, introducciones y presentaciones; iii. obras de contenido científico; iv. trabajos de ilustración de una obra; y v. ediciones populares a precios módicos; e) las partes así lo acuerden.
 
 ###### Artículo 59
 
@@ -345,7 +341,7 @@ Disposiciones generales para los contratos
 
 Sin perjuicio de lo establecido en este Capítulo, las partes acuerdan en los contratos para la utilización de las creaciones, las estipulaciones siguientes: a) La descripción de la obra; b) la cantidad de reproducciones que comprende, en caso que corresponda; c) el plazo para la puesta en circulación de las reproducciones; d) la forma en que se remunera al creador o titular; e) el tiempo por el que se transmiten los derechos; f) carácter exclusivo o no de la transmisión y el término de esta;
 
-5 de diciembre de 2022 g) el ámbito territorial; y h) las modalidades de utilización convenidas.
+g) el ámbito territorial; y h) las modalidades de utilización convenidas.
 
 #### SECCIÓN TERCERA
 
@@ -403,8 +399,6 @@ Si a la muerte o declaración de fallecimiento del creador, sus derechohabientes
 
 Son ilícitos la medida tecnológica y el acuerdo contractual que eludan los límites a las facultades de carácter económico, según se regula en la presente Ley.
 
-5 de diciembre de 2022
-
 #### SECCIÓN SEGUNDA
 
 Duración de las facultades de carácter económico
@@ -461,8 +455,6 @@ Utilización de las creaciones una vez concluidos los plazos de duración de las
 
 Concluidos los plazos de duración de las facultades de carácter económico establecidas en esta Ley, las respectivas creaciones pueden ser utilizadas sin autorización ni remuneración alguna, pero debe mencionarse el nombre del creador y respetarse su integridad.
 
-5 de diciembre de 2022
-
 ###### Artículo 84
 
 La creación cuyo creador renuncia de manera absoluta a sus facultades de carácter económico puede ser utilizada sin autorización ni remuneración alguna, y sin perjuicio de las facultades morales del creador.
@@ -479,9 +471,9 @@ Utilización de las creaciones sin autorización ni remuneración
 
 1. Es lícito y no requiere autorización ni remuneración alguna, pero sí referencia al nombre del creador, la utilización de: a) Creaciones en formatos accesibles para personas en situación de discapacidad, en la medida que estas lo requieran; b) conferencias, alocuciones y otras obras de la misma naturaleza, emitidas en público, cuando tal utilización esté justificada por el fin informativo que se persigue; sin embargo, se reserva a su autor el derecho exclusivo sobre la compilación de estas obras; c) creaciones en actos oficiales organizados por las instituciones del Estado o en coordinación con estas; d) creaciones en procedimientos oficiales de la administración pública, legislativos, judiciales o para fines de seguridad pública; e) creaciones para su análisis, comentario o juicio crítico con fines de enseñanza o de investigación, en la medida justificada por el fin que se persiga, debiendo indicar la fuente y sin manifestar una explotación encubierta de la obra; f) creaciones intelectuales, por cualquier medio, en la medida justificada por el fin que se persiga, a título de ilustración para la enseñanza, debiendo mencionar la fuente y referir al creador, si este figura en la fuente; g) creaciones intelectuales, por cualquier medio, por parte de las bibliotecas, instituciones de enseñanza, de investigación, de documentación y archivo, museos u otros de actividad similar, incluido el préstamo público, todo ello en la medida de las necesidades de la actividad específica, comprendido el acceso a creaciones de su colección para ser consultadas gratuita y simultáneamente, en terminales de redes de la respectiva institución o para usuarios de esa institución bajo su control; h) artículos de actualidad con fines informativos, en casos en los que no se hayan reservado expresamente e indicando claramente la fuente; i) creaciones vistas u oídas en el curso de acontecimientos públicos que aparezcan en informaciones, reproducciones incidentales o noticias de actualidad, en la medida justificada por el fin de la actividad; j) creaciones para la demostración momentánea en sitios de comercio, del funcionamiento de equipos reproductores, dispositivos informáticos o similares; k) obras de artes plásticas con fines de anuncio de su exposición pública o venta; l) creaciones en determinados establecimientos públicos, como hospitales, clínicas o policlínicos, sanatorios, centros de asistencia social, círculos infantiles, instalaciones o unidades militares no destinadas a la recreación, asilos de ancianos, residencias de estudiantes u otras destinadas al alojamiento de colectivos especiales o específicos, siempre que la utilización esté destinada a los internos de
 
-5 de diciembre de 2022 dichos establecimientos, o casas de cultura, en actividades no asociadas directa o indirectamente a la obtención de ingresos económicos y sin pago por la prestación artística; m) creaciones que resulten de actividades académicas o de investigación, tales como trabajos de titulación, proyectos de ciencia, tecnología e innovación, artículos académicos u otros análogos, por las instituciones públicas, de manera no exclusiva ni comercial, sin perjuicio de la relación de dependencia que pueda existir y de la posibilidad que la institución comercialice la creación, previo acuerdo con el creador para su remuneración; n) creaciones sustentadas con recursos materiales o financieros del presupuesto del Estado por las instituciones estatales para el cumplimiento de sus fines; ñ) fragmentos de una creación con fines promocionales de finalidad social y de promoción cultural; o) creaciones que contienen información acerca de medicamentos, vinculada a la utilización segura y eficaz de estos; y p) creaciones, de manera accesoria, en procesos tecnológicos. 2. Es también lícito y no requiere autorización ni remuneración alguna, pero sí referencia al nombre del creador: a) La cita tomada de una creación que haya sido lícitamente divulgada, en la medida justificada por el fin que se persiga, comprendidas las de artículos periodísticos y colecciones periódicas bajo la forma de revistas de prensa; en estos casos se menciona la fuente y el nombre del creador, si este figura en la fuente; b) la exposición pública de obras de arte o sus reproducciones, lícitamente divulgadas, realizada esta con fines de difusión cultural, siempre que no se cobre la entrada o haya un beneficio económico directo a favor del organizador; c) la comunicación pública de creaciones en actividades culturales no asociadas directa ni indirectamente a la obtención de ingresos económicos y sin pago por la prestación artística, solo en la medida del fin que se persiga; d) la reproducción por algún medio, salvo el que implique contacto directo con su superficie, de una obra de arte de cualquier tipo expuesta en sitio público de libre acceso; e) la realización, por parte de un organismo de radiodifusión y mediante sus propios equipos y para la utilización en sus propias emisiones, de grabaciones efímeras de una obra sobre la cual tenga derecho a radiodifundir, estando autorizada la conservación de esas grabaciones en razón de su documentación; f) la sátira, la caricatura o la parodia de una obra lícitamente divulgada siempre que se ajuste a las reglas de estos géneros, mientras no implique el riesgo de confusión con esta, ni ocasione daño a la creación o a la reputación de algún creador y que no constituya una explotación encubierta de la obra; y g) la reproducción de creaciones y la transformación de obras ya divulgadas, para la utilización personal y la comunicación en el ámbito familiar o privado. 3. En cuanto a un programa y aplicación informática de lícita circulación, es también lícito y no requiere autorización ni remuneración alguna: a) Copiar, transformar o adaptar un programa y aplicación informática para su utilización, por el propietario u otro usuario legítimo, de un ejemplar, siempre que ello no implique su utilización con fines comerciales;
+dichos establecimientos, o casas de cultura, en actividades no asociadas directa o indirectamente a la obtención de ingresos económicos y sin pago por la prestación artística; m) creaciones que resulten de actividades académicas o de investigación, tales como trabajos de titulación, proyectos de ciencia, tecnología e innovación, artículos académicos u otros análogos, por las instituciones públicas, de manera no exclusiva ni comercial, sin perjuicio de la relación de dependencia que pueda existir y de la posibilidad que la institución comercialice la creación, previo acuerdo con el creador para su remuneración; n) creaciones sustentadas con recursos materiales o financieros del presupuesto del Estado por las instituciones estatales para el cumplimiento de sus fines; ñ) fragmentos de una creación con fines promocionales de finalidad social y de promoción cultural; o) creaciones que contienen información acerca de medicamentos, vinculada a la utilización segura y eficaz de estos; y p) creaciones, de manera accesoria, en procesos tecnológicos. 2. Es también lícito y no requiere autorización ni remuneración alguna, pero sí referencia al nombre del creador: a) La cita tomada de una creación que haya sido lícitamente divulgada, en la medida justificada por el fin que se persiga, comprendidas las de artículos periodísticos y colecciones periódicas bajo la forma de revistas de prensa; en estos casos se menciona la fuente y el nombre del creador, si este figura en la fuente; b) la exposición pública de obras de arte o sus reproducciones, lícitamente divulgadas, realizada esta con fines de difusión cultural, siempre que no se cobre la entrada o haya un beneficio económico directo a favor del organizador; c) la comunicación pública de creaciones en actividades culturales no asociadas directa ni indirectamente a la obtención de ingresos económicos y sin pago por la prestación artística, solo en la medida del fin que se persiga; d) la reproducción por algún medio, salvo el que implique contacto directo con su superficie, de una obra de arte de cualquier tipo expuesta en sitio público de libre acceso; e) la realización, por parte de un organismo de radiodifusión y mediante sus propios equipos y para la utilización en sus propias emisiones, de grabaciones efímeras de una obra sobre la cual tenga derecho a radiodifundir, estando autorizada la conservación de esas grabaciones en razón de su documentación; f) la sátira, la caricatura o la parodia de una obra lícitamente divulgada siempre que se ajuste a las reglas de estos géneros, mientras no implique el riesgo de confusión con esta, ni ocasione daño a la creación o a la reputación de algún creador y que no constituya una explotación encubierta de la obra; y g) la reproducción de creaciones y la transformación de obras ya divulgadas, para la utilización personal y la comunicación en el ámbito familiar o privado. 3. En cuanto a un programa y aplicación informática de lícita circulación, es también lícito y no requiere autorización ni remuneración alguna: a) Copiar, transformar o adaptar un programa y aplicación informática para su utilización, por el propietario u otro usuario legítimo, de un ejemplar, siempre que ello no implique su utilización con fines comerciales;
 
-5 de diciembre de 2022 b) copiar, por el propietario u otro usuario legítimo, un ejemplar con fines de seguridad y archivo, destinado exclusivamente a sustituir la copia legítimamente obtenida, cuando esta ya no pueda utilizarse por daño o pérdida; c) realizar actividades de ingeniería inversa sobre una copia legítimamente obtenida de un programa y aplicación informática, que se realicen con el único propósito de lograr la compatibilidad operativa entre programas o para fines de investigación y educativos; y d) efectuar actividades sobre una copia legítimamente obtenida de un programa y aplicación informática con el único propósito de probar, verificar, investigar o corregir su funcionamiento o la seguridad de este u otros programas y aplicaciones informáticas, de la red o del dispositivo informático sobre el que se aplica. 4. Las utilizaciones referidas en este Artículo, según corresponda, pueden hacerse también mediante traducciones.
+b) copiar, por el propietario u otro usuario legítimo, un ejemplar con fines de seguridad y archivo, destinado exclusivamente a sustituir la copia legítimamente obtenida, cuando esta ya no pueda utilizarse por daño o pérdida; c) realizar actividades de ingeniería inversa sobre una copia legítimamente obtenida de un programa y aplicación informática, que se realicen con el único propósito de lograr la compatibilidad operativa entre programas o para fines de investigación y educativos; y d) efectuar actividades sobre una copia legítimamente obtenida de un programa y aplicación informática con el único propósito de probar, verificar, investigar o corregir su funcionamiento o la seguridad de este u otros programas y aplicaciones informáticas, de la red o del dispositivo informático sobre el que se aplica. 4. Las utilizaciones referidas en este Artículo, según corresponda, pueden hacerse también mediante traducciones.
 
 #### SECCIÓN QUINTA
 
@@ -503,7 +495,7 @@ Utilización de la creación con autorización de la autoridad nacional competen
 
 La autoridad nacional competente en materia de derechos sobre creaciones literarias y artísticas puede otorgar licencias no exclusivas e intransferibles, sin que impliquen remuneración y con efecto en el territorio nacional, por necesidad educacional, cultural, de investigación u otro uso social, en los casos siguientes: a) Cuando una creación no se encuentre traducida al idioma oficial del país, tal traducción no se encuentre disponible en el mercado nacional y hayan transcurrido tres años de haberse publicado la obra; b) cuando una obra literaria o artística no se encuentre disponible en el mercado nacional y hayan transcurrido desde su publicación en cualquier forma: i. Tres años en las obras de contenido científico o tecnológico; ii. cinco años en las obras de contenido general; o iii. siete años en las obras del campo de la imaginación, tales como novelas, poéticas, dramáticas y musicales, y para los libros de arte.
 
-5 de diciembre de 2022 c) cuando una obra o grabación audiovisual, necesaria para la enseñanza, no se encuentre disponible o accesible en el mercado nacional y haya transcurrido un año desde su difusión en cualquier medio o formato.
+c) cuando una obra o grabación audiovisual, necesaria para la enseñanza, no se encuentre disponible o accesible en el mercado nacional y haya transcurrido un año desde su difusión en cualquier medio o formato.
 
 ### CAPÍTULO VII
 
@@ -553,10 +545,10 @@ El acto de inscripción en el Registro es facultativo y su implementación no co
 
 PRIMERA: El creador u otro titular del derecho reconocido en esta Ley que resulte afectado por la infracción de cualquiera de las facultades que esta comprende, y el usuario perjudicado por la vulneración del derecho a acceder a las creaciones, al amparo de los límites establecidos por esta Ley, disponen, para hacerlos valer, de los procedimientos establecidos por la legislación procesal vigente. SEGUNDA: La infracción de los derechos reconocidos en esta Ley que constituya delito se sanciona según lo establecido en la legislación penal.
 
-5 de diciembre de 2022 DISPOSICIÓN TRANSITORIA ÚNICA. Los efectos de esta Ley, sin perjuicio de los derechos adquiridos bajo las leyes anteriores, alcanzan: a) A las obras, interpretaciones o ejecuciones y producciones que al día de su entrada en vigor, no hubiesen transcurridos los plazos de duración de los derechos que les corresponda; y b) a las obras que, aun transcurridos los plazos de duración de los derechos, son recuperados por los autores o por sus sucesores, por ser mayores los regulados en esta Ley.
+DISPOSICIÓN TRANSITORIA ÚNICA. Los efectos de esta Ley, sin perjuicio de los derechos adquiridos bajo las leyes anteriores, alcanzan: a) A las obras, interpretaciones o ejecuciones y producciones que al día de su entrada en vigor, no hubiesen transcurridos los plazos de duración de los derechos que les corresponda; y b) a las obras que, aun transcurridos los plazos de duración de los derechos, son recuperados por los autores o por sus sucesores, por ser mayores los regulados en esta Ley.
 
 #### DISPOSICIONES FINALES
 
 PRIMERA: El Gobierno de la República de Cuba puede adoptar las medidas que requiera, conforme a los tratados internacionales suscritos por el Estado cubano, en relación con la aplicación de lo dispuesto en esta Ley, para la protección de intereses esenciales de su seguridad; promover el interés público en sectores de importancia vital en aras de su desarrollo socioeconómico y tecnológico, y en situaciones en que deba enfrentar medidas unilaterales, discriminatorias, arbitrarias o injustificadas, tomadas por otro Estado, contrarias a los principios del Derecho Internacional y de modo que se anulen o menoscaben derechos de personas jurídicas o naturales cubanas en dicho Estado u otro. SEGUNDA: El Ministro de Cultura queda encargado de dictar las disposiciones necesarias para el mejor cumplimiento de lo establecido en esta Ley. TERCERA: Se derogan la Ley 14 “Ley del Derecho de Autor”, de 28 de diciembre de 1977; el Decreto-Ley 156, de 28 de septiembre de 1994; la Resolución 23, de 15 de mayo de 2020, del Ministro de Cultura, y cuantas otras disposiciones legales o reglamentarias se opongan a lo dispuesto en esta Ley. CUARTA: La presente Ley entra en vigor a los 90 días posteriores a la fecha de su publicación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la Sala de Sesiones de la Asamblea Nacional del Poder Popular, Palacio de las Convenciones, en La Habana, a los 16 días del mes de mayo de 2022, “Año 64 de la Revolución”. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel Mario Díaz-Canel Bermúdez Presidente de la República
 
-5 de diciembre de 2022 CONSEJO DE MINISTROS ______
+CONSEJO DE MINISTROS ______
