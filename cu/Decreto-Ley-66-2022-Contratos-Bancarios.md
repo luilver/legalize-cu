@@ -26,7 +26,7 @@ El presente Decreto-Ley tiene como objetivo establecer el marco jurídico relati
 
 1. Los contratos bancarios tienen por objeto una operación de intermediación indirecta en el crédito o una complementaria de esta.
 
-27 de diciembre de 2022 2. Se establecen entre una institución financiera y un cliente que, cumpliendo los requisitos generales, crea, modifica o extingue una relación jurídica que instrumenta una operación realizada dentro del ámbito de actividades autorizadas a las instituciones financieras.
+2. Se establecen entre una institución financiera y un cliente que, cumpliendo los requisitos generales, crea, modifica o extingue una relación jurídica que instrumenta una operación realizada dentro del ámbito de actividades autorizadas a las instituciones financieras.
 
 ### CAPÍTULO II
 
@@ -64,8 +64,6 @@ Del contrato de depósito bancario
 
 Por el contrato de depósito bancario, el banco recibe la propiedad del dinero depositado y dispone de él en la forma que considere, asumiendo la obligación de restituir al depositante con dinero de la misma especie del que fue objeto del depósito, quien puede hacer abonos sucesivos en su cuenta y efectuar retiros parciales o totales de dinero.
 
-27 de diciembre de 2022
-
 ###### Artículo 9
 
 Los contratos de depósito bancario, conforme a su forma y tiempo de disposición del dinero, se clasifican como sigue: a) A la vista; b) a plazos o a término; c) de ahorro; y d) a la vista con disposición mediante tarjeta plástica.
@@ -94,7 +92,7 @@ Del contrato de depósito a plazo fijo o a término
 
 1. Por el contrato de depósito a plazo fijo o a término, el depositante se obliga a respetar un plazo para poder exigir la restitución del depósito abierto a su favor por el banco, y recibe como contraprestación el pago de un rendimiento según la tasa de interés.
 
-27 de diciembre de 2022 2. El depositante solo puede disponer de los fondos depositados al vencimiento del término, salvo que solicite la cancelación anticipada y el banco preste su consentimiento, sin que proceda el pago de la tasa de interés correspondiente.
+2. El depositante solo puede disponer de los fondos depositados al vencimiento del término, salvo que solicite la cancelación anticipada y el banco preste su consentimiento, sin que proceda el pago de la tasa de interés correspondiente.
 
 #### SECCIÓN TERCERA
 
@@ -124,8 +122,6 @@ Del contrato de cuenta de ahorro
 
 1. Por el contrato de cuenta de ahorro, el banco se obliga a abrir una cuenta de esta clase a nombre del interesado, ingresar en ella las cantidades que se depositen y reintegrar el saldo total o parcialmente, según lo pactado. 2. El banco está obligado a abonar al titular los intereses pactados en el contrato.
 
-27 de diciembre de 2022
-
 #### SECCIÓN QUINTA
 
 Del contrato de cuenta a la vista con disposición mediante tarjeta plástica de crédito y débito
@@ -145,8 +141,6 @@ El emisor está obligado a: a) Conceder a su titular una cantidad de dinero, de 
 ###### Artículo 23
 
 El titular está obligado a: a) Disponer de la cantidad de dinero, mediante el uso de la tarjeta en los establecimientos concertados, para adquirir con el crédito bienes o servicios o retirar fondos en efectivo dentro del límite que se indique y pagar los intereses correspondientes; b) abonar la cuota anual de emisión de la tarjeta; c) pagar en los términos pactados en el contrato las cantidades efectivamente dispuestas en el crédito concedido, con los intereses que en su caso se hubieran previsto en el contrato; d) cumplir las instrucciones de seguridad indicadas por el emisor; y e) notificar al emisor inmediatamente sobre la pérdida, extravío, robo o deterioro de la tarjeta para que este proceda a su anulación.
-
-27 de diciembre de 2022
 
 ###### Artículo 24
 
@@ -188,7 +182,7 @@ Cuando en el contrato no se señala un límite a la utilización del crédito y 
 
 El crédito se extingue por: a) Haber dispuesto el acreditado de la totalidad de su importe, a menos que el crédito se haya abierto en cuenta corriente; b) la falta o disminución de las garantías pactadas a cargo del acreditado, ocurridas con posterioridad al contrato, a menos que este las suplemente o sustituya debidamente en el término convenido al efecto; c) por incumplimiento del objeto del contrato; d) la expiración del plazo convenido, o por la notificación de terminación del contrato; y
 
-27 de diciembre de 2022 e) la muerte o ausencia del acreditado, o extinción de la persona jurídica a cuyo favor se hubiere concedido el crédito.
+e) la muerte o ausencia del acreditado, o extinción de la persona jurídica a cuyo favor se hubiere concedido el crédito.
 
 #### SECCIÓN TERCERA
 
@@ -222,8 +216,6 @@ En el contrato de descuento la institución financiera queda obligada a: a) Entr
 
 En el contrato de descuento el cliente tiene la obligación de: a) Transmitir a favor de la institución financiera el crédito contra tercero, acción que implica la adquisición de una titularidad absoluta; y b) responder frente a la institución financiera por la veracidad de los documentos que presenta a partir de la relación contractual subyacente y del objeto de la operación de descuento.
 
-27 de diciembre de 2022
-
 ###### Artículo 38
 
 De conformidad con lo pactado en el contrato de descuento, de incumplir el tercero con el pago, la institución financiera hace uso de la cláusula “salvo buen fin”, y exige al cliente la devolución del importe anticipado, mediante un cargo en la cuenta corriente, reintegrándole la titularidad del crédito contra el tercero.
@@ -256,8 +248,6 @@ En el contrato de factoraje financiero intervienen tres partes: a) Factor, que e
 
 1. El contrato de factoraje financiero puede pactarse con recurso o sin recurso, de acuerdo al riesgo frente al impago del deudor. 2. En el contrato con recurso, la institución financiera no asume el riesgo de impago de los deudores cedidos, solo realiza una mera gestión del cobro de los créditos. 3. En el contrato sin recurso, la institución financiera asume el riesgo de impago de los deudores cedidos.
 
-27 de diciembre de 2022
-
 #### SECCIÓN SEXTA
 
 Del contrato de reporto
@@ -289,8 +279,6 @@ Del contrato de crédito documentario
 ###### Artículo 48
 
 El crédito documentario puede pactarse de diferentes formas: a) Crédito documentario revocable: no obliga a las partes, dado que el comprador y el vendedor pueden, en cualquier momento, revocar la orden que le dieron al banco de realizar el pago; b) crédito documentario irrevocable: el vendedor recibe una garantía y seguridad de que recibirá el pago; y c) crédito documentario irrevocable y confirmado: el vendedor posee una garantía de que recibirá el pago, previa confirmación por parte del banco de que ha aceptado la orden y que procederá a su pago en la fecha señalada.
-
-27 de diciembre de 2022
 
 #### SECCIÓN SEGUNDA
 
@@ -328,8 +316,6 @@ Por el contrato de fideicomiso, una persona llamada fideicomitente, transmite de
 
 1. En el contrato de fideicomiso participan tres partes: a) Fideicomitente: dueño de los bienes a administrar, y cliente de la institución financiera; b) fiduciario: institución financiera obligada a administrar y disponer de los bienes fideicomitidos, con el propósito de alcanzar los fines previamente pactados con el fideicomitente; y c) fideicomisario: persona natural o jurídica que recibe y se beneficia de los réditos de la administración de los bienes del fideicomitente. 2. El fiduciario solo puede fungir al mismo tiempo como fideicomisario en los fideicomisos en que se transmita la propiedad de los bienes fideicomitidos, con el fin de servir como instrumento de pago y de garantía en el caso de créditos otorgados por la propia institución fiduciaria. 3. En el supuesto anterior, las partes deben designar a un fiduciario sustituto para cuando surja un conflicto de interés.
 
-27 de diciembre de 2022
-
 ###### Artículo 54
 
 1. Actúan como fiduciarios las instituciones financieras que hayan sido expresamente autorizadas, mediante licencia expedida por el Banco Central de Cuba. 2. Los fiduciarios solo aceptan la constitución de un fideicomiso una vez efectuada la debida diligencia para determinar el origen y el beneficiario de los fondos, así como la valoración de los riesgos asociados, en particular los correspondientes al lavado de activos, al financiamiento al terrorismo, a la proliferación de armas y al movimiento de capitales ilícitos. 3. De conocerse por alguna de las partes una nueva información durante la vigencia del fideicomiso sobre la realización de las actividades citadas en el apartado anterior, el contrato es nulo.
@@ -357,8 +343,6 @@ La custodia sobre el patrimonio en fideicomiso se traslada al fiduciario, quien 
 ###### Artículo 60
 
 1. El contrato de fideicomiso recoge expresamente la declaración del fideicomitente que garantiza al fiduciario la inexistencia de situaciones tales como: a) Quebrantamiento de otras relaciones contractuales que tenga el fideicomitente al momento de constituirse el fideicomiso; b) separación de fondos en fraude de terceros; y c) encubrimiento de problemas contables del fideicomitente. 2. En caso de incumplimiento, el fideicomitente responde por los daños y perjuicios ocasionados al fiduciario.
-
-27 de diciembre de 2022
 
 ###### Artículo 61
 
@@ -391,8 +375,6 @@ Del contrato de fideicomiso de administración
 ###### Artículo 66
 
 Por el contrato de fideicomiso de administración se afectan y transmiten al fiduciario determinados bienes y derechos para que este los conserve, custodie, administre y transmita a favor de un fideicomisario o del propio fideicomitente.
-
-27 de diciembre de 2022
 
 #### SECCIÓN CUARTA
 
@@ -442,7 +424,7 @@ Tipos de garantías
 
 1. En las operaciones de créditos que realicen las instituciones financieras, se consideran garantías las siguientes:
 
-27 de diciembre de 2022 a) La pignoración sobre depósitos bancarios del propio solicitante del crédito o de un tercero; b) las fianzas solidarias concedidas por personas naturales o las otorgadas por instituciones financieras y las aseguradoras; c) el autorizo, por parte del prestatario, acreditado o fiador, del descuento de nóminas y otras formas de pago de salario, sueldos, haberes, así como cualquier otra retribución periódica u otro ingreso que reciba el deudor; d) la prenda, en especial aquellos bienes muebles que sean registrables y que estén asegurados; e) los certificados de depósitos, previa transmisión a favor del banco; f) la cesión de derechos de cobro de ingresos presentes y futuros, que pueden ser acreditados o no en una cuenta plica, y autorizan incondicional e irrevocablemente a debitar de forma automática los montos de la deuda hasta el pago total; g) la constitución de cuentas colaterales, remuneradas o no; h) los títulos de crédito, en especial los avalados por instituciones financieras, debidamente endosados al banco, con responsabilidad; i) las hipotecas; j) seguros de caución o de otros contratos de seguros que se constituyan a favor del banco, o de estar constituidos, deben ser previamente endosados al banco; k) la nota de débito en cuenta bancaria; l) las garantías bancarias a primera demanda; m) los fideicomisos en garantías; y n) otras previstas en la práctica bancaria. 2. La sanción pecuniaria puede utilizarse para compeler al pago de las mensualidades o plazos que se pacten en el cronograma de pago. 3. En el caso de la prenda y la hipoteca, la institución financiera revisa la situación jurídica del bien gravado, verifica que esta se haya constituido legalmente y se halle inscrita en el registro según corresponda. 4. En los casos de las fianzas, la eficacia depende de la solidez financiera del fiador, y puede ser constituida sobre deudas futuras, las que solo son reclamables una vez sean exigibles; de ser los fiadores personas naturales, el análisis de su capacidad de pago lo puede realizar la propia institución financiera otorgante del crédito u otra, y esta capacidad debe ser igual o superior que la del deudor.
+a) La pignoración sobre depósitos bancarios del propio solicitante del crédito o de un tercero; b) las fianzas solidarias concedidas por personas naturales o las otorgadas por instituciones financieras y las aseguradoras; c) el autorizo, por parte del prestatario, acreditado o fiador, del descuento de nóminas y otras formas de pago de salario, sueldos, haberes, así como cualquier otra retribución periódica u otro ingreso que reciba el deudor; d) la prenda, en especial aquellos bienes muebles que sean registrables y que estén asegurados; e) los certificados de depósitos, previa transmisión a favor del banco; f) la cesión de derechos de cobro de ingresos presentes y futuros, que pueden ser acreditados o no en una cuenta plica, y autorizan incondicional e irrevocablemente a debitar de forma automática los montos de la deuda hasta el pago total; g) la constitución de cuentas colaterales, remuneradas o no; h) los títulos de crédito, en especial los avalados por instituciones financieras, debidamente endosados al banco, con responsabilidad; i) las hipotecas; j) seguros de caución o de otros contratos de seguros que se constituyan a favor del banco, o de estar constituidos, deben ser previamente endosados al banco; k) la nota de débito en cuenta bancaria; l) las garantías bancarias a primera demanda; m) los fideicomisos en garantías; y n) otras previstas en la práctica bancaria. 2. La sanción pecuniaria puede utilizarse para compeler al pago de las mensualidades o plazos que se pacten en el cronograma de pago. 3. En el caso de la prenda y la hipoteca, la institución financiera revisa la situación jurídica del bien gravado, verifica que esta se haya constituido legalmente y se halle inscrita en el registro según corresponda. 4. En los casos de las fianzas, la eficacia depende de la solidez financiera del fiador, y puede ser constituida sobre deudas futuras, las que solo son reclamables una vez sean exigibles; de ser los fiadores personas naturales, el análisis de su capacidad de pago lo puede realizar la propia institución financiera otorgante del crédito u otra, y esta capacidad debe ser igual o superior que la del deudor.
 
 #### SECCIÓN TERCERA
 
@@ -451,8 +433,6 @@ Operatividad de las garantías
 ###### Artículo 74
 
 1. Las garantías que se exijan deben estar en correspondencia con el riesgo que se asuma en cada operación de crédito. 2. Pueden utilizarse varias garantías en función del riesgo, con el fin de brindar una cobertura más completa al crédito. 3. Las garantías deben mantenerse por un plazo de vigencia mínimo que sea igual o superior al del crédito que respaldan. 4. Las garantías acordadas constan por escrito, y se incluyen en el contrato de crédito o en un contrato independiente suscrito al efecto, donde se establece que el prestatario o acreditado se abstiene de gravar, enajenar o transferir bajo cualquier título, a favor de terceros, los bienes dados en garantía, salvo que medie autorización expresa de la institución financiera.
-
-27 de diciembre de 2022
 
 ###### Artículo 75
 
@@ -498,7 +478,7 @@ Los depósitos que se constituyen en caja, saco o sobre cerrados no transfieren 
 
 1. El depósito bancario de títulos no transfiere la propiedad al depositario, a menos que, por convenio escrito, el depositante lo autorice a disponer de ellos con la obligación de restituir otros de la misma especie.
 
-27 de diciembre de 2022 2. Si no se transfiere la propiedad al depositario, este queda obligado a la simple conservación material de los títulos, a menos que, por convenio expreso, se haya constituido el depósito en administración.
+2. Si no se transfiere la propiedad al depositario, este queda obligado a la simple conservación material de los títulos, a menos que, por convenio expreso, se haya constituido el depósito en administración.
 
 ###### Artículo 84
 
