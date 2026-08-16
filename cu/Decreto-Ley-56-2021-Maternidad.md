@@ -13,7 +13,7 @@ journal_issue: "No. 145 Ordinaria de 2021"
 
 HAGO SABER: Que el Consejo de Estado ha considerado lo siguiente: POR CUANTO: La Ley 116, “Código de Trabajo”, de 20 de diciembre de 2013, establece en el inciso i) del Artículo 2, como parte de los principios fundamentales que rigen la vida laboral del país, los derechos de trabajo y de seguridad social que se confieren a la trabajadora para proteger su maternidad, facilitar su atención médica, el descanso pre y posnatal y el cuidado de los hijos menores. POR CUANTO: Las regulaciones previstas en el Decreto-Ley 339, “De la Maternidad de la Trabajadora”, de 8 de diciembre de 2016, requieren ser modificadas para atender los elevados niveles de envejecimiento de la población, estimular la fecundidad y ampliar la protección a los hijos menores. POR CUANTO: Las experiencias obtenidas en la aplicación de los decretos-leyes 298, “De la seguridad social de los usufructuarios de tierra”, de 29 de agosto de 2012; 312, “Régimen especial de la seguridad social de los creadores, artistas, técnicos y personal de apoyo, así como de la protección especial a los trabajadores asalariados del sector artístico”, de 31 de julio de 2013 y 340, “Modificativo de regímenes especiales de seguridad social en cuanto a la protección a la maternidad”, de 8 de diciembre de 2016, aconsejan su modificación con relación a las disposiciones relativas a la maternidad de la trabajadora, con el objeto de ampliar los beneficios aprobados en esa materia. POR CUANTO: El triunfo revolucionario y la voluntad política del Estado cubano, han creado las bases y las condiciones para el desarrollo de un modelo inclusivo, en que mujeres y hombres pueden acceder y aportar en igualdad de condiciones, a la construcción de una nueva sociedad y a los beneficios que de ella se deriven, eliminando trabas que frenen un desarrollo armónico de las familias. POR TANTO: El Consejo de Estado, en el ejercicio de la atribución que le está conferida en el inciso c), del Artículo 122 de la Constitución de la República, acuerda dictar el siguiente:
 
-14 de diciembre de 2021 DECRETO-LEY No. 56 “DE LA MATERNIDAD DE LA TRABAJADORA Y LA RESPONSABILIDAD DE LAS FAMILIAS”
+DECRETO-LEY No. 56 “DE LA MATERNIDAD DE LA TRABAJADORA Y LA RESPONSABILIDAD DE LAS FAMILIAS”
 
 ### CAPÍTULO I
 
@@ -46,8 +46,6 @@ El pago de las prestaciones que establece el presente Decreto-Ley se abona con c
 ###### Artículo 7
 
 La prestación económica es la cuantía que recibe la madre durante el período de licencia retribuida por maternidad pre y posnatal.
-
-14 de diciembre de 2021
 
 ###### Artículo 8
 
@@ -85,8 +83,6 @@ Generalidades
 
 Durante los períodos de licencia retribuida, a la madre, padre o familiar a quien se encargue el cuidado del menor, se le suspende la relación de trabajo hasta su reincorporación al término de la licencia y tiene derecho a reintegrarse a su cargo.
 
-14 de diciembre de 2021
-
 #### SECCIÓN SEGUNDA
 
 De la prestación económica
@@ -123,7 +119,7 @@ El pago de la prestación económica se efectúa en tres (3) plazos, el primero 
 
 1. La trabajadora tiene garantizada una licencia posnatal de seis (6) semanas necesarias para su recuperación, cuando por circunstancias adversas de accidente o enfermedad congénita o adquirida, fallece el hijo antes o en el momento del parto o dentro de las cuatro (4) primeras semanas de nacido.
 
-14 de diciembre de 2021 2. Si el fallecimiento ocurre con posterioridad a las cuatro (4) semanas del nacimiento, la trabajadora tiene derecho a percibir la prestación económica hasta el vencimiento de las doce (12) semanas posteriores al parto.
+2. Si el fallecimiento ocurre con posterioridad a las cuatro (4) semanas del nacimiento, la trabajadora tiene derecho a percibir la prestación económica hasta el vencimiento de las doce (12) semanas posteriores al parto.
 
 ###### Artículo 23
 
@@ -153,8 +149,6 @@ La trabajadora gestante declarada disponible, reubicada temporalmente o con gara
 
 1. Cuando la trabajadora declarada disponible no puede ser reubicada y al momento de causar baja de la entidad, demuestra que se encontraba en estado de gestación, tiene derecho a las prestaciones reguladas en el presente Decreto-Ley. 2. El pago de estas prestaciones se efectúa por la Filial Municipal del Instituto Nacional de Seguridad Social o la Dirección de Trabajo Municipal del Poder Popular, correspondiente al domicilio de la gestante. 3. Para fijar la base de cálculo de la prestación económica y la social, se aplica el procedimiento establecido para la trabajadora que se encuentra vinculada laboralmente.
 
-14 de diciembre de 2021
-
 #### SECCIÓN TERCERA
 
 De la prestación social
@@ -183,7 +177,7 @@ DE LA MATERNIDAD DE LA TRABAJADORA DEL SECTOR NO ESTATAL
 
 1. Para tener derecho la trabajadora al cobro de las prestaciones monetarias económica y social, reguladas en el presente Decreto-Ley, es requisito indispensable
 
-14 de diciembre de 2021 haber contribuido al régimen especial en los doce (12) meses inmediatos anteriores a la fecha de inicio de la licencia por maternidad. 2. El período durante el cual la trabajadora se encuentra impedida de ejercer su actividad por encontrarse en el disfrute de la prestación por maternidad o estar incapacitada por enfermedad o accidente, así como por otras causas establecidas en la ley, en las que se encuentra exceptuada de contribuir a la seguridad social, se considera como tiempo de contribución a los efectos de obtener el derecho a la prestación económica.
+haber contribuido al régimen especial en los doce (12) meses inmediatos anteriores a la fecha de inicio de la licencia por maternidad. 2. El período durante el cual la trabajadora se encuentra impedida de ejercer su actividad por encontrarse en el disfrute de la prestación por maternidad o estar incapacitada por enfermedad o accidente, así como por otras causas establecidas en la ley, en las que se encuentra exceptuada de contribuir a la seguridad social, se considera como tiempo de contribución a los efectos de obtener el derecho a la prestación económica.
 
 ###### Artículo 35
 
@@ -212,8 +206,6 @@ DE LAS LICENCIAS COMPLEMENTARIAS DE LA MATERNIDAD
 ###### Artículo 40
 
 1. Al efecto de garantizar el cuidado y tratamiento médico del menor hasta que cumpla su primer año de vida, se establece el derecho de la madre o del padre incorporados al trabajo, según sea el caso, a disfrutar de una hora diaria retribuida para la lactancia materna y un día de licencia retribuida cada mes para concurrir al centro asistencial pediátrico. 2. En el caso de la trabajadora del sector no estatal, en los días de disfrute de licencia retribuida tiene derecho a recibir una prestación monetaria igual al promedio diario de la base de contribución por la que contribuyó a la seguridad social en los doce (12) meses naturales anteriores al inicio del disfrute.
-
-14 de diciembre de 2021
 
 ###### Artículo 41
 
@@ -247,7 +239,7 @@ Las madres trabajadoras que se ausentan al trabajo, cuyo hijo de hasta diecisiet
 
 1. La cuantía de la prestación monetaria es equivalente al sesenta (60) por ciento del salario promedio, calculado a partir de lo percibido en los doce (12) meses inmediatos anteriores a la fecha en que se produce la enfermedad del menor. 2. Si la trabajadora laboró menos de doce (12) meses en el período señalado, se divide el salario devengado entre los meses laborados. 3. La cuantía de la prestación monetaria de la trabajadora del sector no estatal es equivalente al sesenta (60) por ciento del promedio de la base de contribución por la que aportó al presupuesto de la seguridad social en los doce (12) meses inmediatos anteriores a
 
-14 de diciembre de 2021 la fecha en que se produce la enfermedad del menor; cuando la trabajadora acredita menos de doce (12) meses de contribución, la cuantía de la prestación se promedia considerando el tiempo efectivo de contribución. 4. El pago de esta prestación se efectúa por la Filial Municipal del Instituto Nacional de Seguridad Social correspondiente al domicilio fiscal de la trabajadora.
+la fecha en que se produce la enfermedad del menor; cuando la trabajadora acredita menos de doce (12) meses de contribución, la cuantía de la prestación se promedia considerando el tiempo efectivo de contribución. 4. El pago de esta prestación se efectúa por la Filial Municipal del Instituto Nacional de Seguridad Social correspondiente al domicilio fiscal de la trabajadora.
 
 ###### Artículo 48
 
@@ -281,7 +273,7 @@ La Filial del Instituto Nacional de Seguridad Social tiene la responsabilidad de
 
 PRIMERA: A partir de la entrada en vigor del presente Decreto-Ley y hasta que se modifique, mediante disposición legal, la vigente escala de contribución por la que aportan al presupuesto de la seguridad social los beneficiarios de los regímenes especiales, la cuantía de las prestaciones mensuales, económica y social, a que tengan derecho la madre, padre o familiar trabajador, no puede ser inferior al salario mínimo vigente, de ser así, se elevan a dicha cuantía. SEGUNDA: A la madre, padre o familiar trabajador, beneficiarios de los regímenes especiales de la seguridad social, que al momento de la entrada en vigor del presente Decreto-Ley se encuentre percibiendo una prestación económica o social por maternidad,
 
-14 de diciembre de 2021 cuyo importe es inferior al salario mínimo vigente, estas se modifican elevándolas hasta dicha cuantía.
+cuyo importe es inferior al salario mínimo vigente, estas se modifican elevándolas hasta dicha cuantía.
 
 #### DISPOSICIONES FINALES
 
