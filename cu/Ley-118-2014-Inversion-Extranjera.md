@@ -23,8 +23,6 @@ DEL OBJETO Y CONTENIDO
 
 1.- Esta Ley tiene por objeto es-tablecer el marco legal de la inversión extranjera en el territorio nacional sobre la base del respeto a la ley, la soberanía e independencia de la nación y el beneficio mutuo, para contribuir a nuestro desarrollo económico en función de una sociedad socialista próspera y sostenible. 2.- La presente Ley y su legislación comple-mentaria establecen un régimen de facilidades, garantías y seguridad jurídica al inversionista que propicia la atracción y el aprovechamiento del capital extranjero. 3.- La inversión extranjera en el país se orienta a la diversificación y ampliación de los mercados de exportación, el acceso a tecnologías de avan-zada, la sustitución de importaciones, priorizando la de alimentos. Del mismo modo a la obtención de financiamiento externo, la creación de nuevas fuentes de empleo, la captación de métodos
 
-16 de abril de 2014
-
 gerenciales y la vinculación de la misma con el desarrollo de encadenamientos productivos, así como al cambio de la matriz energética del país mediante el aprovechamiento de fuentes renova-bles de energía. 4.- Las disposiciones que contiene esta Ley in-cluyen las garantías a los inversionistas, los sectores destinatarios de inversiones extranjeras, las modali-dades que pueden adoptar estas, las inversiones en bienes inmuebles, los aportes y su valoración, así como el régimen para su negociación y autorización. También establecen el régimen bancario, el de exportación e importación, el laboral, el tributario, el de reservas y seguros y el de registro e informa-ción financiera; las normas relativas a la protección del medio ambiente, el uso racional de los recursos naturales, la protección a la innovación científica y tecnológica; instituye las acciones de control a la inversión extranjera y el régimen de solución de conflictos.
 
 ### CAPÍTULO II
@@ -34,8 +32,6 @@ DEL GLOSARIO
 ###### Artículo 2
 
 En esta Ley y su Reglamento se utilizan con la acepción que en cada caso se indica, los términos siguientes: a) Asociación económica internacional: unión de inversionistas nacionales y extranjeros den-tro del territorio nacional para la producción de bienes, la prestación de servicios o ambos, con finalidad lucrativa, que comprende las empresas mixtas y los contratos de asociación económica internacional. b) Autorización: título habilitante expedido por el Consejo de Ministros o por el jefe del orga-nismo de la Administración Central del Estado en el que se delegue, para la realización de al-guna de las modalidades de inversión extran-jera previstas en esta Ley. c) Capital Extranjero: capital procedente del extranjero, así como la parte de los dividendos o beneficios pertenecientes al inversionista extranjero que sean reinvertidos a tenor de esta Ley. d) Cargos de dirección superior: cargos de miembros de los órganos de dirección y admi-nistración de la empresa mixta y de la empresa de capital totalmente extranjero, así como de los representantes de las partes en los contra-tos de asociación económica internacional. e) Concesión administrativa: título habilitan-te que otorga, con carácter temporal, el Con-sejo de Ministros para la gestión de un ser-vicio público, la realización de una obra pú-blica o la explotación de un bien de dominio público, bajo los términos y condiciones que se establezcan. f) Contrato de asociación económica interna-cional: acuerdo entre uno o más inversionistas nacionales y uno o más inversionistas extran-jeros para realizar actos propios de una aso-ciación económica internacional sin constituir persona jurídica distinta a las partes. g) Empresa de capital totalmente extranjero: entidad mercantil con capital extranjero sin la concurrencia de ningún inversionista nacional o persona natural con capital extranjero. h) Empresa Mixta: compañía mercantil cubana que adopta la forma de sociedad anónima por acciones nominativas en la que participan co-mo accionistas uno o más inversionistas nacio-nales y uno o más inversionistas extranjeros. i) Entidad empleadora: entidad cubana con personalidad jurídica facultada para concertar con una empresa mixta o de capital totalmente extranjero, un contrato mediante el cual facili-te a solicitud de esta los trabajadores necesa-rios, quienes conciertan sus contratos labora-les con dicha entidad. j) Haberes: salarios, ingresos y demás remune-raciones, así como los incrementos, compen-saciones u otros pagos adicionales que perci-ban los trabajadores cubanos y extranjeros, con excepción de los provenientes del fondo de estimulación económica, si este existiere. k) Inversión extranjera: aportación realizada por inversionistas extranjeros en cualesquiera de las modalidades previstas en la Ley, que implique en el plazo por el que se autorice, la asunción de riesgos en el negocio, la expecta-tiva de obtener beneficios y una contribución al desarrollo del país. l) Inversionista extranjero: persona natural o jurídica, con domicilio y capital en el extranje-ro, que participa como accionista en una em-presa mixta o participe en una empresa de ca-pital totalmente extranjero o figure como parte en un contrato de asociación económica inter-nacional. m) Inversionista nacional: persona jurídica de nacionalidad cubana, con domicilio en el terri-torio nacional, que participa como accionista en una empresa mixta, o sea parte en un contrato de asociación económica internacional.
-
-16 de abril de 2014
 
 n) Zona Especial de Desarrollo: zona en la que se establecen un régimen y políticas especia-les, con el objetivo de fomentar el desarrollo económico sostenible a través de atracción de inversión extranjera, la innovación tecnológica y la concentración industrial, con vistas a in-crementar las exportaciones, la sustitución efectiva de importaciones y la generación de nuevas fuentes de empleo, en una constante articulación con la economía interna.
 
@@ -70,8 +66,6 @@ El importe que corresponda re-cibir al inversionista extranjero en los casos a q
 ###### Artículo 9
 
 1.- El Estado garantiza al inver-sionista extranjero la libre transferencia al exterior en moneda libremente convertible, sin pago de tributos u otro gravamen relacionados con dicha transferencia, de: a) los dividendos o beneficios que obtenga por la explotación de la inversión; y b) las cantidades que deberá recibir en los casos a que se refieren los artículos 4, 6 y 7 de esta Ley. 2.- Las personas naturales extranjeras que pres-ten sus servicios a una empresa mixta, a las partes en cualquier otra forma de asociación económica
-
-16 de abril de 2014
 
 internacional o a una empresa de capital totalmen-te extranjero, siempre que no sean residentes per-manentes en la República de Cuba, tienen derecho a transferir al exterior los haberes que perciban dentro de la cuantía y conforme a las demás regu-laciones dictadas por el Banco Central de Cuba.
 
@@ -111,8 +105,6 @@ De la empresa mixta
 
 1.- La empresa mixta implica la formación de una persona jurídica distinta a la de las partes, adopta la forma de compañía anó-nima por acciones nominativas y le es aplicable la legislación vigente en la materia. 2.- Las proporciones del capital social que de-ben aportar los inversionistas nacionales y los inversionistas extranjeros, son acordadas por los socios y establecidas en la autorización. 3.- El convenio de asociación es el acuerdo sus-crito entre los socios y contiene los pactos funda-mentales para la conducción del negocio que pre-tenden desarrollar. 4.- La constitución de una empresa mixta re-quiere la forma de escritura pública como requi-sito esencial para su validez y a la misma se incorporan los estatutos sociales y se adjuntan la Autorización y el convenio de asociación. 5.- Los estatutos sociales incluyen disposicio-nes relacionadas con la organización y operación de la sociedad. 6.- La empresa mixta adquiere personalidad ju-rídica cuando se inscribe en el Registro Mercantil. 7.- Creada una empresa mixta, pueden cam-biar los accionistas, por acuerdo entre estos, previa aprobación de la autoridad que otorgó la Autorización. 8.- Las empresas mixtas pueden crear oficinas, representaciones, sucursales y filiales, tanto en el territorio nacional como en el extranjero, así como tener participaciones en entidades en el exterior.
 
-16 de abril de 2014
-
 9.- La disolución y liquidación de la empresa mixta se rige por lo dispuesto en sus estatutos sociales, sujeto a lo previsto en la legislación vigente.
 
 #### SECCIÓN TERCERA
@@ -130,8 +122,6 @@ De la empresa de capital totalmente extranjero
 ###### Artículo 16
 
 1.- En la empresa de capital to-talmente extranjero, el inversionista extranjero ejerce la dirección de la misma, disfruta de todos los derechos y responde por todas las obligaciones prescritas en la Autorización. 2.- El inversionista extranjero en empresas de capital totalmente extranjero, previa inscripción en el Registro Mercantil, puede establecerse den-tro del territorio nacional: a) como persona natural, actuando por sí mismo; b) como persona jurídica, constituyendo una filial cubana de la entidad extranjera de la que es propietario, mediante escritura pública, bajo la forma de compañía anónima por acciones nominativas; o c) como persona jurídica, estableciendo una su-cursal de una entidad extranjera. 3.- Las empresas de capital totalmente extranje-ro constituidas como filial pueden crear oficinas, representaciones, sucursales y filiales, tanto en el territorio nacional como en el extranjero, así como tener participaciones en entidades en el exterior. 4.- La disolución y liquidación de la empresa de capital totalmente extranjero bajo la forma de
-
-16 de abril de 2014
 
 filial cubana, se rige por lo dispuesto en sus esta-tutos sociales, sujeto a lo previsto en la legisla-ción vigente. 5.- La terminación de las actividades autorizadas a la persona natural y a la sucursal de compañía extranjera se rige por lo dispuesto en la Autoriza-ción y en lo que al efecto se establezca en la legis-lación vigente.
 
@@ -167,8 +157,6 @@ El Estado cubano autoriza in-versiones extranjeras que no afecten la defensa y s
 
 1.- La aprobación para efectuar inversiones extranjeras en el territorio nacional se
 
-16 de abril de 2014
-
 otorga atendiendo al sector, la modalidad y las características de la inversión extranjera, por los órganos del Estado siguientes: a) el Consejo de Estado; b) el Consejo de Ministros; y c) el jefe del organismo de la Administración Cen-tral del Estado autorizado para ello. 2.- El Consejo de Estado aprueba la inversión extranjera, cualquiera que sea su modalidad, en los casos siguientes: a) cuando se exploren o exploten recursos natura-les no renovables, excepto al amparo de contra-tos de asociación económica internacional a riesgo que se aprueban y autorizan según el apartado 3 inciso d) del presente artículo; y b) cuando se realicen para la gestión de servicios públicos, tales como transporte, comunicacio-nes, acueductos, electricidad, la realización de una obra pública o la explotación de un bien de dominio público. Aprobada la inversión extranjera por el Consejo de Estado, en los casos anteriormente previstos, se dicta la Autorización por el Consejo de Ministros. 3.- El Consejo de Ministros aprueba y dicta la Autorización de la inversión extranjera, cuando se trate de: a) desarrollos inmobiliarios; b) empresas de capital totalmente extranjero; c) la transmisión de la propiedad estatal u otros derechos reales sobre bienes estatales; d) los contratos de asociación económica interna-cional a riesgo para la explotación de recursos naturales no renovables y su producción; e) la intervención de una empresa extranjera con participación de capital público; f) el uso de fuentes renovables de energía; g) el sistema empresarial de los sectores de la sa-lud, la educación y de las instituciones arma-das; y h) otras inversiones extranjeras que no requieran la aprobación del Consejo de Estado. 4.- El Consejo de Ministros puede delegar en jefes de los organismos de la Administración Cen-tral del Estado, la facultad de aprobar y autorizar inversiones extranjeras en los casos de su compe-tencia y atendiendo a su modalidad o sectores destinatarios.
 
 ###### Artículo 22
@@ -190,8 +178,6 @@ DEL RÉGIMEN BANCARIO
 ###### Artículo 25
 
 1.- Las empresas mixtas, los inversionistas nacionales y los inversionistas extranjeros partes en contratos de asociación eco-nómica internacional y las empresas de capital totalmente extranjero, abren cuentas en cualquier banco del Sistema Bancario Nacional, por medio de las cuales efectúan los cobros y pagos que ge-neran sus operaciones según el régimen monetario vigente. Asimismo, podrán acceder a los servicios que ofrecen las instituciones financieras estableci-das en el país. 2.- Las empresas mixtas y los inversionistas na-cionales partes en contratos de asociación econó-mica internacional, previa autorización del Banco Central de Cuba y con arreglo a las regulaciones vigentes, pueden abrir y operar cuentas en mone-da libremente convertible en bancos radicados en el extranjero. Así mismo pueden concertar opera-
-
-16 de abril de 2014
 
 ciones crediticias con instituciones financieras extranjeras de acuerdo con las regulaciones vigen-tes en esta materia.
 
@@ -222,8 +208,6 @@ En la actividad de las inver-siones extranjeras se cumple la legislación labora
 ###### Artículo 30
 
 1.- El personal cubano o extranjero residente permanente en la República de Cuba que preste servicios en las empresas mix-tas, con excepción de los integrantes de su órgano de dirección y administración, es contratado por una entidad empleadora a propuesta del Ministerio del Comercio Exterior y la Inversión Extranjera y autorizada por el Ministerio de Trabajo y Seguri-dad Social. Los miembros del órgano de dirección y ad-ministración de la empresa mixta son designados por la junta general de accionistas y se vinculan laboralmente a la empresa mixta en los casos que corresponda. Solo por excepción, al otorgarse la Autoriza-ción, puede disponerse que todas las personas que presten sus servicios en la empresa mixta puedan ser contratadas directamente por esta y siempre con arreglo a las disposiciones legales vigentes en materia de contratación laboral. 2.- Los trabajadores cubanos o extranjeros resi-dentes permanentes en la República de Cuba que presten sus servicios a las partes en los contratos de asociación económica internacional son contra-tados por la parte cubana, con arreglo a las dispo-siciones legales vigentes en materia de contrata-ción laboral. 3.- En las empresas de capital totalmente extranjero, los servicios del personal cubano o extranjero residente permanente en la República de Cuba, con excepción de los integrantes de su órgano superior de dirección y administración, se prestan mediante un contrato que suscribe la empresa con una entidad empleadora propuesta por el Ministerio del Comercio Exterior y la Inversión Extranjera y autorizada por el Minis-terio de Trabajo y Seguridad Social.
-
-16 de abril de 2014
 
 Los miembros de los órganos de dirección y administración de la empresa de capital totalmen-te extranjero son designados y se vincularán labo-ralmente a esta en los casos que corresponda. 4.- Los pagos a los trabajadores cubanos y extranjeros residentes permanentes en la Repú-blica de Cuba se efectúan en pesos cubanos.
 
@@ -266,8 +250,6 @@ Se exime del pago del im-puesto sobre los ingresos personales, a los inver-sioni
 ###### Artículo 39
 
 Se exime del pago del im-puesto por la utilización de la fuerza de trabajo a las empresas mixtas y a los inversionistas nacio-nales y extranjeros partes en contratos de asocia-ción económica internacional.
-
-16 de abril de 2014
 
 ###### Artículo 40
 
@@ -316,8 +298,6 @@ Sin perjuicio de la reserva a que se refiere el artículo anterior, las empresas
 ###### Artículo 50
 
 1.- Las empresas mixtas, los inversionistas nacionales y extranjeros partes en los contratos de asociación económica internacio-
-
-16 de abril de 2014
 
 nal y las empresas de capital totalmente extranjero están obligados a contratar el seguro de los bienes de cualquier tipo y las responsabilidades. Las ase-guradoras cubanas tendrán el derecho de primera opción bajo condiciones competitivas a escala internacional. 2.- Las instalaciones industriales, turísticas o de otra clase o los terrenos, que sean cedidos en arrendamiento por empresas estatales u otras or-ganizaciones nacionales, son aseguradas por el arrendatario a favor del arrendador, en correspon-dencia con las condiciones previstas en el aparta-do anterior.
 
@@ -369,8 +349,6 @@ DE LAS ACCIONES DE CONTROL
 
 1.- Las modalidades de inver-sión extranjera están sujetas a las acciones de con-trol establecidas en la legislación vigente y se realizan por el Ministerio del Comercio Exterior y la Inversión Extranjera, así como por otros órga-nos, organismos de la Administración Central del Estado o entidades nacionales rectoras en las dife-rentes actividades con competencia para ello.
 
-16 de abril de 2014
-
 2.- Las acciones de control tienen el propósito de evaluar, entre otros, el cumplimiento de: a) las disposiciones legales vigentes; y b) las condiciones aprobadas para la constitución o instrumentación de cada negocio.
 
 ### CAPÍTULO XVII
@@ -392,8 +370,6 @@ PRIMERA: Las empresas mixtas, los inversio-nistas nacionales y extranjeros parte
 #### DISPOSICIONES TRANSITORIAS
 
 PRIMERA: Esta Ley es de aplicación en lo sucesivo a las asociaciones económicas interna-cionales, a las empresas de capital totalmente extranjero existentes y a las que están en opera-ciones a la fecha de su entrada en vigor. Los beneficios concedidos al amparo del De-creto-Ley No. 50 “Sobre asociación económica entre entidades cubanas y extranjeras”, de 15 de febrero de 1982 y de la Ley No. 77 “Ley de la Inversión Extranjera”, de 5 de septiembre de 1995, se mantienen durante todo el plazo de vi-gencia de la asociación económica internacional o de la empresa de capital totalmente extranjero. SEGUNDA: Esta Ley se aplica a las solicitudes de autorización de inversión extranjera que estén en tramitación a la fecha de su entrada en vigor. TERCERA: Las disposiciones complementa-rias dictadas por los distintos organismos de la Administración Central del Estado para la mejor aplicación y ejecución de las normas de la Ley No. 77, de 5 de septiembre de 1995, en lo con-cerniente a cada uno, continúan aplicándose en lo que no se opongan a la presente Ley. Los orga-nismos implicados, en un plazo no mayor de tres meses, contados a partir de la entrada en vigor de esta Ley, revisarán las mencionadas normas y, oído el parecer del Ministerio del Comercio Ex-terior y la Inversión Extranjera, las armonizarán conforme a las prescripciones de esta Ley.
-
-16 de abril de 2014
 
 CUARTA: Las empresas mixtas, las partes en los contratos de asociación económica internacio-nal y las empresas de capital totalmente extranje-ro, pueden ser autorizadas excepcionalmente por el Consejo de Ministros, para realizar determina-dos cobros y pagos en pesos cubanos. QUINTA: Para proceder al pago en pesos cuba-nos que se establece en el apartado 4 del artículo 30, debe obtenerse previamente dichas cantidades con pesos convertibles. SEXTA: El pago de los tributos y demás de-rechos recaudables en aduanas por los inversio-nistas se realiza en pesos convertibles, aun en aquellos casos en que su importe se exprese en pesos cubanos. SÉPTIMA: Lo regulado en las Disposiciones Cuarta, Quinta y Sexta que anteceden, mantienen su vigencia hasta que se disponga en el país la unificación monetaria, a partir de lo cual, los suje-tos obligados en esta Ley se regirán por las nor-mas que a tales efectos se establezcan.
 
