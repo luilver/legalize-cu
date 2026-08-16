@@ -14,7 +14,7 @@ goc: "GOC-2020-932-O88"
 
 HAGO SABER: Que la Asamblea Nacional del Poder Popular, en la sesión celebrada el día 28 de octubre de 2020, correspondiente al Quinto Período Ordinario de Sesiones de la IX Legislatura, ha aprobado lo siguiente: POR CUANTO: La Constitución de la República, proclamada el 10 de abril de 2019, instituye y regula, como norma jurídica suprema del Estado, los principios y fundamentos generales de la organización y funcionamiento de la estructura estatal. POR CUANTO: Con la vigencia de la Constitución de la República se han introducido importantes cambios dentro de la organización y el funcionamiento del Estado cubano, particularmente en el ámbito del Consejo de Ministros como uno de sus órganos; lo que hace necesario ajustar su marco jurídico ordenador a las disposiciones constitucionales. POR CUANTO: Las regulaciones relativas al Consejo de Ministros contenidas en el Decreto-Ley No. 272 “De la organización y funcionamiento del Consejo de Ministros”, de 16 de julio de 2010, y en otras disposiciones normativas, no se corresponden con las prescripciones constitucionales, ni desarrollan suficientemente la organización y funcio-namiento de ese órgano. POR CUANTO: La Constitución de la República, en su Disposición Transitoria Octava, dispuso que el Consejo de Ministros, en el plazo de dos años a partir de su vigencia, pre-senta a la Asamblea Nacional del Poder Popular el proyecto de nuevo reglamento de ese órgano. POR CUANTO: La Asamblea Nacional del Poder Popular ha considerado necesario dictar una ley que regule, de manera orgánica, sistémica y unitaria, la organización y fun-cionamiento del Consejo de Ministros. POR TANTO: La Asamblea Nacional del Poder Popular, en el ejercicio de la facultad que le confiere el artículo 108, inciso c) de la Constitución de la República, ha aprobado la siguiente:
 
-23 de diciembre de 2020 LEY No. 134 LEY DE ORGANIZACIÓN Y FUNCIONAMIENTO DEL CONSEJO DE MINISTROS
+LEY No. 134 LEY DE ORGANIZACIÓN Y FUNCIONAMIENTO DEL CONSEJO DE MINISTROS
 
 ### CAPÍTULO I
 
@@ -64,7 +64,7 @@ El Consejo de Ministros es un órgano colegiado dirigido por el Primer Ministro.
 
 1. El Consejo de Ministros está integrado por el Primer Ministro, los vice-primeros ministros, el Secretario, los ministros, el Ministro-Presidente del Banco Central
 
-23 de diciembre de 2020 de Cuba y los presidentes de los institutos que constituyen organismos de la Administra-ción Central del Estado. 2. El número de viceprimeros ministros se determina por el Presidente de la República, previa consulta al Primer Ministro.
+de Cuba y los presidentes de los institutos que constituyen organismos de la Administra-ción Central del Estado. 2. El número de viceprimeros ministros se determina por el Presidente de la República, previa consulta al Primer Ministro.
 
 ###### Artículo 10
 
@@ -86,13 +86,13 @@ De las atribuciones del Consejo de Ministros
 
 Corresponde al Consejo de Ministros: a) Cumplir y velar por el cumplimiento de la Constitución y las leyes; b) organizar y dirigir la ejecución de las actividades políticas, económicas, culturales, científicas, sociales y de la defensa acordadas por la Asamblea Nacional del Poder Popular; c) proponer los objetivos generales y metas para la elaboración de los planes a corto, me-diano y largo plazos en función del desarrollo económico y social del Estado y, una vez aprobados por la Asamblea Nacional del Poder Popular, organizar, dirigir y controlar su ejecución; d) aprobar y someter a la ratificación del Consejo de Estado los tratados internacionales; e) dirigir y controlar el comercio exterior y la inversión extranjera; f) elaborar el proyecto de Presupuesto del Estado y, una vez aprobado por la Asamblea Nacional del Poder Popular, velar por su ejecución; g) implementar y exigir el cumplimiento de los objetivos aprobados para fortalecer los sistemas monetario, financiero y fiscal; h) elaborar proyectos legislativos y someterlos a la consideración de la Asamblea Nacio-nal del Poder Popular o del Consejo de Estado, según proceda; i) proveer a la defensa nacional, al mantenimiento de la seguridad y orden interior, y a la protección de los derechos ciudadanos, así como a la salvaguarda de vidas y bienes en caso de desastres; j) dirigir la administración del Estado, así como unificar, coordinar y fiscalizar la ac-tividad de los organismos de la Administración Central del Estado, de las entidades nacionales y de las administraciones locales; k) evaluar y adoptar decisiones sobre los informes de rendición de cuenta que le presen-ten los gobernadores provinciales; l) crear, modificar o extinguir entidades subordinadas o adscritas al Consejo de Ministros y, en lo que le corresponda, a los organismos de la Administración Central del Estado; m) orientar y controlar la gestión de los gobernadores provinciales;
 
-23 de diciembre de 2020 n) aprobar o autorizar las modalidades de inversión extranjera que le correspondan; ñ) ejecutar las leyes y acuerdos de la Asamblea Nacional del Poder Popular, así como los decretos-leyes y disposiciones del Consejo de Estado, los decretos presidenciales y, en caso necesario, reglamentar lo que corresponda; o) dictar decretos y acuerdos sobre la base y en cumplimiento de las leyes vigentes y controlar su ejecución; p) proponer al Consejo de Estado la suspensión de los acuerdos de las asambleas munici-pales del Poder Popular que contravengan las leyes y demás disposiciones vigentes, o que afecten los intereses de otras comunidades o los generales del país; q) suspender los acuerdos y demás disposiciones de los consejos provinciales y de los consejos de la Administración Municipal que no se ajusten a la Constitución, las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones de los ór-ganos superiores, o cuando afecten los intereses de otras localidades o los generales del país, dando cuenta al Consejo de Estado o a la Asamblea Municipal del Poder Popular, a los efectos que proceda según corresponda; r) revocar total o parcialmente las disposiciones que emitan los gobernadores provincia-les cuando contravengan la Constitución, las leyes, los decretos-leyes, decretos presi-denciales, decretos y demás disposiciones dictadas por órganos competentes, o los que afecten los intereses de otras localidades o los generales del país; s) revocar total o parcialmente las disposiciones de los jefes de organismos de la Admi-nistración Central del Estado cuando contravengan las normas superiores que les sean de obligatorio cumplimiento; t) crear las comisiones que estime necesarias para facilitar el cumplimiento de las tareas que le están asignadas; u) designar o sustituir a los directivos y funcionarios de acuerdo con las facultades que les confiere la ley; v) someter a la aprobación de la Asamblea Nacional del Poder Popular o del Consejo de Estado su reglamento; y w) las demás atribuciones que le confieran la Constitución, las leyes o le encomiende la Asamblea Nacional del Poder Popular o el Consejo de Estado.
+n) aprobar o autorizar las modalidades de inversión extranjera que le correspondan; ñ) ejecutar las leyes y acuerdos de la Asamblea Nacional del Poder Popular, así como los decretos-leyes y disposiciones del Consejo de Estado, los decretos presidenciales y, en caso necesario, reglamentar lo que corresponda; o) dictar decretos y acuerdos sobre la base y en cumplimiento de las leyes vigentes y controlar su ejecución; p) proponer al Consejo de Estado la suspensión de los acuerdos de las asambleas munici-pales del Poder Popular que contravengan las leyes y demás disposiciones vigentes, o que afecten los intereses de otras comunidades o los generales del país; q) suspender los acuerdos y demás disposiciones de los consejos provinciales y de los consejos de la Administración Municipal que no se ajusten a la Constitución, las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones de los ór-ganos superiores, o cuando afecten los intereses de otras localidades o los generales del país, dando cuenta al Consejo de Estado o a la Asamblea Municipal del Poder Popular, a los efectos que proceda según corresponda; r) revocar total o parcialmente las disposiciones que emitan los gobernadores provincia-les cuando contravengan la Constitución, las leyes, los decretos-leyes, decretos presi-denciales, decretos y demás disposiciones dictadas por órganos competentes, o los que afecten los intereses de otras localidades o los generales del país; s) revocar total o parcialmente las disposiciones de los jefes de organismos de la Admi-nistración Central del Estado cuando contravengan las normas superiores que les sean de obligatorio cumplimiento; t) crear las comisiones que estime necesarias para facilitar el cumplimiento de las tareas que le están asignadas; u) designar o sustituir a los directivos y funcionarios de acuerdo con las facultades que les confiere la ley; v) someter a la aprobación de la Asamblea Nacional del Poder Popular o del Consejo de Estado su reglamento; y w) las demás atribuciones que le confieran la Constitución, las leyes o le encomiende la Asamblea Nacional del Poder Popular o el Consejo de Estado.
 
 ###### Artículo 14
 
 Corresponde también al Consejo de Ministros: a) Dictar el Reglamento de la Secretaría del Consejo de Ministros; b) dictar el reglamento de las comisiones que crea, cuando resulte necesario; c) dictar el reglamento de las comisiones o grupos que crea el Primer Ministro, cuando resulte necesario; d) establecer o aprobar funciones específicas a los organismos de la Administración Cen-tral del Estado y entidades nacionales; e) aprobar, según proceda, la creación, modificación o extinción de estructuras, así como otras medidas de carácter organizativo, en los organismos de la Administración Cen-tral del Estado y entidades nacionales; f) aprobar la creación, modificación o extinción de entidades subordinadas o adscritas a organismos de la Administración Central del Estado; g) dictar los reglamentos orgánicos de los organismos de la Administración Central del Estado y de las entidades nacionales; h) dictar los reglamentos orgánicos de las entidades que crea adscritas o subordinadas a él; i) reglamentar la actividad de las entidades, empresas e intereses económicos de Cuba en el exterior;
 
-23 de diciembre de 2020 j) dictar circulares, dentro de los límites de sus atribuciones; k) ejercer la iniciativa legislativa o la iniciativa para promover reformas a la Constitu-ción, de conformidad con lo establecido en la norma jurídica superior y las leyes; l) promover, dentro del marco de sus atribuciones, la interpretación de la Constitución y las leyes; m) proponer a la Asamblea Nacional del Poder Popular la declaración de inconstitucio-nalidad de las leyes, los decretos-leyes, decretos presidenciales y otras disposiciones generales, así como de los acuerdos o disposiciones de las asambleas municipales del Poder Popular; n) proponer a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según corres-ponda, la revocación total o parcial o la suspensión de los decretos-leyes, decretos presi-denciales y otras disposiciones generales que contradigan las leyes; ñ) proponer a la Asamblea Nacional del Poder Popular o el Consejo Estado, según corres-ponda, la revocación total o parcial de los acuerdos o disposiciones de las asambleas municipales del Poder Popular que contravengan las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones dictadas por un órgano competente, o los que afecten los intereses de otras localidades o los generales del país; o) revocar total o parcialmente las disposiciones de los jefes de entidades nacionales a él subordinadas, cuando contravengan las normas superiores que les sean de obligatorio cumplimiento; p) aprobar la transmisión de los bienes de propiedad socialista de todo el pueblo previstos en el artículo 24 de la Constitución, de conformidad con lo que este dispone; q) someter a la consideración de la Asamblea Nacional del Poder Popular el informe de la liquidación practicada del Presupuesto del Estado dentro del término que se establezca; y r) las demás atribuciones que se le confieren en esta Ley.
+j) dictar circulares, dentro de los límites de sus atribuciones; k) ejercer la iniciativa legislativa o la iniciativa para promover reformas a la Constitu-ción, de conformidad con lo establecido en la norma jurídica superior y las leyes; l) promover, dentro del marco de sus atribuciones, la interpretación de la Constitución y las leyes; m) proponer a la Asamblea Nacional del Poder Popular la declaración de inconstitucio-nalidad de las leyes, los decretos-leyes, decretos presidenciales y otras disposiciones generales, así como de los acuerdos o disposiciones de las asambleas municipales del Poder Popular; n) proponer a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según corres-ponda, la revocación total o parcial o la suspensión de los decretos-leyes, decretos presi-denciales y otras disposiciones generales que contradigan las leyes; ñ) proponer a la Asamblea Nacional del Poder Popular o el Consejo Estado, según corres-ponda, la revocación total o parcial de los acuerdos o disposiciones de las asambleas municipales del Poder Popular que contravengan las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones dictadas por un órgano competente, o los que afecten los intereses de otras localidades o los generales del país; o) revocar total o parcialmente las disposiciones de los jefes de entidades nacionales a él subordinadas, cuando contravengan las normas superiores que les sean de obligatorio cumplimiento; p) aprobar la transmisión de los bienes de propiedad socialista de todo el pueblo previstos en el artículo 24 de la Constitución, de conformidad con lo que este dispone; q) someter a la consideración de la Asamblea Nacional del Poder Popular el informe de la liquidación practicada del Presupuesto del Estado dentro del término que se establezca; y r) las demás atribuciones que se le confieren en esta Ley.
 
 #### SECCIÓN TERCERA
 
@@ -130,7 +130,7 @@ El Consejo de Ministros o el Primer Ministro, en el marco de sus atribu-ciones, 
 
 1. En ausencia del Primer Ministro dirige la reunión del Consejo de Minis-tros el Viceprimer Ministro que aquel designe al efecto.
 
-23 de diciembre de 2020 2. El Primer Ministro informa previamente al Presidente de la República de esa designación.
+2. El Primer Ministro informa previamente al Presidente de la República de esa designación.
 
 ###### Artículo 23
 
@@ -184,8 +184,6 @@ Los decretos, acuerdos y circulares que emite el Consejo de Ministros se enu-mer
 
 Las circulares se comunican a sus destinatarios, de conformidad con la certificación que expide el Secretario del Consejo de Ministros.
 
-23 de diciembre de 2020
-
 #### SECCIÓN SEXTA
 
 Del procedimiento reglamentario del Consejo de Ministros
@@ -233,8 +231,6 @@ Cumplidos los trámites anteriores, el Primer Ministro presenta el proyecto de d
 ###### Artículo 44
 
 De no ser adoptado el proyecto de disposición reglamentaria, puede presen-tarse nuevamente una vez subsanados los señalamientos que llevaron a su desestimación.
-
-23 de diciembre de 2020
 
 ###### Artículo 45
 
@@ -312,8 +308,6 @@ El Primer Ministro dispone la publicación en la Gaceta Oficial de la Repú-blic
 
 1. Los acuerdos del Comité Ejecutivo que no sean de interés general se notifican a su destinatario, de conformidad con la certificación que expide el Secretario. 2. También se comunican a los demás interesados directos.
 
-23 de diciembre de 2020
-
 ### CAPÍTULO IV
 
 DEL PRIMER MINISTRO
@@ -366,13 +360,13 @@ De las atribuciones del Primer Ministro
 
 1. Corresponde al Primer Ministro: a) Cumplir y velar por el respeto a la Constitución y las leyes; b) representar al Gobierno de la República; c) convocar y dirigir las sesiones del Consejo de Ministros o de su Comité Ejecutivo; d) atender y controlar el desempeño de las actividades de los organismos de la Administra-ción Central del Estado, de las entidades nacionales y de las administraciones locales; e) asumir, con carácter excepcional y temporalmente, la dirección de cualquier organis-mo de la Administración Central del Estado; f) solicitar al Presidente de la República que interese a los órganos pertinentes la sustitu-ción de los integrantes del Consejo de Ministros y, en cada caso, proponer los sustitu-tos correspondientes; g) ejercer el control sobre la labor de los jefes de los organismos de la Administración Central del Estado; h) impartir instrucciones a los gobernadores provinciales y controlar su ejecución; i) adoptar de forma excepcional decisiones sobre los asuntos ejecutivo-administrativos com-petencia del Consejo de Ministros, cuando el carácter apremiante de la situación o el tema a solucionar lo exijan, informándole posteriormente a ese órgano o a su Comité Ejecutivo;
 
-23 de diciembre de 2020 j) designar o sustituir a los directivos y funcionarios, de acuerdo con las facultades que le confiere la ley; k) firmar las disposiciones legales adoptadas por el Consejo de Ministros o por su Comité Ejecutivo y disponer su publicación en la Gaceta Oficial de la República; l) crear comisiones o grupos de trabajo temporales para la realización de tareas específicas; y m) cualquier otra atribución que le asignen la Constitución y las leyes. 2. La temporalidad a que se refiere el inciso e) de este artículo es de un período no mayor de ciento ochenta días.
+j) designar o sustituir a los directivos y funcionarios, de acuerdo con las facultades que le confiere la ley; k) firmar las disposiciones legales adoptadas por el Consejo de Ministros o por su Comité Ejecutivo y disponer su publicación en la Gaceta Oficial de la República; l) crear comisiones o grupos de trabajo temporales para la realización de tareas específicas; y m) cualquier otra atribución que le asignen la Constitución y las leyes. 2. La temporalidad a que se refiere el inciso e) de este artículo es de un período no mayor de ciento ochenta días.
 
 ###### Artículo 68
 
 Corresponde también al Primer Ministro: a) Cumplir y hacer cumplir las decisiones del Consejo de Ministros o su Comité Ejecutivo; b) garantizar el funcionamiento regular del Consejo de Ministros y de su Comité Ejecutivo; c) interesar del Presidente de la República la variación del número de viceprimeros mi-nistros y dar su parecer, en caso de ser consultado por aquel a efectos de esa variación; d) organizar, orientar y controlar la actividad que desempeñan los viceprimeros minis-tros, el Secretario y los demás miembros del Consejo de Ministros; e) delegar el ejercicio de atribuciones en los miembros del Consejo de Ministros y asig-narles tareas; f) presentar al Consejo de Ministros los proyectos de decretos, acuerdos y circulares, y al Comité Ejecutivo los proyectos de acuerdos que estime pertinentes; g) firmar la aprobación de los tratados internacionales, según corresponda; h) remitir al Presidente de la República la renuncia que presenten los viceprimeros mi-nistros, el Secretario y demás miembros del Consejo de Ministros, y emitir su parecer previo a la aceptación o no de esa renuncia; i) presentar a la Asamblea Nacional del Poder Popular y al Presidente de la República, según corresponda, su informe de rendición de cuenta e información de su gestión, del Consejo de Ministros o del Comité Ejecutivo, en las ocasiones que se le indique; j) presentar a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según proceda, las propuestas de proyectos legislativos o para promover reformas a la Cons-titución elaboradas por el Consejo de Ministros; k) presentar a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según corres-ponda, la propuesta del Consejo de Ministros de interpretación de la Constitución y las leyes; l) presentar al Consejo de Estado la propuesta del Consejo de Ministros de suspensión de los acuerdos de las asambleas municipales del Poder Popular que contravengan las leyes y demás disposiciones vigentes, o que afecten los intereses de otras comunidades o los generales del país; m) dar cuenta al Consejo de Estado o a la Asamblea Municipal del Poder Popular, según corresponda, de la suspensión por el Consejo de Ministros de los acuerdos y demás disposiciones de los consejos provinciales y de los consejos de la Administración Mu-nicipal que no se ajusten a la Constitución, las leyes, los decretos-leyes, decretos presi-denciales, decretos y demás disposiciones de los órganos superiores, o cuando afecten los intereses de otras localidades o los generales del país. n) presentar a la Asamblea Nacional del Poder Popular la propuesta del Consejo de Minis-tros de la declaración de inconstitucionalidad de las leyes, los decretos-leyes, decretos presidenciales y otras disposiciones generales, así como de los acuerdos o disposicio-nes de las asambleas municipales del Poder Popular; ñ) presentar a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según corresponda, la propuesta del Consejo de Ministros de revocación total o parcial o la
 
-23 de diciembre de 2020 suspensión de los decretos-leyes, decretos presidenciales y otras disposiciones genera-les que contradigan las leyes; o) presentar a la Asamblea Nacional del Poder Popular la propuesta del Consejo de Mi-nistros de revocación total o parcial de los acuerdos o disposiciones de las asambleas municipales del Poder Popular que contravengan las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones dictadas por el órgano competente, o los que afecten los intereses de otras localidades o los generales del país; p) dictar instrucciones, dentro de los límites de sus atribuciones; y q) autorizar los viajes al extranjero de los miembros del Consejo de Ministros y de otros jefes de entidades y dependencias subordinadas a ese órgano, así como de los goberna-dores provinciales.
+suspensión de los decretos-leyes, decretos presidenciales y otras disposiciones genera-les que contradigan las leyes; o) presentar a la Asamblea Nacional del Poder Popular la propuesta del Consejo de Mi-nistros de revocación total o parcial de los acuerdos o disposiciones de las asambleas municipales del Poder Popular que contravengan las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposiciones dictadas por el órgano competente, o los que afecten los intereses de otras localidades o los generales del país; p) dictar instrucciones, dentro de los límites de sus atribuciones; y q) autorizar los viajes al extranjero de los miembros del Consejo de Ministros y de otros jefes de entidades y dependencias subordinadas a ese órgano, así como de los goberna-dores provinciales.
 
 #### SECCIÓN CUARTA
 
@@ -410,7 +404,7 @@ No son delegables por el Primer Ministro las atribuciones que le son otorgadas d
 
 La delegación se rige por los principios siguientes: a) Su ejercicio tiene carácter restrictivo; b) es indelegable; c) tiene carácter temporal; d) no implica el cese de la responsabilidad del Primer Ministro sobre las atribuciones delegadas;
 
-23 de diciembre de 2020 e) el delegado responde ante el Primer Ministro por el ejercicio de las atribuciones delegadas; y f) quien actúa en carácter de delegado lo hace constar en todos los actos que realice en esa condición.
+e) el delegado responde ante el Primer Ministro por el ejercicio de las atribuciones delegadas; y f) quien actúa en carácter de delegado lo hace constar en todos los actos que realice en esa condición.
 
 ### CAPÍTULO V
 
@@ -452,7 +446,7 @@ De las atribuciones de los viceprimeros ministros
 
 Corresponde a los viceprimeros ministros, además de las atribuciones como miembros del Consejo de Ministros: a) Atender, coordinar y controlar la labor de los organismos de la Administración Central del Estado y demás entidades, programas, actividades y otras tareas, en corresponden-cia con la distribución aprobada; b) asistir al Primer Ministro en la atención y control del desempeño de las actividades de las administraciones locales, en correspondencia con la distribución realizada por este;
 
-23 de diciembre de 2020 c) presentar al Consejo de Ministros o al Primer Ministro, según corresponda, las pro-puestas que considere para el mejor desempeño de sus atribuciones; y d) las demás que se le asignen por el Consejo de Ministros, su Comité Ejecutivo o el Primer Ministro.
+c) presentar al Consejo de Ministros o al Primer Ministro, según corresponda, las pro-puestas que considere para el mejor desempeño de sus atribuciones; y d) las demás que se le asignen por el Consejo de Ministros, su Comité Ejecutivo o el Primer Ministro.
 
 ###### Artículo 83
 
@@ -478,7 +472,7 @@ De las atribuciones de los miembros del Consejo de Ministros
 
 Corresponde a los miembros del Consejo de Ministros, según proceda: a) Representar al Consejo de Ministros o a su Primer Ministro en las circunstancias que así se disponga; b) cumplir los acuerdos y demás disposiciones del Consejo de Ministros y su Comité Ejecutivo que les correspondan e informar al respecto al Primer Ministro;
 
-23 de diciembre de 2020 c) cumplir con las tareas que les asigne el Primer Ministro y ejercer las atribuciones que, en cada caso, este les delegue; d) dirigir los asuntos y tareas del ministerio u organismo a su cargo, dictando las resolu-ciones y disposiciones necesarias; e) dictar, cuando no sea atribución expresa de otro órgano estatal, las disposiciones que se requieran para la ejecución y aplicación de las leyes, los decretos-leyes y otras dis-posiciones que les conciernen; f) asistir a las sesiones del Consejo de Ministros, con voz y voto, y presentar a estos proyectos de leyes, decretos-leyes, decretos, resoluciones, acuerdos o cualquier otra proposición que estimen conveniente; g) designar o sustituir a los directivos y funcionarios de acuerdo con las facultades que les confiere la ley; y h) cualquier otra atribución que les asignen la Constitución y las leyes.
+c) cumplir con las tareas que les asigne el Primer Ministro y ejercer las atribuciones que, en cada caso, este les delegue; d) dirigir los asuntos y tareas del ministerio u organismo a su cargo, dictando las resolu-ciones y disposiciones necesarias; e) dictar, cuando no sea atribución expresa de otro órgano estatal, las disposiciones que se requieran para la ejecución y aplicación de las leyes, los decretos-leyes y otras dis-posiciones que les conciernen; f) asistir a las sesiones del Consejo de Ministros, con voz y voto, y presentar a estos proyectos de leyes, decretos-leyes, decretos, resoluciones, acuerdos o cualquier otra proposición que estimen conveniente; g) designar o sustituir a los directivos y funcionarios de acuerdo con las facultades que les confiere la ley; y h) cualquier otra atribución que les asignen la Constitución y las leyes.
 
 ###### Artículo 87
 
@@ -496,7 +490,7 @@ El Comité Ejecutivo, el Primer Ministro y los demás miembros del Conse-jo de M
 
 1. La presentación se realiza mediante escrito en el que se haga constar: a) Los datos generales que identifican al o los promoventes; b) los motivos de interés general que justifiquen la iniciativa legislativa o la reforma a la Constitución que se interesa;
 
-23 de diciembre de 2020 c) la identificación de los fines perseguidos con ella; y d) la pertinencia de la iniciativa legislativa o de la reforma a la Constitución. 2. Recibido el escrito se abre el expediente a cargo del Secretario del Consejo de Ministros.
+c) la identificación de los fines perseguidos con ella; y d) la pertinencia de la iniciativa legislativa o de la reforma a la Constitución. 2. Recibido el escrito se abre el expediente a cargo del Secretario del Consejo de Ministros.
 
 ###### Artículo 90
 
@@ -554,8 +548,6 @@ Si el Consejo de Ministros decide promover la propuesta de interpreta-ción a qu
 
 Presentada por el Primer Ministro a la Asamblea Nacional del Poder Popular o el Consejo de Estado, según corresponda, la promoción de la propuesta de in-terpretación a que se refiere este Capítulo, y aceptada o rechazada, se da por terminado el procedimiento y se archiva el expediente.
 
-23 de diciembre de 2020
-
 ### CAPÍTULO VIII
 
 DE LA SUSPENSIÓN Y REVOCACIÓN DE DISPOSICIONES, ACUERDOS Y OTROS ACTOS POR EL CONSEJO DE MINISTROS
@@ -588,7 +580,7 @@ El Comité Ejecutivo, el Primer Ministro y los demás miembros del Con-sejo de M
 
 1. Concluidos los trámites anteriores, el Primer Ministro puede requerir la presentación de nuevos argumentos o ampliaciones en relación con las alegaciones que
 
-23 de diciembre de 2020 se formulen previamente por parte de cualesquiera de los interesados que participan en este procedimiento. 2. Esa presentación se realiza en el plazo fijado en el requerimiento, el que comienza a contarse a partir del día siguiente a su notificación. 3. De no presentarse en el plazo establecido, se tiene por no realizada y se continúa el procedimiento.
+se formulen previamente por parte de cualesquiera de los interesados que participan en este procedimiento. 2. Esa presentación se realiza en el plazo fijado en el requerimiento, el que comienza a contarse a partir del día siguiente a su notificación. 3. De no presentarse en el plazo establecido, se tiene por no realizada y se continúa el procedimiento.
 
 ###### Artículo 109
 
@@ -634,7 +626,7 @@ De la suspensión de los acuerdos y demás disposiciones de los consejos provinc
 
 Pueden promover ante el Consejo de Ministros la suspensión de los acuer-dos y demás disposiciones de los consejos provinciales y de los consejos de la Administra-ción Municipal que no se ajusten a la Constitución, las leyes, los decretos-leyes, decretos
 
-23 de diciembre de 2020 presidenciales, decretos y demás disposiciones de los órganos superiores, o cuando afecten los intereses de otras localidades o los generales del país: a) El Presidente de la República; b) el Comité Ejecutivo del Consejo de Ministros; c) el Primer Ministro y demás miembros del Consejo de Ministros; d) el Fiscal General de la República, en los casos de violación de la legalidad; e) el Contralor General de la República, en el marco de la competencia del órgano que dirige; f) los jefes de las entidades nacionales, siempre que la entidad resulte afectada en el cum-plimento de sus funciones por el Acuerdo o disposición; g) el Gobernador, previo acuerdo del Consejo Provincial, en el caso que el Consejo Pro-vincial o el Consejo de la Administración Municipal, según corresponda, que emitió el Acuerdo o disposición en cuestión pertenezca a otra provincia; h) la Asamblea Municipal del Poder Popular en el caso que el Consejo de la Adminis-tración Municipal que emitió el Acuerdo o disposición en cuestión pertenezca a otro municipio; y i) los ciudadanos que resulten lesionados en sus derechos o intereses por el Acuerdo o disposición.
+presidenciales, decretos y demás disposiciones de los órganos superiores, o cuando afecten los intereses de otras localidades o los generales del país: a) El Presidente de la República; b) el Comité Ejecutivo del Consejo de Ministros; c) el Primer Ministro y demás miembros del Consejo de Ministros; d) el Fiscal General de la República, en los casos de violación de la legalidad; e) el Contralor General de la República, en el marco de la competencia del órgano que dirige; f) los jefes de las entidades nacionales, siempre que la entidad resulte afectada en el cum-plimento de sus funciones por el Acuerdo o disposición; g) el Gobernador, previo acuerdo del Consejo Provincial, en el caso que el Consejo Pro-vincial o el Consejo de la Administración Municipal, según corresponda, que emitió el Acuerdo o disposición en cuestión pertenezca a otra provincia; h) la Asamblea Municipal del Poder Popular en el caso que el Consejo de la Adminis-tración Municipal que emitió el Acuerdo o disposición en cuestión pertenezca a otro municipio; y i) los ciudadanos que resulten lesionados en sus derechos o intereses por el Acuerdo o disposición.
 
 ###### Artículo 119
 
@@ -652,7 +644,7 @@ Promovida la propuesta de suspensión, cuando el promovente no sea el Co-mité E
 
 Cuando los promoventes de la propuesta de suspensión sean el Presi-dente de la República, el Comité Ejecutivo, el Primer Ministro, el Fiscal General de la República o el Contralor General de la República, no se requiere de otro trámite que la pre-
 
-23 de diciembre de 2020 sentación del escrito de promoción para ser llevada la propuesta a la decisión del Consejo de Ministros.
+sentación del escrito de promoción para ser llevada la propuesta a la decisión del Consejo de Ministros.
 
 ###### Artículo 123
 
@@ -670,7 +662,7 @@ Cuando los promoventes de la propuesta de suspensión sean el Presi-dente de la 
 
 1. Cuando se alegue la afectación de los intereses de otras localidades por el Acuerdo o disposición en cuestión, el Consejo de Ministros notifica a los órganos invo-lucrados de esas localidades, acompañando copia de todas las actuaciones realizadas hasta el momento, para que, por escrito conteste sobre esa afectación, aportando los elementos de prueba que se estimen.
 
-23 de diciembre de 2020 2. El plazo para contestar es de diez (10) días hábiles contados a partir del día siguien-te de la notificación dispuesta en este artículo, y se presenta al Consejo de Ministros por conducto de su Secretario. 3. De no responderse en el plazo establecido, se tiene por no contestada y se continúa el procedimiento.
+2. El plazo para contestar es de diez (10) días hábiles contados a partir del día siguien-te de la notificación dispuesta en este artículo, y se presenta al Consejo de Ministros por conducto de su Secretario. 3. De no responderse en el plazo establecido, se tiene por no contestada y se continúa el procedimiento.
 
 ###### Artículo 127
 
@@ -704,7 +696,7 @@ Si el Consejo de Ministros decide la no suspensión del Acuerdo o dispo-sición,
 
 1. Si el Consejo de Ministros decide suspender el Acuerdo o disposición, notificado el órgano que emitió el acuerdo o disposición en cuestión, el Primer Ministro da cuenta de la decisión, de conformidad con lo establecido en la ley, al Consejo de Estado o a la Asamblea Municipal del Poder Popular, según corresponda, a los efectos que procedan. 2. Para el caso de los acuerdos y demás disposiciones de los consejos provinciales, además de dar cuenta de la suspensión al Consejo de Estado, el Primer Ministro promue-ve la revocación o modificación del acuerdo o disposición.
 
-23 de diciembre de 2020 3. Cumplidos los trámites que establecen los apartados 1 y 2 de este artículo, el proce-dimiento se da por terminado. 4. Al expediente se incorpora lo decidido al efecto por el Consejo de Estado o la Asam-blea Municipal del Poder Popular y se archiva en la Secretaría del Consejo de Ministros.
+3. Cumplidos los trámites que establecen los apartados 1 y 2 de este artículo, el proce-dimiento se da por terminado. 4. Al expediente se incorpora lo decidido al efecto por el Consejo de Estado o la Asam-blea Municipal del Poder Popular y se archiva en la Secretaría del Consejo de Ministros.
 
 ###### Artículo 135
 
@@ -734,7 +726,7 @@ De la revocación total o parcial de las disposiciones que emitan los gobernador
 
 Pueden promover ante el Consejo de Ministros la revocación total o parcial de las disposiciones que emitan los gobernadores, cuando contravengan la Consti-tución, las leyes, los decretos-leyes, decretos presidenciales, decretos y demás disposicio-nes dictadas por órganos competentes, o los que afecten los intereses de otras localidades o los generales del país: a) El Presidente de la República; b) el Comité Ejecutivo del Consejo de Ministros; c) el Primer Ministro y demás miembros del Consejo de Ministros;
 
-23 de diciembre de 2020 d) el Fiscal General de la General de la República, en los casos de violación de la legalidad; e) el Contralor General de la República, en el marco de la competencia del órgano que dirige; f) los jefes de las entidades nacionales, siempre que la entidad resulte afectada en el cum-plimento de sus funciones por la disposición; g) el Gobernador, previo acuerdo del Consejo Provincial, cuando se afectan los intereses de localidades ubicadas en su territorio por la disposición de otra provincia; h) la Asamblea Municipal del Poder Popular de la localidad cuyos intereses se afectan por la disposición; y i) los ciudadanos que resulten lesionados en sus derechos o intereses por la disposición.
+d) el Fiscal General de la General de la República, en los casos de violación de la legalidad; e) el Contralor General de la República, en el marco de la competencia del órgano que dirige; f) los jefes de las entidades nacionales, siempre que la entidad resulte afectada en el cum-plimento de sus funciones por la disposición; g) el Gobernador, previo acuerdo del Consejo Provincial, cuando se afectan los intereses de localidades ubicadas en su territorio por la disposición de otra provincia; h) la Asamblea Municipal del Poder Popular de la localidad cuyos intereses se afectan por la disposición; y i) los ciudadanos que resulten lesionados en sus derechos o intereses por la disposición.
 
 ###### Artículo 141
 
@@ -767,8 +759,6 @@ Disposiciones comunes a las secciones Tercera, Cuarta y Quinta del Capítulo VII
 ###### Artículo 146
 
 1. El Consejo de Gobierno del Tribunal Supremo Popular, sobre la base de la experiencia de la práctica judicial, puede solicitar al Consejo de Ministros que decida la suspensión o revocación, según proceda, de los acuerdos o disposiciones sujetos a lo dis-puesto en las secciones Segunda, Tercera y Cuarta de este Capítulo VIII. 2. En los casos a que se refiere este artículo el Consejo de Ministro actúa de conformi-dad con el procedimiento establecido en la sección correspondiente.
-
-23 de diciembre de 2020
 
 ###### Artículo 147
 
@@ -805,8 +795,6 @@ Recibido el dictamen del Ministerio de Justicia, el Primer Ministro pre-senta el
 ###### Artículo 155
 
 Si el Consejo de Ministros decide no proponer la declaración de incons-titucionalidad o la revocación o suspensión de la disposición o acuerdo en cuestión, se da por terminado el procedimiento y se archiva el expediente.
-
-23 de diciembre de 2020
 
 ###### Artículo 156
 
@@ -848,8 +836,6 @@ La rendición de cuenta e información de gestión del Comité Ejecutivo, el Pri
 
 1. El Consejo de Ministros conoce y aprueba, previo a su remisión, el informe de rendición de cuenta o de gestión de los demás miembros del Consejo de Ministros ante la Asamblea Nacional del Poder Popular o el Consejo de Estado, según corresponda. 2. Las recomendaciones que hace el Consejo de Ministros se incorporan al informe.
 
-23 de diciembre de 2020
-
 ###### Artículo 164
 
 1. El informe de rendición de cuenta o de gestión a que se refiere el artículo anterior, una vez aprobado por el Consejo de Ministros y previo a su remisión a la Asamblea Nacional del Poder Popular o al Consejo de Estado, se remite por el Primer Ministro al Presidente de la República para su conocimiento. 2. Las recomendaciones que hace el Presidente de la República se toman en cuenta para su incorporación al informe. 3. El Primer Ministro informa a los demás miembros del Consejo de Ministros, previo a su remisión a la Asamblea Nacional del Poder Popular o al Consejo de Estado, según corresponda, las recomendaciones hechas por el Presidente de la República al informe.
@@ -890,7 +876,7 @@ El Gobernador es responsable ante el Consejo de Ministros y le rinde cuenta e in
 
 1. Las decisiones que adopta el Consejo de Ministros, como resultado de la rendición de cuenta del Gobernador, tienen carácter vinculante y generan responsabi-lidad para este último.
 
-23 de diciembre de 2020 2. Esas decisiones se comunican al Gobernador y al Consejo Provincial correspondientes.
+2. Esas decisiones se comunican al Gobernador y al Consejo Provincial correspondientes.
 
 ###### Artículo 173
 
@@ -955,8 +941,6 @@ El Consejo de Ministros se relaciona con los tribunales de justicia de conformid
 ###### Artículo 183
 
 El Consejo de Ministros y los tribunales de justicia, por conducto del Presidente del Tribunal Supremo Popular, pueden establecer relaciones de cooperación y colaboración para el cumplimiento de sus funciones.
-
-23 de diciembre de 2020
 
 #### SECCIÓN CUARTA
 
@@ -1030,7 +1014,7 @@ El Consejo de Ministros se relaciona con las asambleas municipales del Poder Pop
 
 El Consejo de Ministros y las asambleas municipales del Poder Popular, los consejos de la Administración Municipal y las administraciones municipales pueden
 
-23 de diciembre de 2020 establecer, en lo correspondiente, relaciones de coordinación, cooperación y colaboración para el cumplimiento de sus funciones.
+establecer, en lo correspondiente, relaciones de coordinación, cooperación y colaboración para el cumplimiento de sus funciones.
 
 #### SECCIÓN DÉCIMA
 
@@ -1068,4 +1052,4 @@ Los decretos, acuerdos y demás documentos de carácter oficial que emi-ta el Co
 
 PRIMERA: El Consejo de Ministros, en un término de ciento ochenta (180) días na-turales contados a partir de la entrada en vigor de la presente Ley, dicta el Reglamento de la Secretaría del Consejo de Ministros, así como otras disposiciones que se requieran.
 
-23 de diciembre de 2020 SEGUNDA: Se derogan el Decreto-Ley No. 272 “De la Organización y Funciona-miento del Consejo de Ministros”, de 16 de julio de 2010, y el Acuerdo 6886 del Consejo de Ministros, de 16 de julio de 2010. TERCERA: La presente Ley entra en vigor a partir de los treinta (30) días posteriores a la fecha de su publicación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la Sala de Sesiones de la Asamblea Nacional del Poder Popular, Palacio de Convenciones, en La Habana, y en videoconferencia con cada una de las provincias y el Municipio Especial Isla de la Juventud, a los veintiocho días del mes de octubre del año dos mil veinte, “Año 62 de la Revolución”. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel M. Díaz-Canel Bermúdez Presidente de la República de Cuba ________________
+SEGUNDA: Se derogan el Decreto-Ley No. 272 “De la Organización y Funciona-miento del Consejo de Ministros”, de 16 de julio de 2010, y el Acuerdo 6886 del Consejo de Ministros, de 16 de julio de 2010. TERCERA: La presente Ley entra en vigor a partir de los treinta (30) días posteriores a la fecha de su publicación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADA en la Sala de Sesiones de la Asamblea Nacional del Poder Popular, Palacio de Convenciones, en La Habana, y en videoconferencia con cada una de las provincias y el Municipio Especial Isla de la Juventud, a los veintiocho días del mes de octubre del año dos mil veinte, “Año 62 de la Revolución”. Juan Esteban Lazo Hernández Presidente de la Asamblea Nacional del Poder Popular Miguel M. Díaz-Canel Bermúdez Presidente de la República de Cuba ________________
