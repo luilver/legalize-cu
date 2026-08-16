@@ -21,8 +21,6 @@ HAGO SABER: Que el Consejo de Estado ha acordado lo siguiente: POR CUANTO: La co
 
 El presente Decreto-Ley establece la organización y el funcionamiento de los Registros Públicos de Bienes Inmuebles, con la aplicación de las tecnologías de la información y de las comunicaciones, según lo previsto en el Decreto-Ley 335 “Del Sistema de Registros Públicos de la República de Cuba”, de 20 de noviembre de 2015.
 
-20 de octubre de 2021
-
 ###### Artículo 2
 
 Los Registros Públicos de Bienes Inmuebles inscriben los bienes inmue-bles, su ubicación, la descripción, uso, características que los identifican y los derechos sobre estos bienes, lo que se regula de manera específica en el Reglamento de cada Re-gistro.
@@ -54,8 +52,6 @@ El Registro Catastral inscribe la ubicación, descripción, uso y delimitación 
 ###### Artículo 9
 
 1. El Registro Catastral es la base para la inscripción de los inmuebles y los derechos que recaen sobre estos, en el Registro de la Propiedad de Bienes Inmuebles. 2. Ambos se interrelacionan para alcanzar la concordancia entre la realidad física de los inmuebles y lo que conste inscrito en el Registro de la Propiedad de Bienes Inmuebles.
-
-20 de octubre de 2021
 
 ### CAPÍTULO II
 
@@ -92,8 +88,6 @@ De las oficinas registrales municipales
 ###### Artículo 15
 
 La clasificación, organización y funcionamiento de las oficinas registrales municipales se regula acorde con lo previsto en el presente Decreto-Ley y el Reglamento de cada Registro.
-
-20 de octubre de 2021
 
 ###### Artículo 16
 
@@ -135,7 +129,7 @@ DE LA CREACIÓN DE NUEVOS REGISTROS PÚBLICOS DE BIENES INMUEBLES
 
 La Dirección General de Notarías y Registros Públicos del Ministerio de Justicia, concilia la documentación presentada con el promovente y elabora dictamen
 
-20 de octubre de 2021 para su presentación al Ministro de Justicia, en el plazo de 5 días hábiles, contados a partir de su recibo.
+para su presentación al Ministro de Justicia, en el plazo de 5 días hábiles, contados a partir de su recibo.
 
 ###### Artículo 23
 
@@ -177,7 +171,7 @@ El incumplimiento por el Registrador de las atribuciones, obligaciones y prohibi
 
 1. El Registrador se abstiene de practicar inscripciones, expedir ningún medio de publicidad, o intervenir en diligencias o actos sobre bienes inmuebles que con-
 
-20 de octubre de 2021 ciernan a su persona, cónyuge o parientes hasta el cuarto grado de consanguinidad o segundo de afinidad. 2. En los casos a que se refiere el apartado anterior actúa el Registrador que sea desig-nado por el jefe inmediato superior y en los Registros Centrales, el designado por el jefe de la dirección al que se subordina.
+ciernan a su persona, cónyuge o parientes hasta el cuarto grado de consanguinidad o segundo de afinidad. 2. En los casos a que se refiere el apartado anterior actúa el Registrador que sea desig-nado por el jefe inmediato superior y en los Registros Centrales, el designado por el jefe de la dirección al que se subordina.
 
 ###### Artículo 32
 
@@ -191,4 +185,4 @@ PRIMERA: En el Registro de la Propiedad de Bienes Inmuebles no se inscriben los 
 
 PRIMERA: Los jefes de los órganos, organismos de la Administración Central del Estado, entidades nacionales y demás entidades rectoras que generen información inscri-bible en los Registros, están obligados a crear las condiciones para comunicarlas a estos,
 
-20 de octubre de 2021 a través de los medios informáticos, de conformidad con lo establecido en el proyecto técnico general para la informatización de los Registros Públicos. SEGUNDA: El Ministro de Justicia crea el Registro Central de la Propiedad de Bienes Inmuebles en el plazo de 180 días, contados a partir de la entrada en vigor del presente Decreto-Ley. TERCERA: Los ministros de Justicia y la Agricultura, a partir de la creación del Re-gistro Central de la Propiedad de Bienes Inmuebles, crean las condiciones de organiza-ción que se requieran para la inscripción de los derechos adquiridos sobre la tierra. CUARTA: El Presidente del Instituto de Planificación Física crea el Registro Central Catastral y las oficinas registrales municipales, en un plazo de hasta 24 meses, contados a partir de la entrada en vigor del presente Decreto-Ley. QUINTA: Los ministros de las Fuerzas Armadas Revolucionarias y del Interior dictan las disposiciones legales necesarias para adecuar sus normas a lo establecido en el presen-te Decreto-Ley, según las características de estos organismos. SEXTA: El Ministerio de Justicia supervisa y controla que las normas y procedimien-tos que se establezcan por los jefes de los órganos, organismos de la Administración Central del Estado, entidades nacionales y demás entidades rectoras de los Registros, cumplan lo establecido en el referido Decreto-Ley 335 y el presente Decreto-Ley. SÉPTIMA: Se deroga la Ley Hipotecaria española para las Provincias de Ultramar, de 14 de julio de 1893, y su Reglamento, puesto en vigor por el Decreto de fecha 18 de julio de 1893, en lo referido a: a) Título I: De los títulos sujetos a inscripción; b) Título II: De la forma y los efectos de la inscripción; c) Título III: De las anotaciones preventivas; d) Título IV: De la extinción de la inscripción y anotación preventiva; e) Título VI: Del modo de llevar los registros; f) Título VII: De la rectificación de los asientos del registro; g) Título VIII: De la Dirección e Inspección de los Registros; h) Título IX: De la publicidad de los registros; i) Título X: Del nombramiento, cualidades y deberes de los registradores; j) Título XI: De la responsabilidad de los registradores; k) Título XII: De los honorarios de los registradores; l) Título XIII: De la liberación de los gravámenes existentes; m) Título XIV: De los documentos no inscritos y de la inscripción de las posesiones; n) Título XV: De los efectos de los asientos contenidos en los antiguos libros y de la reconstrucción de los inutilizados por incendio u otro incidente; y ñ) las disposiciones finales, los artículos adicionales y artículos transitorios. OCTAVA: El presente Decreto-Ley entra en vigor a los 30 días posteriores a su publi-cación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADO en La Habana, a los seis días del mes de agosto de 2021. Juan Esteban Lazo Hernández
+a través de los medios informáticos, de conformidad con lo establecido en el proyecto técnico general para la informatización de los Registros Públicos. SEGUNDA: El Ministro de Justicia crea el Registro Central de la Propiedad de Bienes Inmuebles en el plazo de 180 días, contados a partir de la entrada en vigor del presente Decreto-Ley. TERCERA: Los ministros de Justicia y la Agricultura, a partir de la creación del Re-gistro Central de la Propiedad de Bienes Inmuebles, crean las condiciones de organiza-ción que se requieran para la inscripción de los derechos adquiridos sobre la tierra. CUARTA: El Presidente del Instituto de Planificación Física crea el Registro Central Catastral y las oficinas registrales municipales, en un plazo de hasta 24 meses, contados a partir de la entrada en vigor del presente Decreto-Ley. QUINTA: Los ministros de las Fuerzas Armadas Revolucionarias y del Interior dictan las disposiciones legales necesarias para adecuar sus normas a lo establecido en el presen-te Decreto-Ley, según las características de estos organismos. SEXTA: El Ministerio de Justicia supervisa y controla que las normas y procedimien-tos que se establezcan por los jefes de los órganos, organismos de la Administración Central del Estado, entidades nacionales y demás entidades rectoras de los Registros, cumplan lo establecido en el referido Decreto-Ley 335 y el presente Decreto-Ley. SÉPTIMA: Se deroga la Ley Hipotecaria española para las Provincias de Ultramar, de 14 de julio de 1893, y su Reglamento, puesto en vigor por el Decreto de fecha 18 de julio de 1893, en lo referido a: a) Título I: De los títulos sujetos a inscripción; b) Título II: De la forma y los efectos de la inscripción; c) Título III: De las anotaciones preventivas; d) Título IV: De la extinción de la inscripción y anotación preventiva; e) Título VI: Del modo de llevar los registros; f) Título VII: De la rectificación de los asientos del registro; g) Título VIII: De la Dirección e Inspección de los Registros; h) Título IX: De la publicidad de los registros; i) Título X: Del nombramiento, cualidades y deberes de los registradores; j) Título XI: De la responsabilidad de los registradores; k) Título XII: De los honorarios de los registradores; l) Título XIII: De la liberación de los gravámenes existentes; m) Título XIV: De los documentos no inscritos y de la inscripción de las posesiones; n) Título XV: De los efectos de los asientos contenidos en los antiguos libros y de la reconstrucción de los inutilizados por incendio u otro incidente; y ñ) las disposiciones finales, los artículos adicionales y artículos transitorios. OCTAVA: El presente Decreto-Ley entra en vigor a los 30 días posteriores a su publi-cación en la Gaceta Oficial de la República de Cuba. PUBLÍQUESE en la Gaceta Oficial de la República de Cuba. DADO en La Habana, a los seis días del mes de agosto de 2021. Juan Esteban Lazo Hernández
