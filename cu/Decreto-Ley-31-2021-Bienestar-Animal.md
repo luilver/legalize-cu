@@ -25,8 +25,6 @@ HAGO SABER: Que el Consejo de Estado ha considerado lo siguiente: POR CUANTO: La
 
 1. A los efectos del presente Decreto-Ley y su Reglamento, se consideran y protegen como animales a cualquier mamífero, ave, abejas, reptiles, peces, moluscos, crustáceos y anfibios. 2. Se entiende por bienestar animal, el adecuado estado físico y mental de un animal en relación con las condiciones en las que vive y muere.
 
-10 de abril de 2021
-
 ###### Artículo 3
 
 Los principios que rigen el bienestar animal son los siguientes: a) Los animales deben vivir y desarrollarse en condiciones que permitan su subsistencia como especie; b) deben ser atendidos, cuidados y protegidos por el hombre, para crecer al ritmo natural según su especie, con la satisfacción de sus necesidades básicas; c) no deben ser abandonados, ni sometidos al maltrato y acciones degradantes; d) la muerte debe procurarse que sea instantánea, indolora y no generadora de angustia; e) los escogidos como animales de compañía se les respeta la duración de la vida, conforme a su longevidad natural; y f) los de trabajo se les limita el tiempo y la intensidad de su labor, se les ofrece una alimentación reparadora y se les garantiza el reposo.
@@ -43,7 +41,7 @@ Las personas naturales y jurídicas, propietarias, tenedoras y poseedoras de ani
 
 1. Los criadores de animales, además de satisfacer las necesidades básicas previstas en el Artículo 5, deben cumplir las obligaciones siguientes: a) Garantizar las condiciones higiénicas y sanitarias de manejo zootécnico, de protección y bioseguridad, que garanticen la salud y el bienestar de los animales; b) informar a la autoridad municipal de sanidad animal, cuando observe en los animales cambios de conducta, signos o síntomas de enfermedad; c) contribuir en las actividades de prevención y control de enfermedades zoonóticas que desarrollen las autoridades de salud pública, en el área donde están estabulados los animales; y d) adoptar y cumplir con las medidas de protección de los animales en situaciones de desastres o contingencias sanitarias, indicadas por la autoridad competente de sanidad animal y las dictadas por el Estado Mayor Nacional de la Defensa Civil. 2. Cuando la crianza sea con fines productivos, reproductivos y comerciales están además obligados a: a) Declarar el uso de sus áreas de crianza de animales a la autoridad competente de sanidad animal, para el control sanitario veterinario de estas;
 
-10 de abril de 2021 b) obtener la licencia sanitaria veterinaria y ambiental que otorga la autoridad competente de sanidad animal y de los ministerios de Salud Pública y de Ciencia, Tecnología y Medio Ambiente, así como del Instituto de Planificación Física, conforme a lo previsto en la legislación vigente; c) asegurar que las instalaciones tengan las condiciones de crianza y manejo diferenciadas para cada una de las especies; y d) velar porque los animales se mantengan de forma permanente, en las áreas autorizadas por la autoridad competente de sanidad animal y no deambulen, pasten o se mantengan en la vía pública.
+b) obtener la licencia sanitaria veterinaria y ambiental que otorga la autoridad competente de sanidad animal y de los ministerios de Salud Pública y de Ciencia, Tecnología y Medio Ambiente, así como del Instituto de Planificación Física, conforme a lo previsto en la legislación vigente; c) asegurar que las instalaciones tengan las condiciones de crianza y manejo diferenciadas para cada una de las especies; y d) velar porque los animales se mantengan de forma permanente, en las áreas autorizadas por la autoridad competente de sanidad animal y no deambulen, pasten o se mantengan en la vía pública.
 
 ###### Artículo 7
 
@@ -73,7 +71,7 @@ DE LOS ÓRGANOS DEL ESTADO Y FORMAS ASOCIATIVAS VINCULADOS AL BIENESTAR ANIMAL
 
 Corresponde al Centro Nacional de Sanidad Animal para el cumplimiento de las disposiciones del presente Decreto-Ley, las funciones siguientes: a) Representar a la República de Cuba ante los órganos y organismos internacionales, en eventos relacionados con el bienestar animal; b) implementar las medidas necesarias, para el cumplimiento y actualización de los convenios, tratados y acuerdos internacionales en esta materia de los que Cuba sea parte; c) aprobar y controlar la ejecución de estrategias, programas y proyectos relativos al desarrollo del bienestar animal; d) organizar y ejecutar el control sobre la posesión y tenencia de los animales; e) garantizar la inscripción de los animales en los registros que establece la ley; f) velar por el funcionamiento de los sistemas de monitoreo y vigilancia de la sanidad animal; g) autorizar la creación de entidades y centros para la atención, acogida, rescate y rehabilitación de los animales; h) expedir la licencia sanitario-veterinaria para los centros de observación y los de atención, acogida, rescate y rehabilitación de los animales;
 
-10 de abril de 2021 i) garantizar el acceso a la información en relación con la protección y cuidado de los animales; j) diseñar, ejecutar y controlar acciones para elevar la cultura general integral de la población en materia de bienestar animal; k) coordinar con las formas asociativas vinculadas con los animales, acciones conjuntas para la promoción, concientización y educación ciudadana, sobre el bienestar de los animales; l) dirigir e implementar un sistema de capacitación permanente en materia de bienestar animal, en coordinación con los órganos del Estado y las formas asociativas correspondientes; m) propiciar y estimular en los medios de comunicación masiva, temas que enfaticen sobre el cuidado y respeto hacia los animales, en coordinación con los órganos del Estado y las formas asociativas vinculados al bienestar animal; y n) cualquier otra que contribuya al bienestar de los animales.
+i) garantizar el acceso a la información en relación con la protección y cuidado de los animales; j) diseñar, ejecutar y controlar acciones para elevar la cultura general integral de la población en materia de bienestar animal; k) coordinar con las formas asociativas vinculadas con los animales, acciones conjuntas para la promoción, concientización y educación ciudadana, sobre el bienestar de los animales; l) dirigir e implementar un sistema de capacitación permanente en materia de bienestar animal, en coordinación con los órganos del Estado y las formas asociativas correspondientes; m) propiciar y estimular en los medios de comunicación masiva, temas que enfaticen sobre el cuidado y respeto hacia los animales, en coordinación con los órganos del Estado y las formas asociativas vinculados al bienestar animal; y n) cualquier otra que contribuya al bienestar de los animales.
 
 ###### Artículo 13
 
@@ -87,7 +85,7 @@ Corresponde al Ministerio de Salud Pública, en el ámbito de su competencia, la
 
 Corresponde al Ministerio de Educación, en el ámbito de su competencia, las funciones siguientes: a) Sistematizar acciones y actividades extracurriculares relacionadas con el bienestar animal en todos los niveles educativos; y
 
-10 de abril de 2021 b) introducir y actualizar los contenidos referidos al bienestar animal, incluidos los establecidos en el presente Decreto-Ley y su Reglamento, en los planes de estudio y programas de asignaturas de las especialidades de la educación técnica y profesional afines a esta actividad.
+b) introducir y actualizar los contenidos referidos al bienestar animal, incluidos los establecidos en el presente Decreto-Ley y su Reglamento, en los planes de estudio y programas de asignaturas de las especialidades de la educación técnica y profesional afines a esta actividad.
 
 ###### Artículo 16
 
@@ -108,8 +106,6 @@ Corresponde al Ministerio de las Fuerzas Armadas Revolucionarias, en la esfera d
 ###### Artículo 20
 
 Corresponde al Ministerio del Interior, en la esfera de su competencia, verificar por el Cuerpo de Guardabosques, la Policía Nacional Revolucionaria y otros órganos de control de este organismo, el cumplimiento de las regulaciones que establece este Decreto-Ley, y lo que le corresponde de lo previsto en el artículo anterior.
-
-10 de abril de 2021
 
 ###### Artículo 21
 
@@ -138,8 +134,6 @@ Los médicos veterinarios del sistema de sanidad animal, a los efectos del biene
 ###### Artículo 26
 
 El médico o técnico veterinario vacuna a los animales sanos, conforme a los esquemas y programas de prevención y control de enfermedades establecidos en las disposiciones vigentes, de acuerdo con cada especie animal, en cumplimiento de las normas establecidas en materia de sanidad animal.
-
-10 de abril de 2021
 
 ### CAPÍTULO IV
 
@@ -173,7 +167,7 @@ Se consideran animales de trabajo, a los efectos del presente Decreto-Ley y su R
 
 Los propietarios poseedores y tenedores de animales de trabajo, además de satisfacer las necesidades básicas previstas en el Artículo 5, están obligados a: a) Proporcionar períodos de descanso reparador durante la jornada de trabajo; b) ubicarlos en espacios de sombra, para protegerlos de la radiación solar directa durante los períodos de descanso; c) evitar el estrés por calor, cuando sea posible, de acuerdo con las condiciones climatológicas y las características específicas de la labor que se realiza; d) impedir que estén atados permanentemente; e) no utilizarlos indiscriminadamente en su trabajo, ni someterlos a condiciones abusivas de explotación; f) velar porque exista correspondencia entre la edad y la labor que desempeñan, su intensidad y duración según la especie; g) asegurar que los animales empleados para el trabajo se encuentren en buen estado de salud y cuenten con una adecuada condición corporal; h) garantizar las condiciones higiénicas y sanitarias necesarias que aseguren la salud animal; i) asegurar la asistencia práctica y la atención veterinaria calificada; j) prevenir enfermedades mediante la vacunación y desparasitación profiláctica de acuerdo con la especie;
 
-10 de abril de 2021 k) procurar áreas o instalaciones para el descanso nocturno de los animales, que cumplan con los requerimientos de sus necesidades básicas; l) permitir el libre desplazamiento en las áreas de descanso o áreas controladas; m) impedir todo tipo de maltrato psíquico o físico, ya sea por golpes, con el uso de instrumentos o diferentes medios que provoquen represión o dolor; n) no utilizar hembras en actividades que afecten su bienestar; ñ) no abandonarlos por enfermedad, edad avanzada o el deterioro temprano provocado por el agotamiento físico durante toda su vida; o) realizar la selección según la constitución física, docilidad, habilidad y temperamento requeridos de la especie, de acuerdo con el trabajo a desarrollar; p) evitar el daño o molestia desde el diseño, la confección y el empleo del arnés, sistema de arreos de collera, tiradera y arco de tensión; q) velar por el herraje apropiado de los animales que lo requieran; r) cumplir con las medidas de seguridad establecidas para la circulación de los animales en la vía pública y las de seguridad vial; s) asegurar en situaciones de desastres el traslado de los animales hacia áreas de protección, en coordinación con las autoridades competentes en la materia; y t) utilizar dispositivos para la recolección de excretas cuando el animal realice su trabajo en calles o espacios públicos.
+k) procurar áreas o instalaciones para el descanso nocturno de los animales, que cumplan con los requerimientos de sus necesidades básicas; l) permitir el libre desplazamiento en las áreas de descanso o áreas controladas; m) impedir todo tipo de maltrato psíquico o físico, ya sea por golpes, con el uso de instrumentos o diferentes medios que provoquen represión o dolor; n) no utilizar hembras en actividades que afecten su bienestar; ñ) no abandonarlos por enfermedad, edad avanzada o el deterioro temprano provocado por el agotamiento físico durante toda su vida; o) realizar la selección según la constitución física, docilidad, habilidad y temperamento requeridos de la especie, de acuerdo con el trabajo a desarrollar; p) evitar el daño o molestia desde el diseño, la confección y el empleo del arnés, sistema de arreos de collera, tiradera y arco de tensión; q) velar por el herraje apropiado de los animales que lo requieran; r) cumplir con las medidas de seguridad establecidas para la circulación de los animales en la vía pública y las de seguridad vial; s) asegurar en situaciones de desastres el traslado de los animales hacia áreas de protección, en coordinación con las autoridades competentes en la materia; y t) utilizar dispositivos para la recolección de excretas cuando el animal realice su trabajo en calles o espacios públicos.
 
 ### CAPÍTULO VI
 
@@ -195,7 +189,7 @@ El animal de compañía que permanezca en los espacios exteriores de una viviend
 
 1. Los propietarios, poseedores o tenedores de animales de compañía, además de satisfacer las necesidades básicas previstas en el Artículo 5, están obligados a: a) Cuidar del bienestar de sus animales; b) vacunarlos contra las enfermedades transmisibles, según los programas nacionales vigentes; c) cumplir las medidas higiénicas y sanitarias, de acuerdo con la especie, raza o características específicas del animal; d) coordinar y realizar la entrega en adopción, si no pueden encargarse de los animales; e) tomar las medidas para la esterilización de los animales, el control de la reproducción indeseada o por razones de salud; f) evitar la permanencia en la vía y otros lugares públicos, sin la presencia de una persona responsable;
 
-10 de abril de 2021 g) prevenir la ocurrencia de accidentes domésticos y en la vía pública que afecten la salud y calidad de vida de los animales; h) asegurar en situaciones de desastres, el traslado de los animales hacia áreas de protección, en coordinación con las autoridades competentes en la materia; i) contribuir al desarrollo de las actividades de control y prevención de enfermedades ejecutadas por la autoridad competente en la materia; y j) evitar la salida intencional de los animales a miccionar o defecar en la vía y espacios públicos y cuando lo realicen proceder a la recogida de sus desechos. 2. Cuando se tenga como animal de compañía a un perro, constituyen obligaciones adicionales para su propietario, poseedor o tenedor, las siguientes: a) Poner arreo y bozal en los de talla mediana y grande en los espacios públicos; b) identificar con su nombre y domicilio, mediante solapín, chapilla, collares, chip u otras formas de marcaje para transitar por la vía pública; y c) aplicar la vacunación antirrábica periódicamente o en los ciclos establecidos, a través de las áreas de salud.
+g) prevenir la ocurrencia de accidentes domésticos y en la vía pública que afecten la salud y calidad de vida de los animales; h) asegurar en situaciones de desastres, el traslado de los animales hacia áreas de protección, en coordinación con las autoridades competentes en la materia; i) contribuir al desarrollo de las actividades de control y prevención de enfermedades ejecutadas por la autoridad competente en la materia; y j) evitar la salida intencional de los animales a miccionar o defecar en la vía y espacios públicos y cuando lo realicen proceder a la recogida de sus desechos. 2. Cuando se tenga como animal de compañía a un perro, constituyen obligaciones adicionales para su propietario, poseedor o tenedor, las siguientes: a) Poner arreo y bozal en los de talla mediana y grande en los espacios públicos; b) identificar con su nombre y domicilio, mediante solapín, chapilla, collares, chip u otras formas de marcaje para transitar por la vía pública; y c) aplicar la vacunación antirrábica periódicamente o en los ciclos establecidos, a través de las áreas de salud.
 
 ###### Artículo 36
 
@@ -225,7 +219,7 @@ El control de las poblaciones caninas callejeras se rige por lo previsto en el P
 
 1. Los centros de observación y los de atención, acogida, rescate y rehabilitación de los animales, deben poseer la correspondiente licencia sanitario veterinaria y cumplir los requisitos y condiciones que se exigen para su otorgamiento.
 
-10 de abril de 2021 2. La creación, funcionamiento y atención de estos centros, se establecen en el Reglamento del presente Decreto-Ley.
+2. La creación, funcionamiento y atención de estos centros, se establecen en el Reglamento del presente Decreto-Ley.
 
 ### CAPÍTULO VII
 
@@ -258,8 +252,6 @@ DE LOS ANIMALES EN LA EXPERIMENTACIÓN
 ###### Artículo 47
 
 Se consideran animales en la experimentación, a los efectos del presente Decreto-Ley y su Reglamento, los que, con independencia de su categoría filogenética o taxonómica, tanto invertebrado como vertebrado, se utilizan como parte de las investigaciones científicas.
-
-10 de abril de 2021
 
 ###### Artículo 48
 
@@ -296,8 +288,6 @@ En la educación técnica y profesional se utilizan animales vivos cuando no exi
 ###### Artículo 55
 
 Los profesores que utilizan animales vivos tienen que estar calificados profesionalmente en materia de medicina veterinaria, ciencias biológicas u otras afines y asumen la responsabilidad directa en los asuntos relacionados con su bienestar y cuidado.
-
-10 de abril de 2021
 
 ###### Artículo 56
 
@@ -343,7 +333,7 @@ Los animales se transportan en jaulas, cajas o huacales en vehículos, buques o 
 
 1. En los movimientos masivos o comerciales no pueden transportarse los animales que están enfermos, incapacitados, las hembras en fase final de gestación y aquellos cuyo bienestar se empobrece debido al clima y las condiciones del tiempo.
 
-10 de abril de 2021 2. Los animales productivos, de otras categorías de interés zootécnico o comercial, si están enfermos, solo se transportan por razones terapéuticas o de diagnóstico, para lo que se requiere la autorización de la autoridad competente de sanidad animal y contar con la supervisión del médico veterinario designado; según el procedimiento previsto en el Reglamento del presente Decreto-Ley.
+2. Los animales productivos, de otras categorías de interés zootécnico o comercial, si están enfermos, solo se transportan por razones terapéuticas o de diagnóstico, para lo que se requiere la autorización de la autoridad competente de sanidad animal y contar con la supervisión del médico veterinario designado; según el procedimiento previsto en el Reglamento del presente Decreto-Ley.
 
 ###### Artículo 64
 
@@ -364,8 +354,6 @@ De la transportación de los animales acuáticos
 ###### Artículo 67
 
 Las personas que intervengan en el proceso de transportación de los animales acuáticos, a los efectos del bienestar animal, están obligadas a: a) Utilizar métodos de manipulación de acuerdo con las características biológicas de cada especie; b) garantizar que las personas que intervengan en las actividades de transporte, incluida la carga y descarga, tengan el conocimiento y la competencia adquirida, mediante formación oficial para asegurar el bienestar del animal; y c) cumplir con las normas generales, de diseño y mantenimiento de vehículos, de calidad del agua, de preparación de los animales acuáticos para el transporte, de las especificaciones para cada especie, de la documentación y los planes de emergencia que permitan el bienestar antes, durante y después de la transportación.
-
-10 de abril de 2021
 
 ### CAPÍTULO XII
 
@@ -427,7 +415,7 @@ Las operaciones de matanza se llevan a cabo bajo la dirección de un veterinario
 
 1. La matanza con fines profilácticos se realiza conforme al programa de emergencia elaborado por la autoridad competente de sanidad animal, según lo dispuesto en el Reglamento del presente Decreto-Ley.
 
-10 de abril de 2021 2. El programa de emergencia establece los detalles relativos a la estructura de gestión, las estrategias de control de enfermedades, los procedimientos operativos y todas las cuestiones necesarias para garantizar el bienestar de los animales.
+2. El programa de emergencia establece los detalles relativos a la estructura de gestión, las estrategias de control de enfermedades, los procedimientos operativos y todas las cuestiones necesarias para garantizar el bienestar de los animales.
 
 ###### Artículo 79
 
@@ -469,7 +457,7 @@ SOBRE LA EUTANASIA
 
 1. La eutanasia, a los efectos del presente Decreto-Ley y su Reglamento, es el acto de inducir la muerte mediante el uso de un método que ocasione una pérdida rápida e irreversible de la conciencia, con un mínimo de dolor y angustia para el animal y debe considerarse como el último recurso a emplear.
 
-10 de abril de 2021 2. Los métodos a emplear en el proceso de eutanasia para provocar la muerte del animal se establecen en el Reglamento del presente Decreto-Ley. 3. La eutanasia no constituye por sí misma una medida eficaz de control poblacional, cuando se recurra a ella es menester actuar de forma compasiva.
+2. Los métodos a emplear en el proceso de eutanasia para provocar la muerte del animal se establecen en el Reglamento del presente Decreto-Ley. 3. La eutanasia no constituye por sí misma una medida eficaz de control poblacional, cuando se recurra a ella es menester actuar de forma compasiva.
 
 ###### Artículo 87
 
@@ -511,7 +499,7 @@ Las conductas infractoras, sanciones, autoridades facultadas, procedimientos y r
 
 PRIMERA: El Ministro de la Agricultura, en coordinación con los organismos, instituciones, órganos locales del Poder Popular y formas asociativas vinculadas con el bienestar animal, en el plazo de hasta seis meses a partir de la entrada en vigor del presente Decreto-Ley, establece los planes de acciones en interés de la creación de entidades y centros para la atención, acogida, rescate y rehabilitación de los animales. SEGUNDA: Los ministros de la Agricultura y de Educación, en el plazo de hasta seis meses a partir de la entrada en vigor del presente Decreto-Ley, coordinan las acciones necesarias para la inserción en los niveles educativos, de los temas relacionados con el bienestar animal. TERCERA: Los ministros de la Agricultura y de Educación Superior, en el plazo de hasta seis meses a partir de la entrada en vigor del presente Decreto-Ley, coordinan las acciones necesarias para la actualización de los contenidos sobre el bienestar animal, en los planes y programas de estudio, la educación de posgrado, la actividad de ciencia, tecnología e innovación y la extensión universitaria, con énfasis en las carreras afines a esta actividad.
 
-10 de abril de 2021 CUARTA: Los jefes de los organismos de la Administración Central del Estado que correspondan, en el plazo de hasta tres meses a partir de la publicación del presente Decreto-Ley en la Gaceta Oficial de la República, informan al Ministro de la Agricultura, las entidades o direcciones dentro de sus estructuras, responsabilizadas con el cumplimiento de las funciones que establece el presente Decreto-Ley y su Reglamento.
+CUARTA: Los jefes de los organismos de la Administración Central del Estado que correspondan, en el plazo de hasta tres meses a partir de la publicación del presente Decreto-Ley en la Gaceta Oficial de la República, informan al Ministro de la Agricultura, las entidades o direcciones dentro de sus estructuras, responsabilizadas con el cumplimiento de las funciones que establece el presente Decreto-Ley y su Reglamento.
 
 #### DISPOSICIONES FINALES
 
