@@ -21,7 +21,7 @@ DISPOSICIONES PRELIMINARES
 
 La presente Ley regula el proceso para el conocimiento por los tribunales de las pretensiones en relación con la vulneración de los derechos consagrados en la
 
-15 de julio de 2022 Constitución de la República ante los daños o perjuicios que sufran las personas, causados por los órganos del Estado, sus directivos, funcionarios o empleados, con motivo de la acción u omisión indebida de sus funciones, y por particulares o por entes no estatales, en correspondencia con lo dispuesto en el Artículo 99 del texto constitucional, con excepción de los previstos en el Artículo 6 de la presente Ley.
+Constitución de la República ante los daños o perjuicios que sufran las personas, causados por los órganos del Estado, sus directivos, funcionarios o empleados, con motivo de la acción u omisión indebida de sus funciones, y por particulares o por entes no estatales, en correspondencia con lo dispuesto en el Artículo 99 del texto constitucional, con excepción de los previstos en el Artículo 6 de la presente Ley.
 
 ###### Artículo 2
 
@@ -55,7 +55,7 @@ Se excluyen de esta jurisdicción: a) Las reclamaciones por inconformidad con la
 
 Los tribunales están obligados a resolver, inexorablemente, los asuntos que se les presenten, aun cuando en ellos aprecien la existencia de una disposición normativa
 
-15 de julio de 2022 que se contraponga a la Constitución de la República, de forma total o parcial, sin perjuicio de comunicarlo al Consejo de Gobierno del Tribunal Supremo Popular al efecto de que este, de estimarlo pertinente, promueva, ante el órgano correspondiente, la suspensión, revocación, modificación o declaración de inconstitucionalidad de aquella, conforme a lo establecido en la ley.
+que se contraponga a la Constitución de la República, de forma total o parcial, sin perjuicio de comunicarlo al Consejo de Gobierno del Tribunal Supremo Popular al efecto de que este, de estimarlo pertinente, promueva, ante el órgano correspondiente, la suspensión, revocación, modificación o declaración de inconstitucionalidad de aquella, conforme a lo establecido en la ley.
 
 ###### Artículo 8
 
@@ -97,8 +97,6 @@ Las partes
 
 Pueden demandar: a) La persona agraviada; y b) el fiscal.
 
-15 de julio de 2022
-
 ###### Artículo 14
 
 Son demandados: a) Los órganos del Estado, sus directivos, funcionarios o empleados a quienes se atribuya la vulneración alegada; y b) los particulares y entes no estatales a los que se imputa la lesión del derecho constitucional.
@@ -134,8 +132,6 @@ En el caso de que la medida cautelar se adopte de forma previa, la demanda debe 
 ###### Artículo 21
 
 1. La medida cautelar se dispone sin necesidad de dar traslado ni escuchar al destinatario y se cumple de inmediato. 2. No obstante, el tribunal, cuando lo considere necesario, en un plazo que no exceda de los cinco días siguientes a la solicitud para la adopción de la medida cautelar, puede convocar a una audiencia para escuchar las razones de los intervinientes. 3. El afectado por la medida cautelar puede establecer el recurso de súplica.
-
-15 de julio de 2022
 
 ###### Artículo 22
 
@@ -173,8 +169,6 @@ Si el demandado se allana, el tribunal puede dictar sentencia, sin más trámite
 
 1. El demandado redacta la contestación en la forma establecida para la demanda. 2. La subsanación de la contestación se dispone en los casos y formas establecidos en el Artículo 25, apartado 3, de esta Ley.
 
-15 de julio de 2022
-
 #### SECCIÓN CUARTA
 
 Audiencia
@@ -203,7 +197,7 @@ Sentencia
 
 1. La sentencia es de inmediato cumplimiento, sin perjuicio del recurso que pueda establecerse en su contra, salvo cuando la ejecución anticipada de la decisión pueda causar un perjuicio imposible de revertir si esta llegara a revocarse. 2. La suspensión de la ejecución se decide por el tribunal de segunda instancia.
 
-15 de julio de 2022 3. Si, en el momento de interponerse el recurso, el proceso se encuentra en el trámite de ejecución, el tribunal de primera instancia forma un cuaderno separado para continuarla.
+3. Si, en el momento de interponerse el recurso, el proceso se encuentra en el trámite de ejecución, el tribunal de primera instancia forma un cuaderno separado para continuarla.
 
 ###### Artículo 35
 
@@ -248,8 +242,6 @@ Las resoluciones judiciales definitivas adoptadas en el proceso de amparo son de
 ###### Artículo 43
 
 Una vez dictada la resolución judicial definitiva, el tribunal libra los mandamientos que correspondan para la ejecución de lo decidido, a cuyo efecto puede disponer las medidas de conminación previstas en el Código de Procesos.
-
-15 de julio de 2022
 
 ###### Artículo 44
 
